@@ -1,16 +1,115 @@
 {
-  "updated": "2026-11-29T07:40:16Z",
+  "updated": "2026-11-29T17:57:46Z",
   "items": [
     {
-      "id": "badf4c1ca6fbbe08",
+      "id": "4a9a9d02dd79f9b5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T17:31:45+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "479cc34a5634f89e",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads",
-      "link": "https://www.fool.com/coverage/moneyball/2026/11/29/magnite-s-2027-outlook-connected-tv-platform-solidifies-leadership-in-streaming-ads/?.tsrc=rss",
+      "title": "Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
+      "link": "https://www.tikr.com/blog/steve-eisman-a-slowdown-could-return-hyperscalers-to-positive-cash-flow-by-the-end-of-2027-good-news-for-meta?ref=yahoofinance&tlnk=yf-261129-pgxfvfgw&.tsrc=rss",
       "source": "News",
-      "published": "2026-11-29T07:23:37+00:00",
+      "published": "2026-11-29T17:08:30+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "4b39fabd228e9a1b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Elon Musk says Google interested in renting more computing capacity from SpaceX",
+      "link": "https://nypost.com/2026/11/29/business/elon-musk-google-interested-in-renting-computing-capacity-from-spacex/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T17:08:22+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a1a93c6c3029c832",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Jim Cramer Says the ‘Great Bifurcation’ He’s Been Waiting for Is Finally Here",
+      "link": "https://247wallst.com/investing/2026/11/29/jim-cramer-says-the-great-bifurcation-hes-been-waiting-for-is-finally-here/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T17:07:37+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "7bb927830e47f20c",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter",
+      "link": "https://247wallst.com/investing/2026/11/29/ai-driven-hedge-fund-spends-49315-a-day-on-claude-and-still-lost-65-last-quarter/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T17:03:56+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "d18da512ba59ef53",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",
+      "link": "https://www.tikr.com/blog/anthropic-cut-its-prices-by-approximately-50-in-october-per-big-shorts-steve-eisman-growth-had-already-slowed?ref=yahoofinance&tlnk=yf-261129-3hjvxp89&.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T16:56:34+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "0bed6a8b4be522d3",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading",
+      "link": "https://www.tikr.com/blog/spacex-has-1-25-billion-a-month-riding-on-the-claude-sabotage-claims-musk-is-spreading?ref=yahoofinance&tlnk=yf-261129-jv667q29&.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T16:52:03+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "9c90e547ba6b100f",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius Just Dropped 47% in a Month. Is It Time to Sell, or Load Up?",
+      "link": "https://www.tikr.com/blog/nebius-just-dropped-38-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261129-6jhc3x67&.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T15:46:16+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "4a93b934725938aa",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "The Phone Company That Started Building Cars",
+      "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T15:32:49+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2a70756838910662",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
+      "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T13:35:02+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "90d0fada1b0787b8",
@@ -22,28 +121,6 @@
       "source": "News",
       "published": "2026-11-29T06:11:16+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "444791f39772cbec",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-2-ai-infrastructure-060908880.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T06:09:08+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "5cac12b87624de35",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Gemini Neon Predicts XRP’s Price for the End of 2027",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/28/gemini-neon-predicts-xrps-price-for-the-end-of-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T23:07:42+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "8ecba28e10fa7a07",
@@ -68,92 +145,15 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "17e357a6f0410f97",
+      "id": "75ceac9a17066afc",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
-      "link": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/?.tsrc=rss",
+      "title": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
+      "link": "https://www.tikr.com/blog/rivian-soars-18-in-a-week-tesla-up-16-as-tech-rebounds-autonomy-ai-day-is-next?ref=yahoofinance&tlnk=yf-261128-fpwwg537&.tsrc=rss",
       "source": "News",
-      "published": "2026-11-28T20:07:29+00:00",
+      "published": "2026-11-28T20:46:49+00:00",
       "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "0886b903b91195de",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T17:33:47+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "61584921240fc6c7",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-      "link": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T17:33:26+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "df97d95ad6d11ce7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Spelling Out Intrinsic Value Using the Alphabet",
-      "link": "https://www.fool.com/investing/2026/11/28/spelling-out-intrinsic-value-using-the-alphabet/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T17:20:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "77e0c0f3fbedafcb",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-      "link": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T16:01:48+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "61bd7dbdf90f82af",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Full Self-Driving V15 Rollout: What the December Update Could Mean for TSLA Stock",
-      "link": "https://www.barchart.com/story/news/9044437/tesla-full-self-driving-v15-rollout-what-the-december-update-could-mean-for-tsla-stock?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T16:00:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "1de17ecb11b71f27",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave Can Borrow at About 7% Against Meta’s Contract. Its Unsecured Bonds Yield Nearly 18%",
-      "link": "https://www.tikr.com/blog/coreweave-can-borrow-at-about-7-against-metas-contract-its-unsecured-bonds-yield-nearly-18?ref=yahoofinance&tlnk=yf-261128-87q8f2mq&.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T11:19:11+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "d73057b31f98a0c9",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Is Transitioning From Bitcoin Mining to AI Cloud",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-transitioning-bitcoin-mining-ai-202843357.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-27T20:28:43+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "0695e4cbb1eb5862",
@@ -266,6 +266,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "cc9ba69598614121",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC (Eurp) SICAV BOCHK RMB HY Bd CD RMB (0P00014DLL.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4cTBUZUZ5SzhoZHVYNUNmN3Uya211a2thbVFKWUdOOEo3UlZ6NDVKT2NhVjZWUDY3UENnMlgtSDd1d2tsYktuT1NzOXNUc2x3QWlOakk1YTh4WDhSTVE?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published": "2026-11-26T03:40:01+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "8d639d1e16fee33d",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -330,17 +341,6 @@
       "source": "Yahoo Finance",
       "published": "2026-11-16T08:00:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "b03e7ac0e397760c",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Rio Tinto, BCL and ABG to establish fund to support Panguna mine legacy impact response",
-      "link": "https://finance.yahoo.com/energy/articles/rio-tinto-bcl-abg-establish-072900268.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-16T07:29:00+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "fe87a991290e7083",
