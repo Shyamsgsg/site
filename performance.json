@@ -638,7 +638,7 @@
    "index": 87.114211,
    "spx": 7297.49,
    "audusd": 0.6651,
-   "usdsgd": 1.2903,
+   "usdsgd": 1.2895,
    "prices": {
     "NU": 12.91,
     "BOC.AX": 0.16,
@@ -652,6 +652,6 @@
    }
   }
  ],
- "updated": "2026-11-28T19:59:49+00:00",
+ "updated": "2026-11-29T20:29:21+00:00",
  "method": "Time-weighted, chain-linked daily index (base 100 at inception close). USD, equities only."
 }
