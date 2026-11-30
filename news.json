@@ -1,38 +1,115 @@
 {
-  "updated": "2026-11-29T17:57:46Z",
+  "updated": "2026-11-30T00:26:10Z",
   "items": [
     {
-      "id": "4a9a9d02dd79f9b5",
+      "id": "de6767cc854a7887",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
+      "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-rise-after.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-11-29T17:31:45+00:00",
+      "published": "2026-11-30T00:20:02+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "479cc34a5634f89e",
+      "id": "7e4c88000344cd20",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Executive Chairman of EML Payments Picks Up 81% More Stock - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1ZtMGRkVEZxMVFxMnZhTm9BVmxfSTN5dHpUMlpMM3pfdUxibml6MTRQVGEwSVUxVm5aT1dPeUxWdC12SmQ2TVBBVWJKMlI0SHdPV3R4OXJZNlFpNE91TTRNTHFHWmpUMUdvV2s1NjdDOE5McldLa3lGZnFYNXZjaG9UdS1pS0JLcDN1MHdDZU1vRjFJN1FFSUk0TzFMVG5GZThqa0NhaGE4UVRFbGVuTXFNVTdEUFpQWDFoWHItVHFQLU9QV2k2Wjl5TG45bmJsbkRESzZXbmdEUDdnNmfSAeMBQVVfeXFMTk1Ta1RObHN1SmNmc3Q3akltU3hXWG1GaGFhWlF4TmZUb0xma0xXT0tVVkswNnZyM1hxLXF5em1WeW1uRVFXUGFpdm9CUkpQQjJyMXNBMkM1N3hvT3BPVDN4N1NMS3VNYWdKa2Y5SHJqZmpGNnJCaUZWZTRTMUVWQUI3SzJUVkozSHp5NHpwR3NqNG5CMnhkX3BiUnhrRkRkMWVoQUlpMXktYUZpUDNmQXp6LU9fVWdNblY2Ymh5eDJlTlNwSEN4c0NRZURWRHJLM0ZQTVV5bl8xNFZ0WHJpUURycFk?oc=5",
+      "source": "Simply Wall St",
+      "published": "2026-11-29T23:32:02+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "af2c9317acba130b",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
-      "link": "https://www.tikr.com/blog/steve-eisman-a-slowdown-could-return-hyperscalers-to-positive-cash-flow-by-the-end-of-2027-good-news-for-meta?ref=yahoofinance&tlnk=yf-261129-pgxfvfgw&.tsrc=rss",
+      "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+      "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
       "source": "News",
-      "published": "2026-11-29T17:08:30+00:00",
+      "published": "2026-11-29T22:17:16+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "4b39fabd228e9a1b",
+      "id": "a433c36e43048f4c",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla makes surprising move beyond electric cars",
+      "link": "https://www.thestreet.com/investing/tesla-humanoid-robot-surprising-move-beyond-electric-cars?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T22:17:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "fba0063d38fe3edc",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Elon Musk says Google interested in renting more computing capacity from SpaceX",
-      "link": "https://nypost.com/2026/11/29/business/elon-musk-google-interested-in-renting-computing-capacity-from-spacex/?.tsrc=rss",
+      "title": "What Amazon Is Really Buying in Its Decart Deal",
+      "link": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
       "source": "News",
-      "published": "2026-11-29T17:08:22+00:00",
+      "published": "2026-11-29T21:50:02+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "1d90eee398f3159c",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
+      "link": "https://www.fool.com/investing/2026/11/29/elon-musk-just-delivered-a-5-word-verdict-on-jensen-huangs-return-tesla-and-spacex-investors-should-pay-attention/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T21:35:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "467206852bb1cfb2",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+      "link": "https://www.fool.com/investing/2026/11/29/3-reasons-to-buy-and-hold-alphabet-stock-right-now/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T21:20:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "49937490dc8a75d5",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "California’s billionaire tax failed, but the real wealth-tax experiment is happening in Florida — ‘the laws of economics remain undefeated’",
+      "link": "https://finance.yahoo.com/economy/policy/articles/california-billionaire-tax-failed-real-201121600.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T20:11:21+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "e2539de2bd57623a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+      "link": "https://finance.yahoo.com/m/f0793fab-875a-3e00-adbf-a45dca936278/tesla%E2%80%99s-annual-meeting-is.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T19:15:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "80ef95952da7e3c7",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius Is Growing on “Zero Cost Customer Cash.” CoreWeave’s Bonds Yield Nearly 18%",
+      "link": "https://www.tikr.com/blog/nebius-is-growing-on-zero-cost-customer-cash-coreweaves-bonds-yield-nearly-18?ref=yahoofinance&tlnk=yf-261129-2x3xqm4w&.tsrc=rss",
+      "source": "News",
+      "published": "2026-11-29T17:53:09+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "a1a93c6c3029c832",
@@ -57,28 +134,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "d18da512ba59ef53",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",
-      "link": "https://www.tikr.com/blog/anthropic-cut-its-prices-by-approximately-50-in-october-per-big-shorts-steve-eisman-growth-had-already-slowed?ref=yahoofinance&tlnk=yf-261129-3hjvxp89&.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T16:56:34+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "0bed6a8b4be522d3",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading",
-      "link": "https://www.tikr.com/blog/spacex-has-1-25-billion-a-month-riding-on-the-claude-sabotage-claims-musk-is-spreading?ref=yahoofinance&tlnk=yf-261129-jv667q29&.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T16:52:03+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "9c90e547ba6b100f",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -87,39 +142,6 @@
       "link": "https://www.tikr.com/blog/nebius-just-dropped-38-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261129-6jhc3x67&.tsrc=rss",
       "source": "News",
       "published": "2026-11-29T15:46:16+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "4a93b934725938aa",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "The Phone Company That Started Building Cars",
-      "link": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T15:32:49+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "2a70756838910662",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-      "link": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T13:35:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "90d0fada1b0787b8",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Iren (BIT:IRE) Stock May Be 11% Below Fair Value Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-bit-ire-stock-may-061116224.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-29T06:11:16+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -143,17 +165,6 @@
       "source": "News",
       "published": "2026-11-28T21:09:30+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "75ceac9a17066afc",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Rivian Soars 18% in a Week, Tesla Up 16%, as Tech Rebounds. Autonomy & AI Day Is Next",
-      "link": "https://www.tikr.com/blog/rivian-soars-18-in-a-week-tesla-up-16-as-tech-rebounds-autonomy-ai-day-is-next?ref=yahoofinance&tlnk=yf-261128-fpwwg537&.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-28T20:46:49+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "0695e4cbb1eb5862",
@@ -200,6 +211,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-11-27T07:50:38+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "24bb44c52f5156cd",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -209,6 +231,17 @@
       "source": "News",
       "published": "2026-11-27T07:28:16+00:00",
       "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "9362867455271701",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Quotes 543,179 Ordinary Shares Following Performance Rights Vesting on 23 November 2026 - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWJJMHp1d1ViRmh5dTUxa004bFAyOUsyNEJ5alJBSXVZS1V5cTVvUjVkSmsyZXFqbEdUbVE4WDk0LThNbjFKRzZTei1kX0E3MWdOSTRhWnJNZFZOcEVSY01uNFNOZld6MFdRbWpNWEhVdjF4M1k3OVQ1aXF0bDFNN1VWMy1MMUNWLW5veklNWmVLZl9aUlNsMVE5UDIxOTV6WUY0SHlBMW04YU5aRFpYMGVlS05Gb0NneElZNDBmMUxjcnV6aHc0Q05yUG1YOE9XY3NzRGJwdlI?oc=5",
+      "source": "Kalkine",
+      "published": "2026-11-27T02:39:55+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "d36700c5fe9cbfc9",
@@ -255,17 +288,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "8efcc3ead6afa6d2",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-11-26T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "cc9ba69598614121",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -286,6 +308,17 @@
       "source": "Kalkine",
       "published": "2026-11-26T03:40:00+00:00",
       "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "0e67db8d9a907036",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Director Anthony Hynes Acquires 4 Million Shares for $987,529 - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWtISTlLa2M3eVhRM2VRaVB0aTNsQ1IyWFJoSFRkdXBYR1RYWkNtUHZWa0F6dVd5M0pseUhlNGkxc2xSSHFKTE1wNHYwY2pmb21aWmJBaTJnakZmSENWNEFsSnVYeTY3UzhtOU1JdUU0YkpNMHhFWGFtSXpON0RMNFVrUkdZNm14ZHdhQlpkS25sbWU1ZHB1WW5OZVNTY0Ftck9BcG50NDRJR3NsaFdpdGRCNHc?oc=5",
+      "source": "Kalkine",
+      "published": "2026-11-26T01:36:47+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "64fa77eb256e1edf",
@@ -319,39 +352,6 @@
       "source": "News",
       "published": "2026-11-23T21:19:56+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "010c62ddb815bf63",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments (ASX:EML) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9pMjNoaHFCVHpscGl4b0F5M3dnQXA1WERoWnpGM0FPXy1yWnJpZ1ZkT1dzOWVRQWVDTUJXdThweFdvVVJmaXF0UDczWHdkSjZyQkRna1lteElOMHdEMmt3bFU3cWJjbE50c2lfQmdhZlM1dE1odWR0aHBvLW9mYmM2ZmZmekNvcVE3MkJuTDlubUE?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-11-18T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "41799c2f97d548e6",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Stock Up 17% as Q3 Earnings Soar Y/Y on Strong Truck Mirror Demand - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmhFVGh5RGxWRVZHOHhFcUtSS2ttQkhaM0M4azdzWTMwZm1BdzVoNUVvdHU1ck9fTEJvZ1hNcWdkR2VfcEM0R2lpSEd6dkRwbDRHbEFrT3BYTS1HWFRWcGZ0STA0NGM1YnhoNFNXUHdseU1kYlR3ZnVENWVlQmpnQ1RpX0NHcVpZR2ZHWTNzeDdBVUU?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-16T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "fe87a991290e7083",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EMMERSON PLC (EML) Equity Price and Quote - London Stock Exchange",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zdy1QYmV0Mll5b0loaloteDV2RG1VbHQ1R0duTVBQTHVlbkc4ZmFTUmxzcmhqY0x1ZGFsUjVIa21lSHdGWEJBTTJTYVZjeVlLWUl4c0oxREd0cS1IOE8tajJ2RkM3OUFnMHUxa1REMHpScUhwNG5n?oc=5",
-      "source": "London Stock Exchange",
-      "published": "2026-10-22T20:53:32+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "100f84de1493c850",
