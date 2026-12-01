@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T11:38:56+00:00",
+  "updated": "2026-12-01T13:19:18+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6655,
-    "AUDUSD_change_pct": 0.1098,
-    "USDSGD": 1.2909,
-    "USDSGD_change_pct": 0.0364
+    "AUDUSD": 0.6653,
+    "AUDUSD_change_pct": 0.0797,
+    "USDSGD": 1.2912,
+    "USDSGD_change_pct": 0.0597
   },
   "quotes": {
     "NU": {
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6655,
+      "price": 0.6653,
       "previous_close": 0.66477,
-      "change_pct": 0.1098,
+      "change_pct": 0.0797,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-01T11:38:00+00:00",
+      "market_time": "2026-12-01T13:18:02+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.2909,
+      "price": 1.2912,
       "previous_close": 1.29043,
-      "change_pct": 0.0364,
+      "change_pct": 0.0597,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-01T11:38:55+00:00",
+      "market_time": "2026-12-01T13:19:17+00:00",
       "stale": false
     },
     "^GSPC": {
