@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T03:36:22+00:00",
+  "updated": "2026-12-01T11:38:56+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6637,
-    "AUDUSD_change_pct": -0.1609,
-    "USDSGD": 1.2896,
-    "USDSGD_change_pct": -0.0643
+    "AUDUSD": 0.6655,
+    "AUDUSD_change_pct": 0.1098,
+    "USDSGD": 1.2909,
+    "USDSGD_change_pct": 0.0364
   },
   "quotes": {
     "NU": {
@@ -25,27 +25,27 @@
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Bougainville Copper Limited",
-      "market_time": "2026-12-01T02:44:00+00:00",
+      "market_time": "2026-12-01T04:33:12+00:00",
       "stale": false
     },
     "EML.AX": {
-      "price": 0.267,
+      "price": 0.26,
       "previous_close": 0.265,
-      "change_pct": 0.7547,
+      "change_pct": -1.8868,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "EML Payments Limited",
-      "market_time": "2026-12-01T03:09:58+00:00",
+      "market_time": "2026-12-01T05:10:18+00:00",
       "stale": false
     },
     "GTK.AX": {
-      "price": 4.06,
+      "price": 4.0,
       "previous_close": 4.03,
-      "change_pct": 0.7444,
+      "change_pct": -0.7444,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-01T03:04:48+00:00",
+      "market_time": "2026-12-01T05:10:19+00:00",
       "stale": false
     },
     "ONON": {
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6637,
+      "price": 0.6655,
       "previous_close": 0.66477,
-      "change_pct": -0.1609,
+      "change_pct": 0.1098,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-01T03:36:04+00:00",
+      "market_time": "2026-12-01T11:38:00+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.2896,
+      "price": 1.2909,
       "previous_close": 1.29043,
-      "change_pct": -0.0643,
+      "change_pct": 0.0364,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-01T03:36:18+00:00",
+      "market_time": "2026-12-01T11:38:55+00:00",
       "stale": false
     },
     "^GSPC": {
