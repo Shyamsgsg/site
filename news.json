@@ -1,82 +1,159 @@
 {
-  "updated": "2026-12-02T02:59:56Z",
+  "updated": "2026-12-03T02:37:40Z",
   "items": [
     {
-      "id": "28a8ca77d2059b4d",
+      "id": "d72e869757190294",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk makes staggering prediction AI investors should hear",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-ai-superintelligence-prediction-tesla-spacex?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-03T02:17:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b95090e370c2f6f5",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-stock-portfolio-5-005520644.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-03T00:55:20+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6c90893f4b03b98b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-googl-looks-attractive-002157113.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-03T00:21:57+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d24f1628e6b4fad7",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "5 Best Battery Stocks to Buy According to Billionaires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-battery-stocks-buy-000702534.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-03T00:04:58+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2b561a76ad2e0d3a",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "WESCAN GOLDFIELDS ANNOUNCES EXTENSION OF SENERGY MARKETING AGREEMENT AND ENGAGEMENT OF INVESTING NEWS NETWORK",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wescan-goldfields-announces-extension-senergy-234500548.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T23:45:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "f6762429707dc164",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+      "link": "https://www.fool.com/investing/2026/12/02/spacex-and-tesla-could-announce-a-merger-soon-here-s-what-i-m-doing-with-spacex-stock/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T23:06:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a7d72b6524a77b69",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google and Amazon want to move more American jobs abroad",
+      "link": "https://www.thestreet.com/employment/google-amazon-want-to-move-more-american-jobs-abroad-overseas?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T22:33:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "9b1d541d72496b31",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "The 1 Simple Reason to Buy IREN Stock",
-      "link": "https://www.fool.com/investing/2026/12/01/the-1-simple-reason-to-buy-iren-stock/?.tsrc=rss",
+      "title": "IREN Stock Falls in Pre-Market as Top Analyst Cuts Price Target by 22% — Here’s Why",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-falls-pre-market-213629533.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-02T01:35:02+00:00",
+      "published": "2026-12-02T21:36:29+00:00",
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "ab3c5f1250e9864e",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Review & Preview: Warren Buffett Dies at 96",
-      "link": "https://finance.yahoo.com/m/e08810a6-938a-37a0-9fe6-9113157e0f10/review-%26-preview%3A-warren.html?.tsrc=rss",
+      "id": "b4cd7b73e4ba3c64",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "A look at Warren Buffett's life as an investor and philanthropist, by the numbers",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/look-warren-buffetts-life-investor-211837178.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-02T01:07:00+00:00",
-      "logo": "logos/GOOG.svg"
+      "published": "2026-12-02T21:18:37+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
-      "id": "3d380aa26df2667e",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-      "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-02T00:43:56+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "76bec9ea9d51096c",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Warren Buffett Passes Just 74 Days After Stepping Down From Berkshire",
-      "link": "https://247wallst.com/investing/2026/12/01/warren-buffett-passes-just-74-days-after-stepping-down-from-berkshire/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-02T00:22:44+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "e7bff620123ceb56",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-      "link": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-02T00:22:37+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "73f5d531acc15312",
+      "id": "200c0845a4c19f3a",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-iren-rallies-as-investors-return-to-ai-infrastructure-names/?.tsrc=rss",
+      "title": "Nebius Just Gained 18% in a Week. Can NBIS Stock Make a ‘Forever Floor’ Out of $100?",
+      "link": "https://247wallst.com/investing/2026/12/02/nebius-just-gained-18-in-a-week-can-nbis-stock-make-a-forever-floor-out-of-100/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-01T23:27:15+00:00",
+      "published": "2026-12-02T20:10:25+00:00",
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "0a39e0d7eea14f0f",
+      "id": "29878caf6a48e6a2",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Republicans Pass 11th-Hour Energy Bill: Why It Matters",
-      "link": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/republicans-pass-11th-hour.html?.tsrc=rss",
+      "title": "NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects",
+      "link": "https://www.barchart.com/story/news/9106217/nbis-crwv-or-iren-the-neocloud-winner-may-not-be-the-one-wall-street-expects?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-01T23:22:44+00:00",
+      "published": "2026-12-02T18:37:35+00:00",
       "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "01a269a6bd79b5ac",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN stock gets a tough reality check from Wall Street",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T16:57:42+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "8edb8829bd237550",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "PointFive Signs Business Plan Agreement with AWS to Bring AI and Cloud Cost Management Solutions to Global Enterprises",
+      "link": "https://finance.yahoo.com/technology/ai/articles/pointfive-signs-business-plan-agreement-153000782.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T15:30:00+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "3ce81bec7e2673eb",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Estée Lauder Companies And 2 Fast Growing Insider Owned Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/est-e-lauder-companies-2-151434882.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-02T15:14:34+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "48ffa827da144d73",
@@ -88,61 +165,6 @@
       "source": "News",
       "published": "2026-12-01T23:13:57+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "59c02ee9cf810567",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T22:54:47+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7d5e4c651b2521e3",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease",
-      "link": "https://finance.yahoo.com/m/1bfb94fd-1c59-34e7-b3e3-f51aa6274a35/hut-8-sparks-rally%2C-swaps.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T21:55:51+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "6210f143e29a7e54",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Is Jensen Huang Nvidia's biggest risk?",
-      "link": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T21:44:35+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "66afb1ba6ec237e2",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Stock ‘Perp’ Trading Is Bigger Than Sports Betting. Wall Street Wants It Stopped.",
-      "link": "https://finance.yahoo.com/m/77570091-da37-3f13-8556-cfdb4f3375a0/stock-%E2%80%98perp%E2%80%99-trading-is.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T21:17:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "9b651252e2ad073d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
-      "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T21:10:48+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "75cc93867c566e3c",
@@ -211,26 +233,26 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "223f710e30c764b2",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings (NU) Is Expanding Fast and Wall Street May Underestimate It",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-expanding-fast-203911810.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-30T20:39:11+00:00",
-      "logo": "logos/NU.svg"
+      "id": "113af5ed92da2574",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC-Pru Easy Choice Bond (0P00008SOR.HK) interactive stock chart - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMWRiWFJiTm85YzFiNmFCUE5xTEJSa3FWcFltRWxWb0h6Q2lUOU8wTWI2UDZkUjNmX0JVVWlaY2hPVG5iUm1oQXg1SVl5RWVYblVWY2NNUy1ua3N1am1rZ3RhNnBhQQ?oc=5",
+      "source": "Yahoo Finance Australia",
+      "published": "2026-12-01T12:00:13+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
-      "id": "fffe178e9180627a",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "The Technical Signals Behind (EML) That Institutions Follow - Stock Traders Daily",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQWF6c05ub2Y3RDJjMkY5NUZ2dFZCaE9ISWtINDdKbnhXdFJWUTNlcVViN0stRU5NeHFmbWRyYWVVZVEwQXlhaVpIbkNNZWdIY0FtMVBGZmpRbXZiOWRkbWd6OUhFQ1o4b1lfMnQ1SklFYS1oVFNoM2ljU18zYW8yd1VzVDdJOUxVWkYzVHV5c1R3RWdRMVNkM0dMalFkYWxEV1BLdVZhaTFRYi1qTDB3bzA0QmFyNWp5d2pYR2trVkZZUVlXTXBxcy1vTkh1QUdJYTdr?oc=5",
-      "source": "Stock Traders Daily",
-      "published": "2026-11-30T19:08:01+00:00",
-      "logo": "logos/EML.svg"
+      "id": "c9ae380f07cb63c7",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Is BOC Hong Kong (Holdings) (SEHK:2388) Below Fair Value Today? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOamZOMDN3SzlnZ2ljS1lnVHpfa1pQaHJOXzVtbENGS2RGY3JHRDFNeXhJTmtHb0ZfM0tHck4zOTMxSWZtUjF5dks5YkxhU2dFdmRQc3VIaGk1UnFZYUNnbWVtcDhJZG9sVzRFYlJGR2J2S1E5UWRLTjQ5aDdiWEVPMFlWWVFCYk1kUjg1OUdvclZuaDk0THlr?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-30T19:12:57+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "83d6527c5a2a9bec",
@@ -277,17 +299,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "8e58a794c9b04b3a",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Latest News In Digital Payment - Revolutionizing Fraud Prevention With No-Code Tool Innovation",
-      "link": "https://finance.yahoo.com/technology/articles/latest-news-digital-payment-revolutionizing-123719203.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-30T12:37:19+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "0e1ff3516fa4f203",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -296,28 +307,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNC1DQTVOcEZYTEdIU1M1YU1LVy0zNjZmbW9TT2owT0hlQ2lpS1d5c3NlUWF2ZDF3WWwtcDNBaEZzX3lzYTNXa003S2NaNHB2Wi1wMUZITmlyTmYzMXpTMnpkRHFTUXF4UnZacTJ4SnBGb1FMbTAwazlZVVdDc0ktUWhmWldqM0hsakNSS0lwa2EtYVQ1eGRTekVtWklUdENpTE1qbEc2QTExdkctWks5V0phNk9VSmwtaVB4ZEFn?oc=5",
       "source": "Stock Traders Daily",
       "published": "2026-11-30T01:16:02+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "78a545d728a63efd",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper (ASX:BOC) Shares Rise 14.29%: What Is Happening? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUU2SUlXekdVT09tcEhOU2FCaGxPVXVaRE43U0VidWp5dWpKdTgxNThPM0h6RjNDaERVdGlWb0RONEhVSldGREVZLWc1SUtJeHB6RG1SMWNoY0RySG1xYzRHZ2gwMm9FanNmZGVjNFAyQ3I0eVUwWFA3U09IbnJrTUtpYmxMaE82RldnMnJHZmRrLVJyS2ZnQ2tiNkE?oc=5",
-      "source": "Kalkine",
-      "published": "2026-11-27T01:30:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "c54bc98ca1bed2e6",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Up 15% as a BoC hike looms: the AI-picked Canadian stock that cut its debt - Investing.com Canada",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXBuYlI3U3dMbE4xSWxGdGl0Wnkzb2JVc042aHhqVzdzMXpYeXlLZDVhVUNWb1E1cnBKU1ROdHBvZGhZV3ZkVzN3NU5FZzJ3YzlvaXdHNHdfTlBsQjFCT2k3Yy1uZ0NBRVk0Ri1kSDByMXl5ZUNEZmtCendRVlI0RmlfS1FzY2VvY0pwTG1FcE4wc2hhUzVHMC1BLVdoTVpaRE1JcjRkWEF0cTNta3N4OXczakhjdV92V3BvTkpQX3NHUm5XcGc?oc=5",
-      "source": "Investing.com Canada",
-      "published": "2026-11-26T08:51:52+00:00",
       "logo": "logos/BOC.svg"
     },
     {
@@ -351,6 +340,17 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01c0RSckZSYlBDbXJXbVdzc3ZWdUVic19yaEljcmtZTWdlUU5JMktidndSWHVUdjB4blNZdF9XTGwzUXVlM0ctZ2IxTHk2ZmRoUmpiQzRmZ0Q0Z2M?oc=5",
       "source": "TradingView",
       "published": "2026-11-14T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "fe87a991290e7083",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EMMERSON PLC (EML) Equity Price and Quote - London Stock Exchange",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zdy1QYmV0Mll5b0loaloteDV2RG1VbHQ1R0duTVBQTHVlbkc4ZmFTUmxzcmhqY0x1ZGFsUjVIa21lSHdGWEJBTTJTYVZjeVlLWUl4c0oxREd0cS1IOE8tajJ2RkM3OUFnMHUxa1REMHpScUhwNG5n?oc=5",
+      "source": "London Stock Exchange",
+      "published": "2026-10-22T20:53:32+00:00",
       "logo": "logos/EML.svg"
     },
     {
