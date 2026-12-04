@@ -1,38 +1,148 @@
 {
-  "updated": "2026-12-04T15:01:43Z",
+  "updated": "2026-12-04T22:35:41Z",
   "items": [
     {
-      "id": "0a749ad47fe07349",
+      "id": "01714c11d21686f8",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Large Language Model (LLM) Content Filtering Global Market Report 2026 | Capitalize on 25.6% CAGR Through 2030 with Microsoft, Alphabet, OpenAI, Anthropic, and Mistral AI",
-      "link": "https://finance.yahoo.com/technology/ai/articles/large-language-model-llm-content-145100979.html?.tsrc=rss",
+      "title": "OpenAI's miss exposes the AI trade's concentration problem",
+      "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-04T14:51:00+00:00",
+      "published": "2026-12-04T22:11:48+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "82020de681625a76",
+      "id": "16f0e33a736cb095",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Colgate-Palmolive vs. On Holding: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/04/colgate-palmolive-vs-on-holding-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T22:10:02+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "58b1e02839ac23eb",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Hugging Face CEO: AI's power concentration is 'quite scary'",
+      "link": "https://finance.yahoo.com/video/hugging-face-ceo-ais-power-concentration-is-quite-scary-215718594.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T21:57:18+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6f393a11068cbd25",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+      "link": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T21:57:12+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "00eabe84d9cd5455",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
+      "link": "https://www.fool.com/investing/2026/12/04/alphabet-s-spacex-stake-is-down-about-usd6-billion-since-sept-30-here-s-what-it-s-worth-now/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T21:52:01+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c755c5e6e801af9d",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla shareholders are still waiting for answers about a SpaceX merger",
-      "link": "https://finance.yahoo.com/video/tesla-shareholders-are-still-waiting-for-answers-about-a-spacex-merger-145030591.html?.tsrc=rss",
+      "title": "Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout",
+      "link": "https://finance.yahoo.com/m/62c43eb0-4b14-34a7-9dd3-4ea16d351151/tesla%E2%80%99s-annual-meeting-proved.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-04T14:50:30+00:00",
+      "published": "2026-12-04T21:25:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "d4c437127045fc8d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Jim Cramer: Berkshire Beat the S&P 500 Over 25 Years. “That Is a Real Trouncing”",
-      "link": "https://247wallst.com/investing/2026/12/04/jim-cramer-berkshire-beat-the-sp-500-over-25-years-that-is-a-real-trouncing/?.tsrc=rss",
+      "id": "191e4b79b0739842",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-could-command-211900676.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-04T14:48:54+00:00",
-      "logo": "logos/GOOG.svg"
+      "published": "2026-12-04T21:19:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f7e36a8cbff4ea31",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?",
+      "link": "https://www.fool.com/investing/2026/12/04/is-there-really-a-95-chance-tesla-and-spacex-merge-to-create-a-usd3-4-trillion-ai-giant/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T21:08:10+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "cd8860705cc3e837",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Floats Idea Of Cybertruck V2 Made With Optimus And Superintelligence: TSLA Stock Slips",
+      "link": "https://stocktwits.com/news-articles/markets/equity/elon-musk-floats-idea-of-cybertruck-v2-made-with-optimus-and-superintelligence-tsla-stock-slips/cN5IeH3R9sk?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T20:46:13+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a186299a88936978",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Just Plunged 10% as OpenAI’s Revenue Report Hits AI Cloud Stocks. Here’s What It Means for a 66-Year-Old With $100,000 in IREN",
+      "link": "https://247wallst.com/investing/2026/12/04/iren-just-plunged-10-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-66-year-old-with-100000-in-iren/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T20:05:44+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "4c0b8aa1c2d54466",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Housing, household formation and the BoC - BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTIwSm0yVjF4eXU3aThoSmRfZThTd0YxTTFRMmg2TlEtWTlwZ3B3Y2prWmNZY2dZT2VpcFdUMVFyMEZKT1VFNi1PaGdLQ3hweVA0X0d3YkRhb1BLaHlzVm5iNWo3RjNrREpuay1VZTdTb3ZRZVVtRlFFNEdfQ0d6OHpDYmNmcjg1VWxGT2pUR3R3UWRQUDE2TTBsb1JIOHB1NlZYNzExNA?oc=5",
+      "source": "BNN Bloomberg",
+      "published": "2026-12-04T16:17:05+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "4d5da67e59b97686",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "VSXY or ONON: Which Is the Better Value Stock Right Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/vsxy-onon-better-value-stock-154003449.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T15:40:03+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "65f24dc8d462a1ed",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nvidia Says Its DSX POD Cuts Data Center Deployment From 6 Months to 14 Days. Good News for IREN",
+      "link": "https://www.tikr.com/blog/nvidia-says-its-dsx-pod-cuts-data-center-deployment-from-6-months-to-14-days-good-news-for-iren?ref=yahoofinance&tlnk=yf-261204-pj9f66mc&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-04T14:50:57+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "5be404260159cbd3",
@@ -44,61 +154,6 @@
       "source": "News",
       "published": "2026-12-04T14:42:02+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "aa31e32035ee0b08",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Global AI DevOps Market Analysis Report 2026-2030 | Capitalize on 22% Growth with AWS, Microsoft, Google, IBM, and Oracle",
-      "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-devops-market-analysis-144200080.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:42:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "3ebc952b3e3ad4c9",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Robotics and Smart Machines Market to Reach $92.49 Billion by 2030 as Industrial Automation Accelerates - Capitalize on Revenue Surge with Tesla, ABB, FANUC and Figure AI",
-      "link": "https://finance.yahoo.com/technology/articles/robotics-smart-machines-market-reach-143900372.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:39:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "daa19315f20ecafc",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Sleep Fragmentation Analytics Market Outlook Report 2026-2030: Capitalize on AI and Wearables with Apple, Google, Samsung, Garmin and ResMed",
-      "link": "https://finance.yahoo.com/healthcare/articles/sleep-fragmentation-analytics-market-outlook-143800801.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:38:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "795457fd533a84d1",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Just Said This Product Could Make Up 80% of Tesla’s Revenue",
-      "link": "https://www.fool.com/investing/2026/12/04/elon-musk-just-said-this-product-could-make-up-80-of-tesla-s-revenue/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:28:16+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "d48e8313afffb379",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Receives Boost Ahead Of EU Vote After French Transport Minister Backs FSD – ‘These Technologies Can Help Make Our Roads Safer’",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-receives-boost-ahead-of-eu-vote-after-french-transport-minister-backs-fsd/cN54zBzR9sc?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:09:27+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "465ae94f2d7ec116",
@@ -167,28 +222,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "bc55f54d2c1afc9c",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
-      "link": "https://www.tikr.com/blog/nebius-soars-35-in-a-week-on-snowflake-expansion-and-nasdaq-100-hopes-semianalysis-dylan-patel-says-it-struck-gold?ref=yahoofinance&tlnk=yf-261203-8h7qgr24&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-03T22:54:44+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "0d189c0926e47302",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Trump Signs Data Center Energy Bill: Why It Matters",
-      "link": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/trump-signs-data-center.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-03T22:18:22+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "f57e3d8ea49eb613",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -233,6 +266,28 @@
       "logo": "logos/NU.svg"
     },
     {
+      "id": "330e06c52633eaf4",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Uranium’s Sell-Off May Be Overshadowing Its Long-Term Demand Story",
+      "link": "https://www.marketbeat.com/articles/uraniums-sell-off-may-be-overshadowing-its-long-term-demand-story/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-03T15:30:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "633522dcc70abb1e",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC HK Holdings (BHKLY) Stock News & Updates - Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11TDJzcFhxaWVtNHowSDVJR0prdDdRaDFaeUVOd21HMGNfSWlESTNfU0NqRV9vRzJtMVlaTDRwQmQzcFpjWm5ybGp3NFZVTVE?oc=5",
+      "source": "Stock Titan",
+      "published": "2026-12-03T13:10:00+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "48ffa827da144d73",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -255,17 +310,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "38167a491f7af261",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Westinghouse's IPO Still Hasn't Priced. Here's What Cameco's 49% Stake Is Worth at $30 Billion, $40 Billion, and $50 Billion.",
-      "link": "https://www.fool.com/investing/2026/12/01/westinghouse-s-ipo-still-hasn-t-priced-here-s-what-cameco-s-49-stake-is-worth-at-usd30-billion-usd40-billion-and-usd50-billion/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T18:38:02+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "a934a23c4ae9e1d0",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -277,80 +321,36 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "83d6527c5a2a9bec",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "“Absolutely Not”: Lutnick Says Zero-Tariff Deal with Vietnam DOA. That’s a Big Problem for Nike",
-      "link": "https://www.tikr.com/blog/absolutely-not-lutnick-says-zero-tariff-deal-with-vietnam-doa-thats-a-big-problem-for-nike?ref=yahoofinance&tlnk=yf-261130-wcf35h2q&.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-30T18:48:49+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "4241693546a8bb1c",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Does On Holding AG (ONON) Have a Long Growth Runway?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/does-holding-ag-onon-long-144542790.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-30T14:45:42+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "0e1ff3516fa4f203",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "(BOC) Volatility Zones as Tactical Triggers - Stock Traders Daily",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNC1DQTVOcEZYTEdIU1M1YU1LVy0zNjZmbW9TT2owT0hlQ2lpS1d5c3NlUWF2ZDF3WWwtcDNBaEZzX3lzYTNXa003S2NaNHB2Wi1wMUZITmlyTmYzMXpTMnpkRHFTUXF4UnZacTJ4SnBGb1FMbTAwazlZVVdDc0ktUWhmWldqM0hsakNSS0lwa2EtYVQ1eGRTekVtWklUdENpTE1qbEc2QTExdkctWks5V0phNk9VSmwtaVB4ZEFn?oc=5",
-      "source": "Stock Traders Daily",
-      "published": "2026-11-30T01:16:02+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "64914ba3a53ea5e7",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper (ASX:BOC) Shares Rise 14.29%: What Is Happening? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSWg0TThsYzRSSnA5bFVtSi1ScnIzUUtmMGRzeEtsVjZjdFFLbUJ3b0YyM05veExiRWU1YWE4MFczSkZxUV95alVhcm5FVkFLaW9tQXEwRUtoLXF4MzVlSjJOallaZXU2eGpETjB5SHFfNW5GMXVXMVU2RFJ4d2Z1T3g3VUluNk94WmxwNFJlSWRVUTNvcFR0XzZuVThrbjlPTkUwTktmcVpGdw?oc=5",
-      "source": "Kalkine",
-      "published": "2026-11-27T01:30:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "010c62ddb815bf63",
+      "id": "e021261dfdeca40a",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "EML Payments (ASX:EML) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9pMjNoaHFCVHpscGl4b0F5M3dnQXA1WERoWnpGM0FPXy1yWnJpZ1ZkT1dzOWVRQWVDTUJXdThweFdvVVJmaXF0UDczWHdkSjZyQkRna1lteElOMHdEMmt3bFU3cWJjbE50c2lfQmdhZlM1dE1odWR0aHBvLW9mYmM2ZmZmekNvcVE3MkJuTDlubUE?oc=5",
+      "title": "EML Payments (ASX:EML) Chairman Makes Bold Insider Share Move - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFQ5amdVU3hTMmpTanVfaVZyMkctdjdsZFZ0T1V2SXRZcmptUXViX0RGTGVXNmxrNG1jZVFXU0cwdnZuM0U2dTJpT3FTMFN3OTZTSnRlNWpRYUxXYkJrYXFlNjJ2M2ItZnNaajF3dGdveUNoZmhuU20waFhNXzRNYnpmcFNMRFIzXzBqakltcVZlOXRidkFDN2hjZDdwTF9VX1VESVhfMA?oc=5",
+      "source": "Kalkine Media",
+      "published": "2026-11-30T00:32:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "7e4c88000344cd20",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Executive Chairman of EML Payments Picks Up 81% More Stock - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1ZtMGRkVEZxMVFxMnZhTm9BVmxfSTN5dHpUMlpMM3pfdUxibml6MTRQVGEwSVUxVm5aT1dPeUxWdC12SmQ2TVBBVWJKMlI0SHdPV3R4OXJZNlFpNE91TTRNTHFHWmpUMUdvV2s1NjdDOE5McldLa3lGZnFYNXZjaG9UdS1pS0JLcDN1MHdDZU1vRjFJN1FFSUk0TzFMVG5GZThqa0NhaGE4UVRFbGVuTXFNVTdEUFpQWDFoWHItVHFQLU9QV2k2Wjl5TG45bmJsbkRESzZXbmdEUDdnNmfSAeMBQVVfeXFMTk1Ta1RObHN1SmNmc3Q3akltU3hXWG1GaGFhWlF4TmZUb0xma0xXT0tVVkswNnZyM1hxLXF5em1WeW1uRVFXUGFpdm9CUkpQQjJyMXNBMkM1N3hvT3BPVDN4N1NMS3VNYWdKa2Y5SHJqZmpGNnJCaUZWZTRTMUVWQUI3SzJUVkozSHp5NHpwR3NqNG5CMnhkX3BiUnhrRkRkMWVoQUlpMXktYUZpUDNmQXp6LU9fVWdNblY2Ymh5eDJlTlNwSEN4c0NRZURWRHJLM0ZQTVV5bl8xNFZ0WHJpUURycFk?oc=5",
       "source": "Simply Wall St",
-      "published": "2026-11-18T08:00:00+00:00",
+      "published": "2026-11-29T23:32:02+00:00",
       "logo": "logos/EML.svg"
     },
     {
-      "id": "41799c2f97d548e6",
+      "id": "0e67db8d9a907036",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "EML Stock Up 17% as Q3 Earnings Soar Y/Y on Strong Truck Mirror Demand - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmhFVGh5RGxWRVZHOHhFcUtSS2ttQkhaM0M4azdzWTMwZm1BdzVoNUVvdHU1ck9fTEJvZ1hNcWdkR2VfcEM0R2lpSEd6dkRwbDRHbEFrT3BYTS1HWFRWcGZ0STA0NGM1YnhoNFNXUHdseU1kYlR3ZnVENWVlQmpnQ1RpX0NHcVpZR2ZHWTNzeDdBVUU?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-11-16T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "556c27694f47a428",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Stock Price and Chart — NASDAQ:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01c0RSckZSYlBDbXJXbVdzc3ZWdUVic19yaEljcmtZTWdlUU5JMktidndSWHVUdjB4blNZdF9XTGwzUXVlM0ctZ2IxTHk2ZmRoUmpiQzRmZ0Q0Z2M?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-14T08:00:00+00:00",
+      "title": "EML Payments Director Anthony Hynes Acquires 4 Million Shares for $987,529 - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWtISTlLa2M3eVhRM2VRaVB0aTNsQ1IyWFJoSFRkdXBYR1RYWkNtUHZWa0F6dVd5M0pseUhlNGkxc2xSSHFKTE1wNHYwY2pmb21aWmJBaTJnakZmSENWNEFsSnVYeTY3UzhtOU1JdUU0YkpNMHhFWGFtSXpON0RMNFVrUkdZNm14ZHdhQlpkS25sbWU1ZHB1WW5OZVNTY0Ftck9BcG50NDRJR3NsaFdpdGRCNHc?oc=5",
+      "source": "Kalkine",
+      "published": "2026-11-26T01:36:47+00:00",
       "logo": "logos/EML.svg"
     },
     {
