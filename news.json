@@ -1,38 +1,170 @@
 {
-  "updated": "2026-12-05T08:00:05Z",
+  "updated": "2026-12-05T18:09:29Z",
   "items": [
     {
-      "id": "2820c56a097b34c2",
+      "id": "7d625c8c2675f5e5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T17:37:36+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e6b8194fdafcdd24",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
+      "link": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T17:35:18+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "09595634fab5061a",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Trade Desk (TTD), Why Is Fresh Attention Building Around It?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-why-fresh-071630601.html?.tsrc=rss",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T07:16:30+00:00",
+      "published": "2026-12-05T16:01:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "5e3c0007490cffd0",
+      "id": "fee0aaf51d233eb8",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+      "link": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T15:56:48+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8fc8c0d1b8cf7e2c",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk agrees Bitcoin can recover from crash",
-      "link": "https://www.thestreet.com/crypto/markets/elon-musk-agrees-bitcoin-can-recover-from-crash?.tsrc=rss",
+      "title": "Tesla’s Fremont Optimus Line Is “Installed & Commissioned” at 1 Million a Year. But There’s a Price",
+      "link": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price?ref=yahoofinance&tlnk=yf-261205-9x384pp6&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T06:28:37+00:00",
+      "published": "2026-12-05T15:24:04+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "a49e26304dcbbf22",
+      "id": "51247653f81caa2b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+      "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T14:51:05+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "830c02880c9667d3",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
+      "link": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T14:35:36+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "cef28fec69157b93",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
-      "link": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
+      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
+      "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T05:19:44+00:00",
+      "published": "2026-12-05T14:33:46+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e7f3f10cd43e0fc6",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Our Pick Of The Best Growth Stocks In December 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pick-best-growth-stocks-december-141247647.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T14:12:47+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "eb8697d5f16310f1",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T14:00:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "fcbbf38ccb79d1d1",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN’s AI Cloud Revenue Hit $200 Million as Its Next Milestone Slipped",
+      "link": "https://finance.yahoo.com/technology/ai/articles/iren-ai-cloud-revenue-hit-130047343.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T13:00:47+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a16d2bf24655cb20",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Prediction: $5,000 Invested in Nu Stock Will Be Worth This Much in 2030",
+      "link": "https://www.fool.com/investing/2026/12/05/prediction-usd5-000-invested-in-nu-stock-will-be-worth-this-much-in-2030/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T12:05:02+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "936cbe52b971787c",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "MercadoLibre Just Dropped 15% in a Month. Is “The Price of the Habit” Worth Paying?",
+      "link": "https://www.tikr.com/blog/mercadolibre-just-dropped-15-in-a-month-is-the-price-of-the-habit-worth-paying?ref=yahoofinance&tlnk=yf-261205-r2x8vp92&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T08:41:18+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "5d97a7a49881591c",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up?",
+      "link": "https://www.tikr.com/blog/nike-is-down-14-in-a-month-after-warning-of-a-challenging-year-financially-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261205-w9pwxwrr&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T08:24:05+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "22beb380d294e610",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+      "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T03:24:51+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "1ebcbec1b2362e01",
@@ -57,61 +189,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "49842b127fdb539b",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
-      "link": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T01:11:34+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7b07e9796b40018d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Google reveals major deadline amid quantum risks",
-      "link": "https://www.thestreet.com/crypto/policy/google-reveals-major-deadline-amid-quantum-risks?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T01:00:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "47358564688a0784",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-      "link": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T00:19:35+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "2da277543504ef01",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-      "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T00:06:51+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "e6dbc62fbfd06c84",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Warren Buffett: How He Did It",
-      "link": "https://finance.yahoo.com/m/77cb51a3-c2dc-3788-b534-0006350f94b0/warren-buffett%3A-how-he-did-it.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T22:54:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "16f0e33a736cb095",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -121,17 +198,6 @@
       "source": "News",
       "published": "2026-12-04T22:10:02+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "a186299a88936978",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Just Plunged 10% as OpenAI’s Revenue Report Hits AI Cloud Stocks. Here’s What It Means for a 66-Year-Old With $100,000 in IREN",
-      "link": "https://247wallst.com/investing/2026/12/04/iren-just-plunged-10-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-66-year-old-with-100000-in-iren/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T20:05:44+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "4c0b8aa1c2d54466",
@@ -156,26 +222,15 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "65f24dc8d462a1ed",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Nvidia Says Its DSX POD Cuts Data Center Deployment From 6 Months to 14 Days. Good News for IREN",
-      "link": "https://www.tikr.com/blog/nvidia-says-its-dsx-pod-cuts-data-center-deployment-from-6-months-to-14-days-good-news-for-iren?ref=yahoofinance&tlnk=yf-261204-pj9f66mc&.tsrc=rss",
+      "id": "1ebfcb8246edc403",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Centrus Stock Is Down 65% in a Year—The Questions Its Investor Day Has to Answer Monday",
+      "link": "https://www.marketbeat.com/articles/centrus-stock-is-down-65-in-a-yearthe-questions-its-investor-day-has-to-answer-monday/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-04T14:50:57+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "5be404260159cbd3",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Sinks 9% as OpenAI Falls Behind Its Revenue Targets",
-      "link": "https://www.tikr.com/blog/iren-sinks-9-as-openai-falls-behind-its-revenue-targets?ref=yahoofinance&tlnk=yf-261204-8pgp3477&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:42:02+00:00",
-      "logo": "logos/IREN.svg"
+      "published": "2026-12-04T14:20:00+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "9fd00e97c3d9a390",
@@ -200,17 +255,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "1072bd603ee13a19",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "How Nu Holdings Turns a $1.10 Monthly Cost Into $17.70 of Revenue per Customer",
-      "link": "https://www.fool.com/investing/2026/12/04/how-nu-holdings-turns-monthly-cost-into-revenue-per-customer/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T09:50:02+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "c7bf18c3bc039dc0",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -222,17 +266,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "4a2923061ac90833",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "5 Best Growth Stocks to Buy Under $25",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-growth-stocks-buy-033904540.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T03:39:04+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "f57e3d8ea49eb613",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -242,17 +275,6 @@
       "source": "kalkine.com",
       "published": "2026-12-03T20:08:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "9fd37780a41354a2",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "3 Founder Led Stocks With Earnings Growth Over 19%",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-181033741.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-03T18:10:33+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "bb85756d842c5f89",
@@ -299,28 +321,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "75cc93867c566e3c",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco Will Buy All the Output From America’s First Laser Enrichment Plant",
-      "link": "https://247wallst.com/investing/2026/12/01/cameco-will-buy-all-the-output-from-americas-first-laser-enrichment-plant/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T18:42:50+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "a934a23c4ae9e1d0",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Lululemon Was the S&P 500’s Worst Stock Monday. Buy the Dip Before Dec. 8 Earnings?",
-      "link": "https://247wallst.com/investing/2026/12/01/lululemon-was-the-sp-500s-worst-stock-monday-buy-the-dip-before-dec-8-earnings/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T17:03:51+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "e021261dfdeca40a",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -343,14 +343,14 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "9362867455271701",
+      "id": "b9d1e7ba58cdacde",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "EML Payments Quotes 543,179 Ordinary Shares Following Performance Rights Vesting on 23 November 2026 - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWJJMHp1d1ViRmh5dTUxa004bFAyOUsyNEJ5alJBSXVZS1V5cTVvUjVkSmsyZXFqbEdUbVE4WDk0LThNbjFKRzZTei1kX0E3MWdOSTRhWnJNZFZOcEVSY01uNFNOZld6MFdRbWpNWEhVdjF4M1k3OVQ1aXF0bDFNN1VWMy1MMUNWLW5veklNWmVLZl9aUlNsMVE5UDIxOTV6WUY0SHlBMW04YU5aRFpYMGVlS05Gb0NneElZNDBmMUxjcnV6aHc0Q05yUG1YOE9XY3NzRGJwdlI?oc=5",
-      "source": "Kalkine",
-      "published": "2026-11-27T02:39:55+00:00",
+      "title": "Analysts Offer Insights on Technology Companies: Pony AI Inc. Sponsored ADR (PONY), EML Payments (OtherEMCHF) and Everpure (P) - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPejF5SDlDVzFLNWRDaDZxTTc2Mi1wTG5JdXV5bkFvZ09ncnZYeW45ak53SHo0LWpCbVMyd2taaUxYRkJCMmNDeFhKcmJKaTJZX19GY0Q1aklwWlZrWFlJLTBUWUJvRjZZamg3VkNCbGtWNENyNy16Slc0bVVMUXZWRXJObTlBVnhidzM4YjJQUHhjZVFwVlMyckMwMFhiLU43ZnFCMGZPLTQxR0xhS0FpMmxuTXZKb0FhcTQzSk4wWGJrT1ZNLXBSeHlXYnU0UlctOEpaYW5mRnVMS0JtS2xrMXRQNmJQenRfdlplSVZDbmtESUhEM01EcElfT1Y2WUd2YkZvdGV4bDQ1d0E1dnlYZlJtZTZFZDZScXhRMEltR1FyV2FWOGN5Ug?oc=5",
+      "source": "The Globe and Mail",
+      "published": "2026-11-21T08:00:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
