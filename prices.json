@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T21:23:44+00:00",
+  "updated": "2026-12-05T02:59:20+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6584,
-    "AUDUSD_change_pct": -0.7806,
-    "USDSGD": 1.2953,
-    "USDSGD_change_pct": 0.1144
+    "AUDUSD": 0.6586,
+    "AUDUSD_change_pct": -0.5196,
+    "USDSGD": 1.2951,
+    "USDSGD_change_pct": 0.0773
   },
   "quotes": {
     "NU": {
@@ -45,7 +45,7 @@
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-04T05:10:07+00:00",
+      "market_time": "2026-12-04T05:10:06+00:00",
       "stale": false
     },
     "ONON": {
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6584,
-      "previous_close": 0.66358,
-      "change_pct": -0.7806,
+      "price": 0.6586,
+      "previous_close": 0.66204,
+      "change_pct": -0.5196,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-04T21:23:30+00:00",
+      "market_time": "2026-12-05T00:29:34+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.2953,
-      "previous_close": 1.29382,
-      "change_pct": 0.1144,
+      "price": 1.2951,
+      "previous_close": 1.2941,
+      "change_pct": 0.0773,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-04T21:23:43+00:00",
+      "market_time": "2026-12-05T00:00:01+00:00",
       "stale": false
     },
     "^GSPC": {
@@ -125,7 +125,7 @@
       "currency": "USD",
       "exchange": "SNP",
       "long_name": "S&P 500",
-      "market_time": "2026-12-04T21:20:01+00:00",
+      "market_time": "2026-12-04T21:45:25+00:00",
       "stale": false
     }
   },
