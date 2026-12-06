@@ -1,71 +1,126 @@
 {
-  "updated": "2026-12-05T18:09:29Z",
+  "updated": "2026-12-06T00:14:06Z",
   "items": [
     {
-      "id": "7d625c8c2675f5e5",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html?.tsrc=rss",
+      "id": "f0c203fcb04e48b9",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T17:37:36+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-05T23:35:53+00:00",
+      "logo": "logos/ONON.svg"
     },
     {
-      "id": "e6b8194fdafcdd24",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
-      "link": "https://www.tikr.com/blog/musk-calls-a-2-trillion-budget-deficit-every-year-pretty-significant-interest-now-tops-defense-spending?ref=yahoofinance&tlnk=yf-261205-hm35f4qh&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T17:35:18+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "09595634fab5061a",
+      "id": "93aafb0eafe042ea",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies?.tsrc=rss",
+      "title": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
+      "link": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T16:01:02+00:00",
+      "published": "2026-12-05T23:20:24+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "fee0aaf51d233eb8",
+      "id": "828aec7c10252f7a",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
-      "link": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4&.tsrc=rss",
+      "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+      "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T15:56:48+00:00",
+      "published": "2026-12-05T23:17:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "8fc8c0d1b8cf7e2c",
+      "id": "82507c7fc1b1fee8",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla’s Fremont Optimus Line Is “Installed & Commissioned” at 1 Million a Year. But There’s a Price",
-      "link": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price?ref=yahoofinance&tlnk=yf-261205-9x384pp6&.tsrc=rss",
+      "title": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
+      "link": "https://247wallst.com/investing/2026/12/05/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-said-10-years-from-now-currency-in-the-conventional-sense-most-likely-will-not-be-relevant/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T15:24:04+00:00",
+      "published": "2026-12-05T22:16:37+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "51247653f81caa2b",
+      "id": "8ebefed508672378",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-still-looks-220744748.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T22:07:44+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "3e45f351a06bb5fa",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-      "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
+      "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+      "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-05T14:51:05+00:00",
+      "published": "2026-12-05T22:07:21+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "edc45c7e69e1d87b",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
+      "link": "https://www.tikr.com/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us?ref=yahoofinance&tlnk=yf-261205-w6955g6m&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T22:05:23+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b6327dfe6b1f4b37",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
+      "link": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T20:22:04+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "06d588d78b33ef0f",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco (TSX:CCO) Pullback Puts Its Valuation Case Back In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cameco-tsx-cco-pullback-puts-190726396.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T19:07:26+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "463a83f3888bff4c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be “Run by Monkeys”",
+      "link": "https://247wallst.com/investing/2026/12/05/david-sacks-on-warren-buffett-he-wanted-businesses-simple-enough-to-be-run-by-monkeys/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T18:17:07+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "68a4709c93d7b712",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-05T18:04:56+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "830c02880c9667d3",
@@ -79,17 +134,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "cef28fec69157b93",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
-      "link": "https://247wallst.com/investing/2026/12/05/if-you-had-invested-10000-in-tesla-instead-of-an-sp-500-etf-how-much-would-you-have-today/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T14:33:46+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "e7f3f10cd43e0fc6",
       "ticker": "NU",
       "symbol": "NU",
@@ -99,17 +143,6 @@
       "source": "News",
       "published": "2026-12-05T14:12:47+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "eb8697d5f16310f1",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T14:00:00+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "fcbbf38ccb79d1d1",
@@ -255,17 +288,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "c7bf18c3bc039dc0",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Westinghouse Is Heading for an IPO. Here’s What Cameco Shareholders Should Watch Before It Prices.",
-      "link": "https://www.fool.com/investing/2026/12/03/westinghouse-is-heading-for-an-ipo-heres-what-cameco-shareholders-should-watch-before-it-prices/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T03:51:02+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "f57e3d8ea49eb613",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -288,17 +310,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "330e06c52633eaf4",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Uranium’s Sell-Off May Be Overshadowing Its Long-Term Demand Story",
-      "link": "https://www.marketbeat.com/articles/uraniums-sell-off-may-be-overshadowing-its-long-term-demand-story/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-03T15:30:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "633522dcc70abb1e",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -308,17 +319,6 @@
       "source": "Stock Titan",
       "published": "2026-12-03T13:10:00+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "48ffa827da144d73",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Hershey vs. On: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/01/hershey-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-01T23:13:57+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "e021261dfdeca40a",
