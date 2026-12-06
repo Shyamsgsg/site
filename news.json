@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-06T00:14:06Z",
+  "updated": "2026-12-06T07:47:05Z",
   "items": [
+    {
+      "id": "53be8cbb878fc181",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+      "link": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T04:37:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2dca15255cfbb0e1",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T04:30:06+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b74901042857e3b1",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
+      "link": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T03:55:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "78a93c9e0629f522",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T03:17:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "be55fcb34c77c985",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T02:03:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "1b56603c34b9eb5e",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
+      "link": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T00:45:10+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5349d5a297aa0538",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Elon Musk’s Tesla Stake Has Lost $55 Billion Since Last December. Pledged Shares Fell to 207 Million From 236 Million",
+      "link": "https://www.tikr.com/blog/elon-musks-tesla-stake-has-lost-56-billion-since-last-december-pledged-shares-fell-to-207-million-from-236-million?ref=yahoofinance&tlnk=yf-261205-43h5m3c2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T00:20:31+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c0b3302318467721",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Musk Says “Demand Exceeds Production Right Now” at Tesla. Europe’s November Numbers Back Him",
+      "link": "https://www.tikr.com/blog/musk-says-demand-exceeds-production-right-now-at-tesla-europes-november-numbers-back-him?ref=yahoofinance&tlnk=yf-261205-f7wxv5x4&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T00:20:28+00:00",
+      "logo": "logos/GOOG.svg"
+    },
     {
       "id": "f0c203fcb04e48b9",
       "ticker": "ONON",
@@ -13,83 +101,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "93aafb0eafe042ea",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
-      "link": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T23:20:24+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "828aec7c10252f7a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
-      "link": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T23:17:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "82507c7fc1b1fee8",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-      "link": "https://247wallst.com/investing/2026/12/05/elon-musk-told-tesla-shareholders-money-is-so-necessary-today-but-said-10-years-from-now-currency-in-the-conventional-sense-most-likely-will-not-be-relevant/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T22:16:37+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "8ebefed508672378",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-still-looks-220744748.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T22:07:44+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "3e45f351a06bb5fa",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
-      "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T22:07:21+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "edc45c7e69e1d87b",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
-      "link": "https://www.tikr.com/blog/musk-says-ai-wont-shrink-teslas-software-team-others-say-it-will-but-thats-not-true-of-us?ref=yahoofinance&tlnk=yf-261205-w6955g6m&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T22:05:23+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "b6327dfe6b1f4b37",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
-      "link": "https://www.tikr.com/blog/intel-is-up-45-in-a-year-doubling-its-server-chip-capacity-is-still-not-enough-time-to-buy?ref=yahoofinance&tlnk=yf-261205-m9fv249f&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T20:22:04+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "06d588d78b33ef0f",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -99,17 +110,6 @@
       "source": "News",
       "published": "2026-12-05T19:07:26+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "463a83f3888bff4c",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be “Run by Monkeys”",
-      "link": "https://247wallst.com/investing/2026/12/05/david-sacks-on-warren-buffett-he-wanted-businesses-simple-enough-to-be-run-by-monkeys/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T18:17:07+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "68a4709c93d7b712",
@@ -321,6 +321,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-03T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "e021261dfdeca40a",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -340,17 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1ZtMGRkVEZxMVFxMnZhTm9BVmxfSTN5dHpUMlpMM3pfdUxibml6MTRQVGEwSVUxVm5aT1dPeUxWdC12SmQ2TVBBVWJKMlI0SHdPV3R4OXJZNlFpNE91TTRNTHFHWmpUMUdvV2s1NjdDOE5McldLa3lGZnFYNXZjaG9UdS1pS0JLcDN1MHdDZU1vRjFJN1FFSUk0TzFMVG5GZThqa0NhaGE4UVRFbGVuTXFNVTdEUFpQWDFoWHItVHFQLU9QV2k2Wjl5TG45bmJsbkRESzZXbmdEUDdnNmfSAeMBQVVfeXFMTk1Ta1RObHN1SmNmc3Q3akltU3hXWG1GaGFhWlF4TmZUb0xma0xXT0tVVkswNnZyM1hxLXF5em1WeW1uRVFXUGFpdm9CUkpQQjJyMXNBMkM1N3hvT3BPVDN4N1NMS3VNYWdKa2Y5SHJqZmpGNnJCaUZWZTRTMUVWQUI3SzJUVkozSHp5NHpwR3NqNG5CMnhkX3BiUnhrRkRkMWVoQUlpMXktYUZpUDNmQXp6LU9fVWdNblY2Ymh5eDJlTlNwSEN4c0NRZURWRHJLM0ZQTVV5bl8xNFZ0WHJpUURycFk?oc=5",
       "source": "Simply Wall St",
       "published": "2026-11-29T23:32:02+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "b9d1e7ba58cdacde",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Analysts Offer Insights on Technology Companies: Pony AI Inc. Sponsored ADR (PONY), EML Payments (OtherEMCHF) and Everpure (P) - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPejF5SDlDVzFLNWRDaDZxTTc2Mi1wTG5JdXV5bkFvZ09ncnZYeW45ak53SHo0LWpCbVMyd2taaUxYRkJCMmNDeFhKcmJKaTJZX19GY0Q1aklwWlZrWFlJLTBUWUJvRjZZamg3VkNCbGtWNENyNy16Slc0bVVMUXZWRXJObTlBVnhidzM4YjJQUHhjZVFwVlMyckMwMFhiLU43ZnFCMGZPLTQxR0xhS0FpMmxuTXZKb0FhcTQzSk4wWGJrT1ZNLXBSeHlXYnU0UlctOEpaYW5mRnVMS0JtS2xrMXRQNmJQenRfdlplSVZDbmtESUhEM01EcElfT1Y2WUd2YkZvdGV4bDQ1d0E1dnlYZlJtZTZFZDZScXhRMEltR1FyV2FWOGN5Ug?oc=5",
-      "source": "The Globe and Mail",
-      "published": "2026-11-21T08:00:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
