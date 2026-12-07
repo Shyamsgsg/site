@@ -1,82 +1,148 @@
 {
-  "updated": "2026-12-07T00:22:10Z",
+  "updated": "2026-12-07T13:47:50Z",
   "items": [
     {
-      "id": "e02b704581f5ddc0",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T21:50:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "e94e2999221380ee",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Broadcom's $115B AI promise faces its biggest test yet",
-      "link": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T21:33:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "214cc305ad6337e7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-turning-google-search-211028314.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T21:10:28+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "2de94abf4bf39938",
+      "id": "093cd39882c59843",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-      "link": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8&.tsrc=rss",
+      "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T21:05:18+00:00",
+      "published": "2026-12-07T13:36:42+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "3fcfa73d81b1f4ec",
+      "id": "cffd7e7f51c274f0",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss",
+      "title": "Winners and losers of the failed Tesla-SpaceX merger",
+      "link": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T20:36:38+00:00",
+      "published": "2026-12-07T13:34:47+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "5387a149e4dcc5f6",
+      "id": "dec1137b5cfe4f38",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
-      "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w&.tsrc=rss",
+      "title": "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock",
+      "link": "https://247wallst.com/investing/2026/12/07/prediction-2028-could-be-a-huge-year-for-this-magnificent-7-stock/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T20:05:20+00:00",
+      "published": "2026-12-07T13:33:20+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "57f8bd261f4ee1f8",
+      "id": "4ff4021dba275f65",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google Wants to Know You \"Extremely Well.\" That's Alphabet's Biggest Moat in the AI Agent Race.",
+      "link": "https://www.fool.com/investing/2026/12/07/google-wants-to-know-you-extremely-well-alphabet-biggest-moat-in-the-ai-agent-race/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T13:28:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6082cf691bef42db",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Why EVs Became So Popular (Again)",
-      "link": "https://thehustle.videonest.co/videos/1786819/why-evs-became-so-popular-again--pwh2ZHo-B?.tsrc=rss",
+      "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
+      "link": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T19:32:51+00:00",
+      "published": "2026-12-07T13:18:48+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "bf87f46fb6b04d36",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
+      "link": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T13:13:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f66cd6fce6b6e714",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "What Is Driving Broadcom Stock?",
+      "link": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T13:00:49+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d1665fdc8c51d5a2",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
+      "link": "https://finance.yahoo.com/technology/ai/articles/uipath-brings-enterprise-agentic-ai-130000729.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T13:00:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "54a0fe085eb9040b",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "This Week In Digital Payment",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/week-digital-payment-euronet-upgrade-123728392.html?.tsrc=rss",
+      "source": "Euronet and Upgrade Expand Revolving Credit Accessibility",
+      "published": "2026-12-07T12:37:28+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "300652c2bf73b660",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Veteran Investor George Noble Is Short Nvidia: It “Could Be a $30 Stock.” Here’s the Downside Scenario",
+      "link": "https://www.tikr.com/blog/veteran-investor-george-noble-is-short-nvidia-it-could-be-a-30-stock-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261207-g253x639&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T12:20:17+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "883b79bfa9ec8f48",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T12:11:39+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "e61a08c98a2467d2",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T05:04:00+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1d4bd2aebd5eb27a",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T01:02:11+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "3803f457325f5153",
@@ -88,17 +154,6 @@
       "source": "News",
       "published": "2026-12-06T19:00:07+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "a3277b24fff6bbf6",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
-      "link": "https://finance.yahoo.com/m/aa4f809f-faac-3ad8-b6a2-40dced3c2dcd/tesla-owners-have-a-new.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T18:07:00+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "d64fe3fddd1d9b81",
@@ -156,17 +211,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "830c02880c9667d3",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "SpaceX Is Building 3GW on “If You Build It, They Will Come.” GPU Rents Just Eased 10%, per SemiAnalysis",
-      "link": "https://www.tikr.com/blog/spacex-is-building-3gw-on-if-you-build-it-they-will-come-gpu-rents-just-eased-10-per-semianalysis?ref=yahoofinance&tlnk=yf-261205-9gw48pjq&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T14:35:36+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "e7f3f10cd43e0fc6",
       "ticker": "NU",
       "symbol": "NU",
@@ -176,17 +220,6 @@
       "source": "News",
       "published": "2026-12-05T14:12:47+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "fcbbf38ccb79d1d1",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN’s AI Cloud Revenue Hit $200 Million as Its Next Milestone Slipped",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-ai-cloud-revenue-hit-130047343.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T13:00:47+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "a16d2bf24655cb20",
@@ -222,39 +255,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "22beb380d294e610",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-      "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T03:24:51+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1ebcbec1b2362e01",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN (IREN) Draws Fresh AI Attention As Sector Caution Tests The Story",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-iren-draws-fresh-ai-031631039.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T03:16:31+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "4dfe270a49974586",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "The Founder Who Turned a Bulletproof Banking Door Into a 140 Million Customer Empire — And Now He’s Coming for the U.S.",
-      "link": "https://www.fool.com/investing/2026/12/04/the-founder-who-turned-a-bulletproof-banking-door-into-a-140-million-customer-empire-and-now-he-s-coming-for-the-u-s/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T02:20:02+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "16f0e33a736cb095",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -288,6 +288,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-04T07:50:45+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "f57e3d8ea49eb613",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -319,17 +330,6 @@
       "source": "Stock Titan",
       "published": "2026-12-03T13:10:00+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "8efcc3ead6afa6d2",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-03T08:00:00+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "e021261dfdeca40a",
