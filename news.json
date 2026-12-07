@@ -1,27 +1,104 @@
 {
-  "updated": "2026-12-06T17:58:42Z",
+  "updated": "2026-12-07T00:22:10Z",
   "items": [
     {
-      "id": "7796d6974586d35a",
+      "id": "e02b704581f5ddc0",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy and Hold for 10 Years.",
-      "link": "https://www.fool.com/investing/2026/12/06/not-ionq-not-rigetti-this-is-the-quantum-stock-id-buy-and-hold-for-10-years/?.tsrc=rss",
+      "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+      "link": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T17:05:02+00:00",
+      "published": "2026-12-06T21:50:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "33afea2d85f195e0",
+      "id": "e94e2999221380ee",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
-      "link": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
+      "title": "Broadcom's $115B AI promise faces its biggest test yet",
+      "link": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T15:21:21+00:00",
+      "published": "2026-12-06T21:33:00+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "214cc305ad6337e7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "What Is Alphabet (GOOGL) Turning Google Search Into By 2027?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-turning-google-search-211028314.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T21:10:28+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "2de94abf4bf39938",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+      "link": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T21:05:18+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "3fcfa73d81b1f4ec",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T20:36:38+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "5387a149e4dcc5f6",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
+      "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T20:05:20+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "57f8bd261f4ee1f8",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Why EVs Became So Popular (Again)",
+      "link": "https://thehustle.videonest.co/videos/1786819/why-evs-became-so-popular-again--pwh2ZHo-B?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T19:32:51+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "3803f457325f5153",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Will Your Holiday Sneakers Cost More? JD Sports CEO Says Brands Are Eating Tariffs for Now",
+      "link": "https://finance.yahoo.com/economy/policy/articles/holiday-sneakers-cost-more-jd-190007437.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T19:00:07+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "a3277b24fff6bbf6",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+      "link": "https://finance.yahoo.com/m/aa4f809f-faac-3ad8-b6a2-40dced3c2dcd/tesla-owners-have-a-new.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-06T18:07:00+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "d64fe3fddd1d9b81",
@@ -35,70 +112,15 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "ed45b46dc570f705",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Jim Cramer singles out one stock from Buffett's investing empire",
-      "link": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
+      "id": "69bedf89098acf0b",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "George Soros, Cathie Wood and Another Famous Investor Own Cameco. Here’s Who Bought Recently",
+      "link": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-cameco-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261206-frxg5vwr&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-06T14:03:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "960e5598a3538ed8",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Jim Chanos Says Uber “Trades at Only 2x Revenues,” About What Waymo Is Worth. That’s a Warning for Tesla",
-      "link": "https://www.tikr.com/blog/jim-chanos-says-uber-trades-at-only-2x-revenues-about-what-waymo-is-worth-thats-a-warning-for-tesla?ref=yahoofinance&tlnk=yf-261206-hc4hc6hv&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T13:51:06+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "bbec977bcad30307",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Billionaire Ron Baron’s Baron Capital Has 36.6% of Its $59.8 Billion Stock Portfolio in One Stock, SpaceX",
-      "link": "https://247wallst.com/investing/2026/12/06/billionaire-ron-barons-baron-capital-has-36-6-of-its-59-8-billion-stock-portfolio-in-one-stock-spacex/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T13:48:17+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "3ff056f53460b385",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
-      "link": "https://www.fool.com/investing/2026/12/06/here-s-when-betting-markets-expect-a-spacex-tesla-merger-to-happen/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T13:00:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "aa3a6b3abf7c25f5",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Business People: C.H. Robinson taps former Tesla exec to lead HR",
-      "link": "https://www.twincities.com/2026/12/06/business-people-general-mills-announces-senior-leadership-appointments/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T12:13:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "efc7104e1879d6b4",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla (TSLA) Sets New FSD And Optimus Timelines As Cybercab Plan Takes Shape",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-sets-fsd-optimus-110909967.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T11:09:09+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-06T13:35:07+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "f0c203fcb04e48b9",
@@ -253,28 +275,6 @@
       "source": "BNN Bloomberg",
       "published": "2026-12-04T16:17:05+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "4d5da67e59b97686",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "VSXY or ONON: Which Is the Better Value Stock Right Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/vsxy-onon-better-value-stock-154003449.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T15:40:03+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "1ebfcb8246edc403",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Centrus Stock Is Down 65% in a Year—The Questions Its Investor Day Has to Answer Monday",
-      "link": "https://www.marketbeat.com/articles/centrus-stock-is-down-65-in-a-yearthe-questions-its-investor-day-has-to-answer-monday/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-04T14:20:00+00:00",
-      "logo": "logos/CCJ.svg"
     },
     {
       "id": "9a1e0314979ac770",
