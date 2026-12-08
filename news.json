@@ -1,93 +1,192 @@
 {
-  "updated": "2026-12-07T13:47:50Z",
+  "updated": "2026-12-08T04:28:07Z",
   "items": [
     {
-      "id": "093cd39882c59843",
+      "id": "9b874a02d59c35cb",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:36:42+00:00",
+      "published": "2026-12-08T04:16:20+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "cffd7e7f51c274f0",
+      "id": "1ae17a14851b0397",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Winners and losers of the failed Tesla-SpaceX merger",
-      "link": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html?.tsrc=rss",
+      "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+      "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:34:47+00:00",
+      "published": "2026-12-08T04:00:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "dec1137b5cfe4f38",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock",
-      "link": "https://247wallst.com/investing/2026/12/07/prediction-2028-could-be-a-huge-year-for-this-magnificent-7-stock/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T13:33:20+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "4ff4021dba275f65",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Google Wants to Know You \"Extremely Well.\" That's Alphabet's Biggest Moat in the AI Agent Race.",
-      "link": "https://www.fool.com/investing/2026/12/07/google-wants-to-know-you-extremely-well-alphabet-biggest-moat-in-the-ai-agent-race/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T13:28:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6082cf691bef42db",
+      "id": "f304d64e85b437f9",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
-      "link": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/?.tsrc=rss",
+      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:18:48+00:00",
+      "published": "2026-12-08T03:59:24+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "bf87f46fb6b04d36",
+      "id": "5706b6f1fcfca103",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
-      "link": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?.tsrc=rss",
+      "title": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here’s What Went Wrong",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-shares-just-hit-034109640.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:13:02+00:00",
+      "published": "2026-12-08T03:41:09+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "f66cd6fce6b6e714",
+      "id": "0d72aade90f867a4",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+      "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-08T03:03:00+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "655272ea8aaa93d3",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "What Is Driving Broadcom Stock?",
-      "link": "https://www.trefis.com/stock/avgo/articles/631846/what-is-driving-broadcom-stock/2026-12-07?.tsrc=rss",
+      "title": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+      "link": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:00:49+00:00",
+      "published": "2026-12-08T01:41:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "d1665fdc8c51d5a2",
+      "id": "c2aa26cdee8b8df8",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments (ASX:EML): Payments Group's Chart Responds to Its Trading Update - Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU5hc0hVRnF6VzVOMVoyMlgweVZOWDliZTRXazJrZ1ZVeGdmdXg0SWdzclVpRXhZaUttYWR4dEV0eFowdnBvdEhIZ0I3b0NXNUpmMGprTEpvR09SODBYZ09GUlpwY184N3JXY2hmOFdETVZJdjhQMWEyczVaUThac1h4VjUtWnl1MS1TbWRXd29fRHA2ZjJPZkpxbnU0bDU3UnZ6QjBjUjBLWWd0a0JhZWFEREc3UmdUOXdNamNMOGZrd3BM?oc=5",
+      "source": "Kalkine Media",
+      "published": "2026-12-08T01:23:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "81e22e8046dd799c",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
-      "link": "https://finance.yahoo.com/technology/ai/articles/uipath-brings-enterprise-agentic-ai-130000729.html?.tsrc=rss",
+      "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+      "link": "https://finance.yahoo.com/technology/articles/amazon-favored-build-uk-biggest-000209506.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-07T13:00:00+00:00",
+      "published": "2026-12-08T00:02:09+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "7b22b590cda8f50f",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+      "link": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T23:39:51+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d326b8e07e895f97",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Waymo’s Sensor Stack Is “an Albatross,” Says Top VC Steve Jurvetson. That’s a Warning for Alphabet",
+      "link": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T22:43:07+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a9efa406d2973cde",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Wall Street is sorting the AI trade by who can pay for it",
+      "link": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T22:22:10+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a8f90c1be54abceb",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Limited (ASX:EML) Share Price, Forecast & Analysis - Stocks Down Under",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNFdsamVsRmd4MGhYV3hXYm9jekREODgxS2NjNTh3dHQyTW4wMEl2QlZwYUZWblFjZUhyQ00ybzJ3blByMmF5c1VFSjlDT19JYlFIRVJCN2djNzgwN0dHMURYRnNXUXh4?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-07T22:08:43+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "a3f30b115c105758",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+      "link": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T21:38:21+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "bcc0c0f1488f39df",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius, CoreWeave, and IREN compared: balance sheet, growth, and risk",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-iren-compared-balance-212522839.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T21:25:22+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "169c1f4c1cc723eb",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bougainville Copper Ltd (ASX:BOC) Share Price, Forecast & Analysis - Stocks Down Under",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUR3UkdpTUN6LWlaS0g1YkgzZWZ4Q3J1SUlfTG5fY2Z1bHdCRTVqejY4c1pLb0pyelJDMzJIMkhpUUNfWW9HREFYMl9zU0ZWUEtrYVk5Tk5lUUdKanZidVNQMkZNMHZfcS14Mw?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-07T19:37:14+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "0ffce08e352251ce",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Can Energy Fuels' Uranium Production Strategy Deliver Sustained Growth?",
+      "link": "https://finance.yahoo.com/energy/articles/energy-fuels-uranium-production-strategy-152400549.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T15:24:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "7dd1c8ce7b24232b",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/07/cameco-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-07T14:57:25+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "54a0fe085eb9040b",
@@ -99,50 +198,6 @@
       "source": "Euronet and Upgrade Expand Revolving Credit Accessibility",
       "published": "2026-12-07T12:37:28+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "300652c2bf73b660",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Veteran Investor George Noble Is Short Nvidia: It “Could Be a $30 Stock.” Here’s the Downside Scenario",
-      "link": "https://www.tikr.com/blog/veteran-investor-george-noble-is-short-nvidia-it-could-be-a-30-stock-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261207-g253x639&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T12:20:17+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "883b79bfa9ec8f48",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T12:11:39+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "e61a08c98a2467d2",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T05:04:00+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1d4bd2aebd5eb27a",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/vara-kept-iren-bet-bitcoin-010211294.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-07T01:02:11+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "3803f457325f5153",
@@ -189,28 +244,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "06d588d78b33ef0f",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco (TSX:CCO) Pullback Puts Its Valuation Case Back In Focus",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cameco-tsx-cco-pullback-puts-190726396.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T19:07:26+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "68a4709c93d7b712",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T18:04:56+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "e7f3f10cd43e0fc6",
       "ticker": "NU",
       "symbol": "NU",
@@ -255,6 +288,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "9933a3d0265bbb63",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Company (the) Stock Price Forecast. Should You Buy EML? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TNVF5RUtERGJ2cXROdDRJSVNNNjNMdXhScUlUN2lfN3ZsYzVYNk84Tkx4VWp2bEFuX3M2NHdTaGt3emRZeTdN?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-04T22:29:19+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "16f0e33a736cb095",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -288,6 +332,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "bcdc2cb6c8189d1f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-04T10:20:14+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "8efcc3ead6afa6d2",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -296,61 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
       "source": "StockInvest.us",
       "published": "2026-12-04T07:50:45+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "f57e3d8ea49eb613",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "A Closer Look at Eastern Company (NASDAQ:EML) Near Its 52-Week High: Aerospace Acquisitions, Backlog and Margin - kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb29EVkZmWDEzQXp5QkpxUF9wYVlZX1JmYVB0WFpyNHllU24xNEtlZW81ZzhLNW9oTUpaVXRoaERqQ05YbTN5dEpDWEFoNndTbVp4Z2U4b3lYM2JTTV8tUGFBUDI1dDVKUU9fTEhLb1lhcXp0OHNDNE1wM3huN2I1OGNGTG1hck1LbHRMbEI5YlUyeVB3ZGp0UWtEMWhTOWFCOExIeklZWHFoeWZZd0pBTWRmemNjaHctdk9OZzFmMGxjNDhBZnZCLU00blNKRWlPU1hCaDZtS0YtZmc?oc=5",
-      "source": "kalkine.com",
-      "published": "2026-12-03T20:08:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "bb85756d842c5f89",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha: Share Price Is Down, But No Reason For That To Change (NYSE:BOC) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWwzTDNxZHFzWEVvNDlCaWpMU2xZYlVvOEFfM3drbFFiU21SX1VXUTJvTVpJZllwUlEyQnk0LUdmelpSRnhZT2pISU55cjFaZmxlTFBHdTloUUFJYVlXOWJfYmdTaHJ1clZHWXhjNmwzVU1JNXhBQUszY0Q1a1hFTUdNVnBjOHhmeHpOczgxTzVxV2pSdHNJcXhlQy1CLWpCdnJlVzh2QmVSUQ?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-03T17:20:54+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "633522dcc70abb1e",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC HK Holdings (BHKLY) Stock News & Updates - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11TDJzcFhxaWVtNHowSDVJR0prdDdRaDFaeUVOd21HMGNfSWlESTNfU0NqRV9vRzJtMVlaTDRwQmQzcFpjWm5ybGp3NFZVTVE?oc=5",
-      "source": "Stock Titan",
-      "published": "2026-12-03T13:10:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "e021261dfdeca40a",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments (ASX:EML) Chairman Makes Bold Insider Share Move - Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFQ5amdVU3hTMmpTanVfaVZyMkctdjdsZFZ0T1V2SXRZcmptUXViX0RGTGVXNmxrNG1jZVFXU0cwdnZuM0U2dTJpT3FTMFN3OTZTSnRlNWpRYUxXYkJrYXFlNjJ2M2ItZnNaajF3dGdveUNoZmhuU20waFhNXzRNYnpmcFNMRFIzXzBqakltcVZlOXRidkFDN2hjZDdwTF9VX1VESVhfMA?oc=5",
-      "source": "Kalkine Media",
-      "published": "2026-11-30T00:32:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "7e4c88000344cd20",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Executive Chairman of EML Payments Picks Up 81% More Stock - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1ZtMGRkVEZxMVFxMnZhTm9BVmxfSTN5dHpUMlpMM3pfdUxibml6MTRQVGEwSVUxVm5aT1dPeUxWdC12SmQ2TVBBVWJKMlI0SHdPV3R4OXJZNlFpNE91TTRNTHFHWmpUMUdvV2s1NjdDOE5McldLa3lGZnFYNXZjaG9UdS1pS0JLcDN1MHdDZU1vRjFJN1FFSUk0TzFMVG5GZThqa0NhaGE4UVRFbGVuTXFNVTdEUFpQWDFoWHItVHFQLU9QV2k2Wjl5TG45bmJsbkRESzZXbmdEUDdnNmfSAeMBQVVfeXFMTk1Ta1RObHN1SmNmc3Q3akltU3hXWG1GaGFhWlF4TmZUb0xma0xXT0tVVkswNnZyM1hxLXF5em1WeW1uRVFXUGFpdm9CUkpQQjJyMXNBMkM1N3hvT3BPVDN4N1NMS3VNYWdKa2Y5SHJqZmpGNnJCaUZWZTRTMUVWQUI3SzJUVkozSHp5NHpwR3NqNG5CMnhkX3BiUnhrRkRkMWVoQUlpMXktYUZpUDNmQXp6LU9fVWdNblY2Ymh5eDJlTlNwSEN4c0NRZURWRHJLM0ZQTVV5bl8xNFZ0WHJpUURycFk?oc=5",
-      "source": "Simply Wall St",
-      "published": "2026-11-29T23:32:02+00:00",
       "logo": "logos/EML.svg"
     },
     {
