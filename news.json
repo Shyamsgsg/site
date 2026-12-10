@@ -1,16 +1,148 @@
 {
-  "updated": "2026-12-09T21:19:53Z",
+  "updated": "2026-12-10T09:49:01Z",
   "items": [
     {
-      "id": "3363905febc225da",
+      "id": "bdf70777c19a0a00",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Rivian’s D2 Robotaxi Tackles Forgotten Phones — A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans",
-      "link": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3?.tsrc=rss",
+      "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+      "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-09T21:08:35+00:00",
+      "published": "2026-12-10T08:53:01+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e8bfd417a2de0b7a",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
+      "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T08:15:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5f64f0227a3daf8c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T08:12:56+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c676d4dee2fd0268",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T07:42:36+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "082c16e376e35ec1",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T07:38:10+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8148253a6acdf7cb",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T07:35:47+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1ad981adb6b094c6",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T06:05:31+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "ce151f7376572208",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T05:25:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "94937143f1af7243",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+      "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T05:03:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "d3b8420d2e48ef1e",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
+      "link": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T04:19:58+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "001e2b148a5d0aa6",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
+      "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T03:33:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "eedb84e88b04808f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "(BOC) Movement as an Input in Quant Signal Sets - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORmtQcnAySHU4Skt0ZTRSUU1rRlBQSmxRY1RSa1ZJZFNJYV82Q0VDWHZNQnJMcDU0YmVubXdLUTduNlBMbEhPeTdfUmxVeXd4dTc4aWNmb3UyQkJ0amhpYUxIVkVrZkZ1MUQ1NEpTLUpsb05VZ2VJUTgxTVdqZlptWF9xdk9ZcWZtZDhYT25fV1Z5Q3VXRU1rUzFsUnJuNnBkY3NzRU5nT0JlNkxvVm1ZM2xES3dUSGVaUGY4Sjg3V09RcUU?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-09T22:50:02+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "d804d4212467d837",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Why CoreWeave, Data Center Stocks Aren’t Rattled by New Senate Bill",
+      "link": "https://finance.yahoo.com/m/a2210b93-95b2-3115-aa5b-ed529777d6cd/why-coreweave%2C-data-center.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-09T21:33:00+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "fb123947509c5402",
@@ -24,39 +156,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "d0309001b691ebab",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Cathie Wood makes a surprising shift from Nvidia to AMD",
-      "link": "https://finance.yahoo.com/technology/articles/cathie-wood-makes-surprising-shift-204239804.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:42:39+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6edbe736f8e0bf59",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Google makes a bold move in the quantum computing race",
-      "link": "https://finance.yahoo.com/technology/ai/articles/google-makes-bold-move-quantum-204206028.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:42:06+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "71bc23d6f854f5a5",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Bitcoin Pares Surge On Fed Decision, ETFs Rebound. GameStop Sells BTC Holdings.",
-      "link": "https://finance.yahoo.com/m/f4bc51d6-645c-32fe-bf42-50f0d6660b08/bitcoin-pares-surge-on-fed.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:41:34+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "a7e7449adc45880c",
       "ticker": "NU",
       "symbol": "NU",
@@ -66,61 +165,6 @@
       "source": "News",
       "published": "2026-12-09T20:38:47+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "49a306e5472c227d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-203553332.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:35:53+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "40639f1ca0e72e1e",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "How Neocloud Capex Cuts At IREN (IREN) Have Changed Its Investment Story",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-capex-cuts-iren-iren-201329128.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:13:29+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "09d67ffe582e3981",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla (TSLA) Could Be 39% Below Fair Value On Merger Talks Collapse",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-39-below-201215296.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:12:15+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "73f01c49f19ea319",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Opinion: Musk Sees “Universal Epic Income in 5 to 10 Years.” Grok and Optimus Have to Deliver It First",
-      "link": "https://www.tikr.com/blog/opinion-musk-sees-universal-epic-income-in-5-to-10-years-grok-and-optimus-have-to-deliver-it-first?ref=yahoofinance&tlnk=yf-261209-5jmf7x5j&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:09:14+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "cf1ecef00abd1fc4",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian",
-      "link": "https://247wallst.com/investing/2026/12/09/rivian-just-lost-nearly-800-million-in-market-value-in-a-day-despite-unveiling-a-robotaxi-built-for-uber-heres-what-it-means-for-a-65-year-old-with-100000-in-rivian/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T19:55:32+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "fd36999629278324",
@@ -156,17 +200,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "2d51e73f157425bb",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Musk Sees GPU Rents “Increase Significantly.” IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
-      "link": "https://www.tikr.com/blog/musk-sees-gpu-rents-increase-significantly-iren-rented-microsoft-its-biggest-block-at-9-7-million-per-mw?ref=yahoofinance&tlnk=yf-261209-84m44whp&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T18:35:34+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "754a64f1fae7d861",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -176,28 +209,6 @@
       "source": "News",
       "published": "2026-12-09T18:04:00+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "ccedfe043ba176ae",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Riot Platforms Dropped 11% in a Week: Northland Says It Could Double in the Next 12 Months",
-      "link": "https://www.tikr.com/blog/riot-platforms-dropped-14-in-a-week-northland-says-it-could-double-in-the-next-12-months?ref=yahoofinance&tlnk=yf-261209-chfq8frj&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T17:50:56+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "83e0be468494dffd",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Canaccord’s Kingsley Crane Just Set a $190 Target on Nebius. The Stock Is Up 4%. Here’s What It Means for a 65-Year-Old With $150,000 in Nebius",
-      "link": "https://247wallst.com/investing/2026/12/09/canaccords-kingsley-crane-just-set-a-190-target-on-nebius-the-stock-is-up-4-heres-what-it-means-for-a-65-year-old-with-150000-in-nebius/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T17:50:23+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "d3fc926542936393",
@@ -297,17 +308,6 @@
       "source": "Yahoo Finance UK",
       "published": "2026-12-08T14:50:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "169c1f4c1cc723eb",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper Ltd (ASX:BOC) Share Price, Forecast & Analysis - Stocks Down Under",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zVUR3UkdpTUN6LWlaS0g1YkgzZWZ4Q3J1SUlfTG5fY2Z1bHdCRTVqejY4c1pLb0pyelJDMzJIMkhpUUNfWW9HREFYMl9zU0ZWUEtrYVk5Tk5lUUdKanZidVNQMkZNMHZfcS14Mw?oc=5",
-      "source": "Stocks Down Under",
-      "published": "2026-12-08T07:17:37+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "c2aa26cdee8b8df8",
