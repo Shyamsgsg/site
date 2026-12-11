@@ -1,126 +1,258 @@
 {
-  "updated": "2026-12-10T09:49:01Z",
+  "updated": "2026-12-11T05:57:57Z",
   "items": [
     {
-      "id": "bdf70777c19a0a00",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
-      "link": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T08:53:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "e8bfd417a2de0b7a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-      "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T08:15:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "5f64f0227a3daf8c",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T08:12:56+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "c676d4dee2fd0268",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
-      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T07:42:36+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "082c16e376e35ec1",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’",
-      "link": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T07:38:10+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "8148253a6acdf7cb",
+      "id": "953362c855dd04db",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-funding-risks-explained-coreweave-073547926.html?.tsrc=rss",
+      "title": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+      "link": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-10T07:35:47+00:00",
+      "published": "2026-12-11T04:30:55+00:00",
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "1ad981adb6b094c6",
+      "id": "b8dfcf5a70ebc10a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-11T04:17:55+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "c3ba2ac98d8534bc",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+      "link": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-11T03:21:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "06b2635c3518b49c",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+      "link": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-11T03:20:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "c6859a955d8541fc",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Neocloud stocks fall after-hours as Nscale delays $45 bln Anthropic project",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html?.tsrc=rss",
+      "title": "Applied Digital (APLD) is Taking Another Hit. Here’s What Happened",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-taking-another-031637118.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-10T06:05:31+00:00",
+      "published": "2026-12-11T03:16:37+00:00",
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "ce151f7376572208",
+      "id": "21af0b69bedfe8bd",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/makes-tesla-tsla-compelling-trillion-025524881.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-11T02:55:24+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "28c9570264b5c0e4",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-10T05:25:00+00:00",
+      "published": "2026-12-11T02:45:57+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "94937143f1af7243",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-      "link": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T05:03:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "d3b8420d2e48ef1e",
+      "id": "db3fcf597951f976",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "CRWV, IREN, NBIS Dip As Nvidia Warns Neocloud Funding Risks, Says ‘Adverse Market Conditions’ Could Further Constrain Financing",
-      "link": "https://stocktwits.com/news-articles/markets/equity/crwv-iren-nbis-dip-as-nvidia-warns-of-neocloud-funding-risks-says-adverse-market-conditions-could-further-constrain-financing/cN5ZpWwR9DS?.tsrc=rss",
+      "title": "Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide",
+      "link": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-10T04:19:58+00:00",
+      "published": "2026-12-11T01:45:25+00:00",
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "001e2b148a5d0aa6",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-      "link": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway?.tsrc=rss",
+      "id": "4d45639a1b1d95b9",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
+      "link": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-10T03:33:00+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-11T01:24:29+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8f5cf5e9c2210cfb",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-11T01:23:50+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "afbf9990804e9fc7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Could Broadcom Actually Climb 114%? Or Is Baird Totally Wrong?",
+      "link": "https://www.tikr.com/blog/could-broadcom-actually-climb-114-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pvqwm76w&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T22:53:24+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "eb50db224802cb58",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
+      "link": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T22:33:00+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "52976eb44ca97485",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Holdings Trades at Less Than a Third of Its Average Multiple Since 2022. Is 12x Forward Earnings Cheap Enough?",
+      "link": "https://www.tikr.com/blog/nu-holdings-trades-at-less-than-a-third-of-its-average-multiple-since-2022-is-12x-forward-earnings-cheap-enough?ref=yahoofinance&tlnk=yf-261210-2r4wjfmv&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T17:51:18+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "87caebb238c2054e",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Why Birkenstock Earnings May Be a ‘Breaking Point’ for Wall Street",
+      "link": "https://finance.yahoo.com/m/c3c414ab-f441-3107-af5b-ee1e01d7e17d/why-birkenstock-earnings-may.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T16:37:00+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "101f76e2c411dbc8",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand “The Strongest We Have Seen in Decades”",
+      "link": "https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades?ref=yahoofinance&tlnk=yf-261210-hgpv8cf2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T16:35:17+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "30d5a6fabe6ca620",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "On Holding (ONON) Down 10.2% Since Last Earnings Report: Can It Rebound?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-down-10-2-153005082.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T15:30:05+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "615b5692e44c7c76",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "How $2b Buyback At Nu Holdings Has Changed Its Investment Story",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/2b-buyback-nu-holdings-changed-151321530.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T15:13:21+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "7580805b0fc313f9",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen in Decades.’ Oklo and NuScale Power Are Sliding Too",
+      "link": "https://247wallst.com/investing/2026/12/10/uranium-energy-just-tumbled-16-despite-ceo-amir-adnani-calling-uranium-demand-the-strongest-we-have-seen-in-decades-oklo-and-nuscale-power-are-sliding-too/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T15:02:18+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "5057e04d5587a2bd",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Holdings (NU) Stock May Look Reasonable On New $2b Buyback",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-stock-may-141213347.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T14:12:13+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "87e2adfa9965b6f0",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nubank Stock Jumps 8.5% on a $2 Billion Buyback",
+      "link": "https://247wallst.com/investing/2026/12/10/nubank-stock-jumps-8-5-on-a-2-billion-buyback/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T13:03:19+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "e601bc64e2a6d749",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "The Best Stocks to Invest $500 In Right Now",
+      "link": "https://www.fool.com/investing/2026/12/10/the-best-stocks-to-invest-500-in-right-now/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T11:20:02+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "2b1b77da0a4ca257",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC HK Holdings (BHKLY) Stock Price, News & Analysis - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jUnZTRmdKNHhjRm9Fc2dRM010ZklKaTFhSlF1aEdrdDdNUE5BNEYwV3ZHajZVbkY4S3UtNnJscHl2dEUyUXo5WW43allnUUVNOHIxdw?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-10T10:58:20+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "0e718e2262619d42",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco Has Lost Half Its Value Since January. Wall Street Still Sees $114",
+      "link": "https://www.tikr.com/blog/cameco-has-lost-half-its-value-since-january-wall-street-still-sees-114?ref=yahoofinance&tlnk=yf-261210-j62pfpjp&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-10T05:20:09+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "eedb84e88b04808f",
@@ -134,39 +266,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "d804d4212467d837",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Why CoreWeave, Data Center Stocks Aren’t Rattled by New Senate Bill",
-      "link": "https://finance.yahoo.com/m/a2210b93-95b2-3115-aa5b-ed529777d6cd/why-coreweave%2C-data-center.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T21:33:00+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "fb123947509c5402",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T21:02:02+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "a7e7449adc45880c",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings Stock Climbs on $2 Billion Buyback",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-stock-climbs-2-203847137.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T20:38:47+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "fd36999629278324",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -175,61 +274,6 @@
       "link": "https://www.tikr.com/blog/cameco-trades-at-49x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-2p2xrg9m&.tsrc=rss",
       "source": "News",
       "published": "2026-12-09T19:35:49+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "d857c6fa180d6c9a",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "SoFi, Nu Holdings or Robinhood? Only One Fintech Stock Gets My Money Through 2027",
-      "link": "https://www.tikr.com/blog/sofi-nu-holdings-or-robinhood-only-one-fintech-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-wrfq6834&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T19:29:23+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "5b75cb814ecbcd67",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu vs. S&P Global: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sp-global-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T19:10:08+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "754a64f1fae7d861",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Boreal Gold Announces the Acquisition of Cameco's 15% Net-Profits Interest on the Mike 6 Claim (CB 12257) East of Flin Flon, Manitoba",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/boreal-gold-announces-acquisition-camecos-180400658.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T18:04:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "d3fc926542936393",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Why Cameco Investors Could Look To ETFs After Saudi Reactor Bid",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-cameco-investors-could-look-131210036.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T13:12:10+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "c604cac1c9ff92c4",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Energy Fuels Down 61% in the Past 6 Months: How to Play the Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/energy-fuels-down-61-past-130100450.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-09T13:01:00+00:00",
       "logo": "logos/CCJ.svg"
     },
     {
@@ -255,17 +299,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "9a1e0314979ac770",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC HK Holdings (BHKLY) Stock Price, News & Analysis - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jUnZTRmdKNHhjRm9Fc2dRM010ZklKaTFhSlF1aEdrdDdNUE5BNEYwV3ZHajZVbkY4S3UtNnJscHl2dEUyUXo5WW43allnUUVNOHIxdw?oc=5",
-      "source": "Stock Titan",
-      "published": "2026-12-09T08:14:33+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "9112de00885b8b9c",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -275,17 +308,6 @@
       "source": "Yahoo Finance Australia",
       "published": "2026-12-09T06:38:54+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "7121d34ddaa9c214",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "On Holding's 2026 Outlook: Direct-to-Consumer Growth Drives Premium Margin Expansion",
-      "link": "https://www.fool.com/coverage/moneyball/2026/12/08/on-holdings-2026-outlook-direct-consumer-growth-drives-premium-margin-expansion/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-08T20:09:02+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "83a71298e20f6278",
@@ -310,6 +332,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "ac0e4b24845107af",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC-P Global Equity Provident (0P00008SRZ.HK) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWFNMVFZQVFU5eDNUZmxoNUl6eHpoZXpHbU1UYjl1UkNPb1FuOEthQ0tNOHNwUUJiT0pGalhuZ19iZF9JbUlkZF9RSXZYU3JFNnowUzRIemk0Z1RpUnFFb0dON1p6Rk9SSVRR?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-08T08:10:00+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "c2aa26cdee8b8df8",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -319,39 +352,6 @@
       "source": "Kalkine Media",
       "published": "2026-12-08T01:23:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "3803f457325f5153",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Will Your Holiday Sneakers Cost More? JD Sports CEO Says Brands Are Eating Tariffs for Now",
-      "link": "https://finance.yahoo.com/economy/policy/articles/holiday-sneakers-cost-more-jd-190007437.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-06T19:00:07+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "f0c203fcb04e48b9",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-05T23:35:53+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "4c0b8aa1c2d54466",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Housing, household formation and the BoC - BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTIwSm0yVjF4eXU3aThoSmRfZThTd0YxTTFRMmg2TlEtWTlwZ3B3Y2prWmNZY2dZT2VpcFdUMVFyMEZKT1VFNi1PaGdLQ3hweVA0X0d3YkRhb1BLaHlzVm5iNWo3RjNrREpuay1VZTdTb3ZRZVVtRlFFNEdfQ0d6OHpDYmNmcjg1VWxGT2pUR3R3UWRQUDE2TTBsb1JIOHB1NlZYNzExNA?oc=5",
-      "source": "BNN Bloomberg",
-      "published": "2026-12-04T16:17:05+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "100f84de1493c850",
