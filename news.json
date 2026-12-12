@@ -1,38 +1,137 @@
 {
-  "updated": "2026-12-11T23:43:22Z",
+  "updated": "2026-12-12T14:54:37Z",
   "items": [
     {
-      "id": "000a2105be955317",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-      "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T23:34:33+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "fa7d5f16f71433aa",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Who Will Win the Robotaxi Race?",
-      "link": "https://www.fool.com/investing/2026/12/11/who-will-win-the-robotaxi-race/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T22:50:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7b0f4c020df724dc",
+      "id": "68d434419f4f9689",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
-      "link": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss",
+      "title": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
+      "link": "https://www.tikr.com/blog/investors-were-asked-to-suspend-our-collective-disbelief-on-hyperscaler-spending-per-a-halftime-panelist-now-microsoft-must-show-returns?ref=yahoofinance&tlnk=yf-261212-prh32973&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-11T22:42:00+00:00",
+      "published": "2026-12-12T14:20:20+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "7ad642838673c568",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Unveils $2 Billion Buyback as It Maps U.S. Expansion and 2031 Goals",
+      "link": "https://www.marketbeat.com/instant-alerts/event-nu-unveils-2-billion-buyback-as-it-maps-us-expansion-and-2031-goals-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T14:12:11+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "00771f4e37bb8702",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Is Nu Holdings (NU) Cheap After Its New US$2.0b Buyback?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-cheap-us-141202665.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T14:12:02+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "1775b5d76ebcdbce",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
+      "link": "https://www.fool.com/investing/2026/12/12/warren-buffett-quote-1993-explains-why-berkshire-hathaway-made-alphabet-biggest-investment-2026/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T14:10:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "48ef92e32fd28779",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
+      "link": "https://247wallst.com/investing/2026/12/12/commerce-is-probing-battery-imports-fluence-enphase-and-tesla-stock-are-in-the-line-of-fire/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T13:52:35+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "22fc600940734af9",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+      "link": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T13:33:33+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c2838a3df97ed827",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes",
+      "link": "https://finance.yahoo.com/m/bc7e8720-3c38-3bdf-92d2-7b017b209f5b/trump-media-bet-the-house-on.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T13:18:39+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8a4aac265a06abcf",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "‘You don’t need capital’: Elon Musk says anyone could run a 20-car robotaxi fleet. Here’s the catch landlords know",
+      "link": "https://finance.yahoo.com/small-business/articles/don-t-capital-elon-musk-131500332.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T13:15:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "890378d96e22edff",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
+      "link": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028?ref=yahoofinance&tlnk=yf-261212-fr5q2c8j&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T12:05:35+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "6c40e1b63d252a98",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "MarketBeat Week in Review - 12/7",
+      "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-7-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "12/11",
+      "published": "2026-12-12T12:00:00+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "97db1ada15bc9400",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+      "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T09:51:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "fb170c62673f181f",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nubank’s Oldest Customers Are “30 Times More Profitable” Than Their Cost to Serve. Time to Buy?",
+      "link": "https://www.tikr.com/blog/nubanks-oldest-customers-are-30-times-more-profitable-than-their-cost-to-serve-time-to-buy?ref=yahoofinance&tlnk=yf-261212-gwg45258&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-12T09:05:46+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "eb9afb740d76548d",
@@ -44,61 +143,6 @@
       "source": "News",
       "published": "2026-12-11T22:30:05+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "54918cbbf8397ffd",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Anthropic is winning as cracks emerge in the AI boom",
-      "link": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T22:13:10+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "7be56dd55434d24d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Why Tesla Bears Were Right Before The Drop",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T22:10:44+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "ea6a26a7bb08e307",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T22:03:15+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "d50f1b74c17006bf",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-      "link": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T21:38:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "88c2f0fbb836fbbc",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
-      "link": "https://finance.yahoo.com/video/us-shouldnt-have-to-choose-between-ai-safety--competition-fmr-assistant-ag-212555152.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T21:25:55+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "25c6dfcbada59cff",
@@ -145,28 +189,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "dfd0aeac71ca5725",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nubank Spends “About 19%” to Earn a Dollar of Revenue. Community Banks Spend 60%. JPMorgan Can’t Match That",
-      "link": "https://www.tikr.com/blog/nubank-spends-about-19-to-earn-a-dollar-of-revenue-community-banks-spend-60-jpmorgan-cant-match-that?ref=yahoofinance&tlnk=yf-261211-ff44hf9g&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T17:42:37+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "b00082e8075aadcb",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "SoFi Technologies Strengthens Deposits: Can Momentum Persist?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-strengthens-deposits-momentum-172500362.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T17:25:00+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "0cec2110a10968d0",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -187,28 +209,6 @@
       "source": "News",
       "published": "2026-12-11T14:59:41+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "cc71b23d82152a20",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings Doubles Its Buyback, But Can It Overcome Brazil’s Political Risks?",
-      "link": "https://www.marketbeat.com/articles/nu-holdings-doubles-its-buyback-but-can-it-overcome-brazils-political-risks/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T14:20:00+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "a6a9eb3d46e1943b",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings Gains Customers: Can Engagement Drive Growth?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-gains-customers-engagement-141100852.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T14:11:00+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "066bc0edd3b1ed56",
@@ -299,6 +299,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "6191de917346db47",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "The Eastern Company (EML) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pT1lkMUNKV21tekJ4SXJXZTN1akJlNjZfRFJHVHowXzgxZ09sQUNFcVZWSjVBZGlGejZGUm5hMGFyX0FEdmxKSklTYi1DS1hD?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-09T12:07:40+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "5127fa3114873b2b",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -321,13 +332,13 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "83a71298e20f6278",
+      "id": "c0f6c39d3e4216e7",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "Eastern Trades at a Discount: Should You Buy, Sell or Hold? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWJESTFlZTk5WXhfc1hRSThfNHFEcDRDWmE5TmhycGd4RWFRWXBJY0JTTC1Ma3ptR1NSc2kyTnlyNjFteWh5SXZTUjk4V2pNek91aDJtYkhiemdsRnpNdVVpYU5nNlRXWEhRNGY3WUJQRURGdGZqVVRBT1FRSVR4M1dyVGJWeUNMemhCTjZOV1dGTWRfd2dQMEhKWFhmQmtyeUVDZk43NWVUSzhyXzFJWGhn?oc=5",
-      "source": "TradingView",
+      "title": "Eastern Trades at a Discount: Should You Buy, Sell or Hold? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnBQOVBobFp1UjBUZXMyRnRPWkk3RlFEUEU1VHIxbG5TbmhjbUJULUVGTTBHdlJ6VzBEbWxJTC1ka184d2N0OXgxUmxmV0FvOUgxRUNtNV9BZk5XRjkzZlZZWG9RNm5tc2xIckwyTG9zWVd4cEdGY2xodFhjVTdKel9jVWxhcHBZUTNJOTZ6Z3pJbjZORTA3MHdEenlvUQ?oc=5",
+      "source": "Yahoo Finance",
       "published": "2026-12-08T15:15:00+00:00",
       "logo": "logos/EML.svg"
     },
@@ -340,17 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGSDJRaXBpTU9oZzIwczhlVURyY1ZURWJzSXlNZjB4S0c3bEdBRlJWYzRLLVdaNzE1OHJfNFA1akpIT2lYdU1vRjhBcDRveXptNHpOV1JJM0dDMUQwQXVsRWZSV2E?oc=5",
       "source": "Yahoo Finance UK",
       "published": "2026-12-08T14:50:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "2b1e67c6a0286136",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Emergent Metals Corp (EML.MU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzMmVISnEtSGtRTXhWbUxjVVVsU0NfNzZwMkZTLWhXcFJ2YlVrTG1VanhBNUoyc0h3dUZHbXFBX0EzNzNZMkpZVUU0ejRMSHAzdU1mYWxjVjBtVjNXdGk3V1FEeHg?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-08T14:43:14+00:00",
       "logo": "logos/EML.svg"
     },
     {
