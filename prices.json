@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:23:26+00:00",
+  "updated": "2026-12-13T04:23:50+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
     "AUDUSD": 0.6526,
@@ -45,7 +45,7 @@
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-11T05:10:14+00:00",
+      "market_time": "2026-12-11T05:10:15+00:00",
       "stale": false
     },
     "ONON": {
@@ -105,7 +105,7 @@
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-12T05:50:12+00:00",
+      "market_time": "2026-12-12T22:29:43+00:00",
       "stale": false
     },
     "SGD=X": {
@@ -115,7 +115,7 @@
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-12T05:20:20+00:00",
+      "market_time": "2026-12-12T22:00:43+00:00",
       "stale": false
     },
     "^GSPC": {
