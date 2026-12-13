@@ -1,92 +1,92 @@
 {
-  "updated": "2026-12-13T06:00:24Z",
+  "updated": "2026-12-13T21:55:16Z",
   "items": [
     {
-      "id": "52f01473e90b5180",
+      "id": "dcd0d9f39d5ca7fc",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-fall-over-22-ytd-2026-gary-black-sees-tesla-shares-falling-further/cN5tXBFR9zF?.tsrc=rss",
+      "title": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-jpmorgan-blunt-signal-micron-stock-investors?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T05:51:44+00:00",
+      "published": "2026-12-13T21:33:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "50dd8adfa87b51f9",
+      "id": "ede423ee6451f480",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
+      "link": "https://www.thestreet.com/automotive/teslas-fsd-v15-holiday-gift-skips-owners-who-paid-15000?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-13T19:17:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "336e3dd8509b0c23",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/13/can-you-exchange-xrp-for-tokenized-nvidia-and-tesla-shares/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-13T18:19:31+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "0252a5717c70c577",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-      "link": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
+      "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
+      "link": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T05:20:02+00:00",
+      "published": "2026-12-13T17:52:45+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "078af58fc13d4507",
+      "id": "0032dc1660ff151a",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-nears-major-033004600.html?.tsrc=rss",
+      "title": "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
+      "link": "https://finance.yahoo.com/m/856bb234-7056-338c-8ebb-c90999db0f29/jesus%2C-taylor-swift-have-a.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T03:30:04+00:00",
+      "published": "2026-12-13T17:50:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "05c40e43f761695f",
+      "id": "7a2f1e4a5a682934",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "5 urgent governance challenges AI must answer",
-      "link": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss",
+      "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+      "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T03:04:46+00:00",
+      "published": "2026-12-13T17:47:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "607e281b9f29a549",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
-      "link": "https://www.fool.com/investing/2026/12/12/tesla-and-spacex-already-work-together-does-the-failed-merger-really-matter/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T01:20:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "4906a544dbaf2257",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-      "link": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T00:50:30+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "dd2e95a7c38fdfbe",
+      "id": "672ec525b8ae874b",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
-      "link": "https://www.tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?ref=yahoofinance&tlnk=yf-261212-xj6pv35q&.tsrc=rss",
+      "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
+      "link": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T00:20:34+00:00",
+      "published": "2026-12-13T17:20:49+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "74536b75facdd3e2",
+      "id": "a4a9b907fe7e0ec6",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Alphabet (GOOGL) Draws Call For Federal Inquiry Over School AI",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-draws-call-federal-231157833.html?.tsrc=rss",
+      "title": "More Revenue, Not More 15s: Google’s Sandhu on Streaming’s Ad Load Puzzle",
+      "link": "https://www.beet.tv/2026/12/more-revenue-not-more-15s-googles-sandhu-on-streamings-ad-load-puzzle.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-12T23:11:57+00:00",
+      "published": "2026-12-13T16:48:07+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
@@ -222,6 +222,17 @@
       "logo": "logos/CCJ.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-11T07:51:01+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "87caebb238c2054e",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -255,6 +266,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "7f3a86425ff3af56",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC Feb 2027 15.000 put (BOC270219P00015000) stock price, news, quote and history - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lQzNaMEZWTmoxTjc4SFJ1WkxVY0ZCc0kxRkMwRUtYbkRPWF9PMkp4WEtiLWpiMXZLZ3N6UTQ2RHRhWDBaSFNsT0lNalNxR25HZ08tVnE1N3o4b1hkWGJXUUM3UVQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-10T12:39:55+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "e601bc64e2a6d749",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -266,25 +288,69 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "b03e7ac0e397760c",
+      "id": "ac0e4b24845107af",
       "ticker": "BOC",
       "symbol": "BOC.AX",
       "company": "Bougainville Copper",
-      "title": "Rio Tinto, BCL and ABG to establish fund to support Panguna mine legacy impact response",
-      "link": "https://finance.yahoo.com/energy/articles/rio-tinto-bcl-abg-establish-072900268.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-16T07:29:00+00:00",
+      "title": "BOC-P Global Equity Provident (0P00008SRZ.HK) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWFNMVFZQVFU5eDNUZmxoNUl6eHpoZXpHbU1UYjl1UkNPb1FuOEthQ0tNOHNwUUJiT0pGalhuZ19iZF9JbUlkZF9RSXZYU3JFNnowUzRIemk0Z1RpUnFFb0dON1p6Rk9SSVRR?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-10T08:10:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "82faac77c93d21ca",
+      "id": "aad6d7d8aa0f4b3c",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-10T08:00:00+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "bcdc2cb6c8189d1f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-10T08:00:00+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "9933a3d0265bbb63",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "EML Payments Ltd (EMCHF) (FY 2026) Earnings Call Highlights: Restructuring Gains Traction, but ...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eml-payments-ltd-emchf-fy-070207032.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-08-18T07:02:07+00:00",
+      "title": "Eastern Company (the) Stock Price Forecast. Should You Buy EML? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TNVF5RUtERGJ2cXROdDRJSVNNNjNMdXhScUlUN2lfN3ZsYzVYNk84Tkx4VWp2bEFuX3M2NHdTaGt3emRZeTdN?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-10T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "6191de917346db47",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "The Eastern Company (EML) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pT1lkMUNKV21tekJ4SXJXZTN1akJlNjZfRFJHVHowXzgxZ09sQUNFcVZWSjVBZGlGejZGUm5hMGFyX0FEdmxKSklTYi1DS1hD?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-09T12:37:46+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "c0f6c39d3e4216e7",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Trades at a Discount: Should You Buy, Sell or Hold? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnBQOVBobFp1UjBUZXMyRnRPWkk3RlFEUEU1VHIxbG5TbmhjbUJULUVGTTBHdlJ6VzBEbWxJTC1ka184d2N0OXgxUmxmV0FvOUgxRUNtNV9BZk5XRjkzZlZZWG9RNm5tc2xIckwyTG9zWVd4cEdGY2xodFhjVTdKel9jVWxhcHBZUTNJOTZ6Z3pJbjZORTA3MHdEenlvUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T15:15:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -319,17 +385,6 @@
       "source": "News",
       "published": "2026-05-15T09:38:04+00:00",
       "logo": "logos/GTK.svg"
-    },
-    {
-      "id": "51478188ad7b2413",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (EMCHF) (H1 2026) Earnings Call Highlights: Navigating Challenges with ...",
-      "link": "https://finance.yahoo.com/news/eml-payments-ltd-emchf-h1-050155642.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-02-25T05:01:55+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "857288e414271aa8",
