@@ -833,10 +833,10 @@
   },
   {
    "date": "2026-12-14",
-   "index": 81.06153,
+   "index": 81.048736,
    "spx": 7066.17,
-   "audusd": 0.6497,
-   "usdsgd": 1.2989,
+   "audusd": 0.6492,
+   "usdsgd": 1.299,
    "prices": {
     "NU": 12.62,
     "BOC.AX": 0.13,
@@ -850,6 +850,6 @@
    }
   }
  ],
- "updated": "2026-12-14T10:36:27+00:00",
+ "updated": "2026-12-14T11:45:06+00:00",
  "method": "Time-weighted, chain-linked daily index (base 100 at inception close). USD, equities only."
 }
