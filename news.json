@@ -1,104 +1,181 @@
 {
-  "updated": "2026-12-13T21:55:16Z",
+  "updated": "2026-12-14T14:28:16Z",
   "items": [
     {
-      "id": "dcd0d9f39d5ca7fc",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-jpmorgan-blunt-signal-micron-stock-investors?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T21:33:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "ede423ee6451f480",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla's FSD V15 holiday gift skips owners who paid $15,000",
-      "link": "https://www.thestreet.com/automotive/teslas-fsd-v15-holiday-gift-skips-owners-who-paid-15000?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T19:17:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "336e3dd8509b0c23",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/13/can-you-exchange-xrp-for-tokenized-nvidia-and-tesla-shares/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T18:19:31+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "0252a5717c70c577",
+      "id": "b4fba4537384f20d",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
-      "link": "https://www.tikr.com/blog/opinion-alphabet-will-do-a-much-better-job-to-monetize-per-michael-nathanson-meta-holders-take-note?ref=yahoofinance&tlnk=yf-261213-x2j9gqqr&.tsrc=rss",
+      "title": "OpenAI's Latest Breakthrough Raises Stakes in AI Race",
+      "link": "https://finance.yahoo.com/technology/ai/articles/openais-latest-breakthrough-raises-stakes-141749889.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T17:52:45+00:00",
+      "published": "2026-12-14T14:17:49+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "0032dc1660ff151a",
+      "id": "3b2a0348f02068fc",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Web Hosting Services Market Forecast to Grow from $169.65 Billion (2026) to $216.45 Billion by 2032, Profiling Amazon Web Services, Google, DigitalOcean, Hostinger, Rackspace & 19 Other Key Players",
+      "link": "https://finance.yahoo.com/technology/articles/hosting-services-market-forecast-grow-141000145.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T14:10:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "72b00d6d38822de6",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Anthropic Has The Brain. Accenture Has 814,000 Pairs Of Hands.",
+      "link": "https://www.trefis.com/stock/acn/articles/631666/anthropic-has-the-brain-accenture-has-814-000-pairs-of-hands/2026-12-14?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T14:02:56+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "f3fffcb40306fc7b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Claude Won't Kill Accenture. Flat $91,100 Per Worker Might.",
+      "link": "https://www.trefis.com/stock/acn/articles/631652/claude-won-t-kill-accenture-flat-91-100-per-worker-might/2026-12-14?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T13:58:44+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "e414693d7327c1d6",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
-      "link": "https://finance.yahoo.com/m/856bb234-7056-338c-8ebb-c90999db0f29/jesus%2C-taylor-swift-have-a.html?.tsrc=rss",
+      "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
+      "link": "https://www.fool.com/investing/2026/12/14/tesla-stock-lost-273-billion-spacex-merger-talks-collapsed-buy-now/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-13T17:50:00+00:00",
+      "published": "2026-12-14T13:20:02+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "7a2f1e4a5a682934",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
-      "link": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T17:47:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "672ec525b8ae874b",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-      "link": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T17:20:49+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "a4a9b907fe7e0ec6",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "More Revenue, Not More 15s: Google’s Sandhu on Streaming’s Ad Load Puzzle",
-      "link": "https://www.beet.tv/2026/12/more-revenue-not-more-15s-googles-sandhu-on-streamings-ad-load-puzzle.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-13T16:48:07+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "19eb903e69906020",
+      "id": "a4a17eb9915a5438",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
-      "link": "https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&tlnk=yf-261212-x24vc85w&.tsrc=rss",
+      "title": "New Era Energy Stock Almost Tripled in 1 Month. Here's Why It Matters for Neocloud Investors",
+      "link": "https://www.fool.com/investing/2026/12/14/new-era-energy-stock-almost-tripled-in-1-month-here-s-why-it-matters-for-neocloud-investors/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-12T16:06:42+00:00",
+      "published": "2026-12-14T12:38:02+00:00",
       "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "2531f083270bfb89",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "This Week In Digital Payment - Indonesia's Digital Economy: Growth Opportunities and Strategic Insights",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/week-digital-payment-indonesias-digital-123725847.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T12:37:25+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "25affad79530b705",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars",
+      "link": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T12:32:05+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f31fea7e47d530ef",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "What Can Make Tesla Stock A Buy?",
+      "link": "https://www.trefis.com/stock/tsla/articles/634519/what-can-make-tesla-stock-a-buy-2/2026-12-14?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T12:25:41+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "7430bf8d5db15f10",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Jimmie Johnson has a NASCAR team and investors are lining up",
+      "link": "https://finance.yahoo.com/video/jimmie-johnson-nascar-team-investors-120000738.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T12:00:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "80abcec68ec02457",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027",
+      "link": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T11:05:23+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "6d60d141ee9ec64c",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "The Zacks Analyst Blog Highlights NexGen Energy, Cameco and Denison Mines",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nexgen-100400918.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T10:04:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "8b06ef9a2cee4d28",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T05:40:56+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "53fa8a74ab633f9e",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
+      "link": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-14T04:15:14+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "080cc1217fcde563",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Production Setback Might Change The Case For Investing In Cameco Stock",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/production-setback-might-change-case-231907142.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-13T23:19:07+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "70d471061b770ee1",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco's Stock Price Has Dropped 52% From Its 52-Week High. The Next Contracts May Matter More Than the Last Ones.",
+      "link": "https://www.fool.com/investing/2026/12/13/the-cameco-stock-price-has-dropped-52-from-its-52-week-high-the-next-contracts-may-matter-more-than-the-last-ones/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-13T22:05:02+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "958f280826ef0ecc",
@@ -123,17 +200,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "82e4b16d48b10795",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
-      "link": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-12T15:21:19+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "545984c8b3387fa9",
       "ticker": "NU",
       "symbol": "NU",
@@ -143,28 +209,6 @@
       "source": "News",
       "published": "2026-12-12T15:10:35+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "7ad642838673c568",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Unveils $2 Billion Buyback as It Maps U.S. Expansion and 2031 Goals",
-      "link": "https://www.marketbeat.com/instant-alerts/event-nu-unveils-2-billion-buyback-as-it-maps-us-expansion-and-2031-goals-2026-12-12/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-12T14:12:11+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "eb9afb740d76548d",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T22:30:05+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "25c6dfcbada59cff",
@@ -178,17 +222,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "2aa1c18d7a227a48",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Caught Out By IREN's 69% Fall? Here's What The Bears Saw",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/caught-irens-69-fall-heres-201827814.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T20:18:27+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "0cec2110a10968d0",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -197,28 +230,6 @@
       "link": "https://finance.yahoo.com/energy/articles/3-uranium-stocks-watch-2027-160600787.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-11T16:06:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "cd2eca11b2316486",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "“Nationalizing 41 American Companies,” Including a Cut of Nvidia’s Profits, Worries Mike Pence. Nvidia Holders Should Too",
-      "link": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T14:59:41+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "066bc0edd3b1ed56",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco Is Down 33% in a Year. AI Isn’t “a Load-Bearing Assumption,” Says Its CEO. Time to Load Up?",
-      "link": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-11T10:58:03+00:00",
       "logo": "logos/CCJ.svg"
     },
     {
@@ -242,17 +253,6 @@
       "source": "News",
       "published": "2026-12-10T16:37:00+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "101f76e2c411dbc8",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand “The Strongest We Have Seen in Decades”",
-      "link": "https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades?ref=yahoofinance&tlnk=yf-261210-hgpv8cf2&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-10T16:35:17+00:00",
-      "logo": "logos/CCJ.svg"
     },
     {
       "id": "30d5a6fabe6ca620",
