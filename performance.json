@@ -830,8 +830,26 @@
     "GOOG": 264.8,
     "TSLA": 349.17
    }
+  },
+  {
+   "date": "2026-12-14",
+   "index": 81.436224,
+   "spx": 7066.17,
+   "audusd": 0.6513,
+   "usdsgd": 1.2973,
+   "prices": {
+    "NU": 12.62,
+    "BOC.AX": 0.13,
+    "EML.AX": 0.28,
+    "GTK.AX": 4.04,
+    "ONON": 29.46,
+    "IREN": 12.06,
+    "CCJ": 63.53,
+    "GOOG": 264.8,
+    "TSLA": 349.17
+   }
   }
  ],
- "updated": "2026-12-13T04:23:50+00:00",
+ "updated": "2026-12-14T03:45:55+00:00",
  "method": "Time-weighted, chain-linked daily index (base 100 at inception close). USD, equities only."
 }
