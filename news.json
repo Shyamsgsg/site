@@ -1,60 +1,181 @@
 {
-  "updated": "2026-12-16T05:59:39Z",
+  "updated": "2026-12-16T17:24:03Z",
   "items": [
     {
-      "id": "9de8a6fbebc86ee3",
+      "id": "57f62d297bbf8948",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
-      "link": "https://finance.yahoo.com/technology/ai/articles/merifund-capital-management-monitors-nsa-054000818.html?.tsrc=rss",
+      "title": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-seeks-california-s-approval-to-test-fully-driverless-robotaxis-willing-to-face-same-public-scrutiny-as-waymo-says-analyst/cNdGLAHRaTo?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T05:40:00+00:00",
+      "published": "2026-12-16T17:06:56+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "3ea0f64d7bdd5421",
+      "id": "933fbba6d7282aa8",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
-      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+      "title": "Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia",
+      "link": "https://www.tikr.com/blog/piper-sandler-sees-googles-hardware-business-growing-from-8-billion-to-100-billion-plus-watch-out-nvidia?ref=yahoofinance&tlnk=yf-261216-gh8h7758&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T01:46:39+00:00",
+      "published": "2026-12-16T16:58:30+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "290899cf0779e924",
+      "id": "461d7c24eca7f11d",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google to let schools opt out of AI search engine tools, will pay $1B in historic FTC settlement",
+      "link": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T16:56:15+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "882d1ad3f9353dc3",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development",
+      "link": "https://finance.yahoo.com/technology/ai/articles/four-states-sue-anthropic-meta-164424357.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T16:44:24+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "73b59ceb41622628",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "Tesla Stocks Edge Lower as EU Assisted-Driving Approval Awaits Final Publication",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-edge-lower-eu-164235056.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T01:11:02+00:00",
+      "published": "2026-12-16T16:42:35+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "1ce547167963b455",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-      "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
+      "id": "584a4834443a8644",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+      "link": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T00:31:54+00:00",
-      "logo": "logos/GOOG.svg"
+      "published": "2026-12-16T16:18:43+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
-      "id": "4a9605cfbc2053b9",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html?.tsrc=rss",
+      "id": "61404c38972ad09c",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla applies for driverless testing permit in California",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T00:16:32+00:00",
-      "logo": "logos/GOOG.svg"
+      "published": "2026-12-16T16:17:36+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a9dc47d954a65312",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far",
+      "link": "https://www.tikr.com/blog/coreweave-stock-citizens-jmp-180-price-target?ref=yahoofinance&tlnk=yf-261216-hxx644gm&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T16:07:43+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "643bf3bbae8e5018",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
+      "link": "https://www.trefis.com/stock/tsla/articles/635127/tesla-won-europe-s-vote-a-million-subscribers-could-lift-free-cash-by-a-third-buy-at-366/2026-12-16?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T16:03:11+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a2985606a5923e2c",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller",
+      "link": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T15:50:43+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a91095204caa2bcf",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Spinnova and On Explore the Use of Textile Waste-Based Fibers in Future Products",
+      "link": "https://finance.yahoo.com/technology/articles/spinnova-explore-textile-waste-based-141400451.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T14:14:00+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "0f52ef1c161f5543",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+      "link": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T09:46:36+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "927d010799332e49",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Quotes 1,148,255 Ordinary Shares Issued 10 December 2026 Under Employee Incentive Scheme - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSU0ydVE4ZHZ4Y1RHNTRMbEVtVmNDalJkNXhvY25JLWdUSjdCbjhXeXRWR0JhRXFCMjVPcTVxTS1WYnhNZ1RWM21YM3AtelE3SzdMcXREUzdPeHFtYUZEZ254cjdDWXJzYmozOF9COEpIaEUwNlZnRXFfODg0aW9wbHRNQ2FMa0Y2Uk8wR0NfaDJndnRoLXQycFhBRjhzU05waC1LdVJjeXdPMUhmcHk2bDN5RVRQRjljMXlham1PSEVLQTgxanhReUQ4Nm05N2JCSHhTRVFtcmI?oc=5",
+      "source": "Kalkine",
+      "published": "2026-12-16T08:32:27+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "bc679bc558116d4b",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co (EML) Declares $0.11 Quarterly Dividend, Payable March 15 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQThRZWtpa2VLd2tQam84SVFKelVkbVc2aURGWTN6aFBYYUt5WWptQzFTX09nQ0FSWXVVd2ZBRjM2Wm1lZ3Rld0NMcGRlaktOMENhUGtIWHNVT3NwdzN3aUxPU1p6X1ZGcVg0Sk1WcVR6bFJPX0Fab29HVzhBbEpqWElNMWJJbjJQR1lHOElUem1sdDk4YkNlZE9maXUzRFdGZVhGTA?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-16T08:13:05+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "22f0c5ae9b2456d7",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Zacks Investment Ideas feature highlights: General Mills, Nike, Adidas, Deckers Outdoor and On",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-074600200.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T07:46:00+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "c23663ae059e44df",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco Is Down 35.3% in 2026. Its Westinghouse Stake Could Be Worth Nearly the Whole Company",
+      "link": "https://www.tikr.com/blog/cameco-is-down-35-3-in-2026-its-westinghouse-stake-could-be-worth-nearly-the-whole-company?ref=yahoofinance&tlnk=yf-261216-hxwxh87f&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T01:58:26+00:00",
+      "logo": "logos/CCJ.svg"
     },
     {
       "id": "7b7bf73f7d888fe0",
@@ -68,17 +189,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "0057ce85b12f8a77",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
-      "link": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T22:39:11+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "2d59108e6a6a0656",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -88,39 +198,6 @@
       "source": "StockTitan",
       "published": "2026-12-15T22:20:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "223db858bcf5a080",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T21:45:04+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "bfcde17273dfa3f8",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-      "link": "https://finance.yahoo.com/m/97a401b5-e9ba-3118-be24-f8310a8ba170/oracle%2C-nvidia%2C-anthropic%2C.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T21:27:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "b657d0c8ff196e5d",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bitcoin-flywheel-could-205000069.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T20:50:00+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "8ad7784b97b3fd0e",
@@ -153,39 +230,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/general-mills-nike-stock-rebound-190200238.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-15T19:02:00+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "edcd03e5fbaad6fb",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Strategy's weak stock close tests Saylor's patience during bitcoin bear market",
-      "link": "https://finance.yahoo.com/video/strategys-weak-stock-close-tests-180000128.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T18:00:00+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "010c9c499e3844c6",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "TeraWulf Rises 5% as Anthropic Reportedly Agrees to Help Pay Interest on $5.25 Billion Bond",
-      "link": "https://www.tikr.com/blog/terawulf-rises-5-as-anthropic-reportedly-agrees-to-help-pay-interest-on-5-25-billion-bond?ref=yahoofinance&tlnk=yf-261215-j3qx49vw&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T17:14:59+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "ad6bd688a77db1b8",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Under Armour Stock Is Back to 2010 Prices, and 38% of Its Float Is Sold Short",
-      "link": "https://247wallst.com/investing/2026/12/15/under-armour-stock-is-back-to-2010-prices-and-38-of-its-float-is-sold-short/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T16:57:38+00:00",
       "logo": "logos/ONON.svg"
     },
     {
@@ -244,17 +288,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "4bd8a4cccf2a1003",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Forget U.S. Exporters: Nike Has the Most Riding on Trump’s Vietnam Deal",
-      "link": "https://www.tikr.com/blog/forget-u-s-exporters-nike-has-the-most-riding-on-trumps-vietnam-deal?ref=yahoofinance&tlnk=yf-261214-7v23g5rr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T00:06:36+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "0afc8d9c9ff2ccc5",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -288,17 +321,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "6d60d141ee9ec64c",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "The Zacks Analyst Blog Highlights NexGen Energy, Cameco and Denison Mines",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nexgen-100400918.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-14T10:04:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "8efcc3ead6afa6d2",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -306,7 +328,7 @@
       "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
       "source": "StockInvest.us",
-      "published": "2026-12-11T07:51:01+00:00",
+      "published": "2026-12-14T08:00:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -321,37 +343,15 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "ac0e4b24845107af",
+      "id": "aad6d7d8aa0f4b3c",
       "ticker": "BOC",
       "symbol": "BOC.AX",
       "company": "Bougainville Copper",
-      "title": "BOC-P Global Equity Provident (0P00008SRZ.HK) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWFNMVFZQVFU5eDNUZmxoNUl6eHpoZXpHbU1UYjl1UkNPb1FuOEthQ0tNOHNwUUJiT0pGalhuZ19iZF9JbUlkZF9RSXZYU3JFNnowUzRIemk0Z1RpUnFFb0dON1p6Rk9SSVRR?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-10T08:10:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "9933a3d0265bbb63",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Company (the) Stock Price Forecast. Should You Buy EML? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TNVF5RUtERGJ2cXROdDRJSVNNNjNMdXhScUlUN2lfN3ZsYzVYNk84Tkx4VWp2bEFuX3M2NHdTaGt3emRZeTdN?oc=5",
+      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
       "source": "StockInvest.us",
       "published": "2026-12-10T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "c0f6c39d3e4216e7",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Trades at a Discount: Should You Buy, Sell or Hold? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnBQOVBobFp1UjBUZXMyRnRPWkk3RlFEUEU1VHIxbG5TbmhjbUJULUVGTTBHdlJ6VzBEbWxJTC1ka184d2N0OXgxUmxmV0FvOUgxRUNtNV9BZk5XRjkzZlZZWG9RNm5tc2xIckwyTG9zWVd4cEdGY2xodFhjVTdKel9jVWxhcHBZUTNJOTZ6Z3pJbjZORTA3MHdEenlvUQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-08T15:15:00+00:00",
-      "logo": "logos/EML.svg"
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "100f84de1493c850",
