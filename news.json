@@ -1,71 +1,49 @@
 {
-  "updated": "2026-12-17T00:18:16Z",
+  "updated": "2026-12-17T06:10:21Z",
   "items": [
     {
-      "id": "16e083a2083d530c",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures%3A-ai-leads.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T00:09:26+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "0ce27f6aabcc8eae",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-      "link": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T00:03:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7b619c346407b08c",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/did-robotaxi-competition-just-shift-232109393.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T23:21:09+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "33f0cc6a85042843",
+      "id": "2f2be6b3880fe260",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
-      "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
+      "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
+      "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T23:20:02+00:00",
+      "published": "2026-12-17T05:50:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "c56ae78d0dc29cc3",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-      "link": "https://finance.yahoo.com/m/53b56377-904b-365f-9e4b-701d0e7f8fe1/spacex-is-developing-ai-chips.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T22:50:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "4f725f1aa6ef5cce",
+      "id": "6142ad699b809655",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-      "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html?.tsrc=rss",
+      "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T22:35:56+00:00",
+      "published": "2026-12-17T05:12:50+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8e0d6bdef79c1242",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T04:07:43+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "7f68ff892de0ad1e",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Coinbase takes on Wall Street with stock perpetuals",
+      "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T04:00:00+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "db929dff1c9a0d9f",
@@ -75,19 +53,41 @@
       "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
       "link": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T22:34:00+00:00",
+      "published": "2026-12-17T03:58:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "9ddc7e3775518289",
+      "id": "572bde085beccab7",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
+      "link": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T03:24:18+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "3d26e1e27cd4e24a",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Google’s latest service shutdown says a lot about where it’s headed",
-      "link": "https://www.thestreet.com/crypto/technology/googles-latest-service-shutdown-says-a-lot-about-where-its-headed?.tsrc=rss",
+      "title": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-16T22:30:00+00:00",
+      "published": "2026-12-17T02:50:25+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "4576fc7390e9a77d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
+      "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T01:51:40+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "271424916824cad4",
@@ -121,6 +121,17 @@
       "source": "News",
       "published": "2026-12-16T19:47:42+00:00",
       "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "6d5fd50a9610e264",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners",
+      "link": "https://www.barchart.com/story/news/9315695/how-to-play-iren-stock-as-nvidia-warns-of-risks-to-neocloud-partners?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-16T18:38:57+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "a9dc47d954a65312",
@@ -165,17 +176,6 @@
       "source": "News",
       "published": "2026-12-16T14:14:00+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "0f52ef1c161f5543",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
-      "link": "https://www.tikr.com/blog/coreweave-is-down-42-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261216-67hf29v3&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T09:46:36+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "927d010799332e49",
@@ -321,6 +321,17 @@
       "logo": "logos/CCJ.svg"
     },
     {
+      "id": "aad6d7d8aa0f4b3c",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-14T08:00:00+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "8efcc3ead6afa6d2",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -330,17 +341,6 @@
       "source": "StockInvest.us",
       "published": "2026-12-14T08:00:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "aad6d7d8aa0f4b3c",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-10T08:00:00+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "bcdc2cb6c8189d1f",
