@@ -1,82 +1,225 @@
 {
-  "updated": "2026-12-17T13:25:28Z",
+  "updated": "2026-12-17T19:47:18Z",
   "items": [
     {
-      "id": "628aba56c5b3dde4",
+      "id": "0ff9306018a6fb54",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
-      "link": "https://www.fool.com/investing/2026/12/17/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "title": "Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google",
+      "link": "https://finance.yahoo.com/technology/ai/articles/clutch-report-b2b-buyers-now-191800327.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T13:15:01+00:00",
+      "published": "2026-12-17T19:18:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "8e0d6bdef79c1242",
+      "id": "904ce7489b18fadf",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network",
+      "link": "https://www.tikr.com/blog/bill-ackman-backs-the-bull-case-on-uber-commoditized-robotaxis-help-its-network?ref=yahoofinance&tlnk=yf-261217-rv83gj98&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T19:08:09+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c32a8ba07ebdfa47",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://finance.yahoo.com/technology/articles/google-finance-lands-iphone-dedicated-190129464.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T19:01:29+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a72575c83f55212b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "$1 Billion Penalty Doesn’t Mean Anything To Google",
+      "link": "https://247wallst.com/investing/2026/12/17/1-billion-penalty-doesnt-mean-anything-to-google/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T18:54:43+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "00c3ed3c93f5feda",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "On This Day in 1938, Otto Hahn Split the Uranium Atom and Released 100 Million Times the Energy of Burning Carbon, but the Stocks Built on That Discovery Are Down as Much as 81% in 2026.",
+      "link": "https://247wallst.com/investing/2026/12/17/on-this-day-in-1938-otto-hahn-split-the-uranium-atom-and-released-100-million-times-the-energy-of-burning-carbon-but-the-stocks-built-on-that-discovery-are-down-as-much-as-81-in-2026/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T18:52:44+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "ac65a7977f0128bb",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
+      "link": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T13:12:28+00:00",
+      "published": "2026-12-17T18:33:38+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "85d6edd9f59b4445",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales",
-      "link": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T13:12:15+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "72933265b8ca294d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Tokens Will Drive AI Stocks Forward Or Derail Them. What Investors Should Know.",
-      "link": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/tokens-will-drive-ai-stocks.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T13:00:26+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6f1a001c478186ad",
+      "id": "0b3ba1fe9000cf0d",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Gix: Deliverz.AI Reports 9,000+ Robotic Deliveries at Sheba Medical Center, Wins The 2026 Supply Chainer Award",
-      "link": "https://finance.yahoo.com/healthcare/articles/gix-deliverz-ai-reports-9-125500254.html?.tsrc=rss",
+      "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+      "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T12:55:00+00:00",
+      "published": "2026-12-17T18:32:35+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "4ff6cc618e6485aa",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Cathie Wood’s ARK Invest Sees $46 Trillion in SpaceX Profit by 2036",
-      "link": "https://finance.yahoo.com/m/7052a68b-4aad-3fb2-9da6-dfcd2858988e/cathie-wood%E2%80%99s-ark-invest-sees.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T12:31:00+00:00",
-      "logo": "logos/GOOG.svg"
+      "id": "2660a5e7eae91ab0",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha 10% Owner Distributes 2.4M Shares for Redemption - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVFIc2FCdWRSMEZCbVR1X3E5b3ZDaG5MNk52Y2FUTUV0TGpVZW1nQV9obS1TbEkyX0ExT3lfMkxwTXJKUmc4cDQwei1OQVBNYmNYOTZLSXhnd1JlVEwwS01vU2tPZUxtbTdHX0Nvc3FsdVJKN3lHVWVjalNkQkRaOTJNcUNSeHhvMGh0dktha0g0YWRDVEhfUTdKTUw2RVdINWRidDhfb0xJRDFuaUg0?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T18:08:32+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
-      "id": "0d7e59ca3e819571",
+      "id": "96a1699f132675e1",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
+      "link": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T17:53:40+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "d9b3413a76b0a916",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-spacex-broadcom-121500589.html?.tsrc=rss",
+      "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
+      "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T12:15:00+00:00",
+      "published": "2026-12-17T17:48:46+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "307d28c25ae8f74a",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "NU's AI Agents Debut: Will Nubank Transform Digital Banking?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nus-ai-agents-debut-nubank-172500386.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T17:25:00+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "301083cb17438b6a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+      "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T17:17:04+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "0634b250344ec3e1",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
+      "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-bounces-but-fund-money-keeps-heading-out?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T16:02:48+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "752bf759573d60eb",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern (EML) director DiSanto received 703 shares - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1R0NUt0bnJTT3NzUXBONl9nWlBfTjJKLVIzTGpydGxfWG1nLVNrY0ktRHZEa0YtZTEtdFJZVGlFZ1oxYVVoNk5nb2lROTBhUjJXUWE4OC1aNkFHX19FOXBfZk96VlFrZkhWeW9mbEZYMkhoYmNDZjlZVVNiMHktM3UzQ0kzTVNLNzFJV1ltbEVTRUNRVHlNRnZLc2tfUG9Cc1pGR3hqTm9VcnJCbm91N1hn?oc=5",
+      "source": "Quantisnow",
+      "published": "2026-12-17T15:58:23+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "93746e78dbd20d78",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017684.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T15:30:17+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "be3545ede75a07f3",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Soars 10% as Neoclouds Rally and First Managed Cluster Goes Live: “A Substantial Proof Point”",
+      "link": "https://www.tikr.com/blog/iren-soars-10-as-neoclouds-rally-and-first-managed-cluster-goes-live-a-substantial-proof-point?ref=yahoofinance&tlnk=yf-261217-wf76mm8p&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T15:25:10+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "0eff9b041d080ad1",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co. Director DiSanto Gets 703 Shares in Fees - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUpLRnBZc3M4bzlrZ2UwSHBtNGJmckRJYkVkY3FkTmVzUjFfVmptUlJUM053VDhNRnNmUm1fdWlqbFBmbHowZ0JPYjI4R2VWdGl0RlhmSXpCZFJqQklicFNfNUdHdDBJWDRCWGtrekdiREljZWdMNFRKS1NQancySXlyRHk2Z09kcnh4UktCLVliUnV1NGJuWmVxSjNDU1BnaWNDdVBn?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T14:47:36+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "e431cf9199c750da",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142433929.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T14:24:33+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "17c75f4f07d96530",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "3 Nuclear Power Stocks to Watch in 2027 as AI Drives Energy Demand",
+      "link": "https://finance.yahoo.com/energy/articles/3-nuclear-power-stocks-watch-135900896.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T13:59:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "789b5eb525c2db80",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "PointFive Named a Pioneer in the 2026 Gartner® Emerging Market Quadrant for AI FinOps Tools",
+      "link": "https://finance.yahoo.com/technology/ai/articles/pointfive-named-pioneer-2026-gartner-133500584.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T13:35:00+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "81976bba50b46eac",
@@ -90,39 +233,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "4591b82576e2c00d",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Trident Extends Gold Mineralization Well Below and Southwest of the Former Cameco Mine Workings at Contact Lake",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/trident-extends-gold-mineralization-well-115500232.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T11:55:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "891515ae06567d21",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Latest News In Energy Transition - Solar Innovations Power Europe's Major Infrastructure Projects",
-      "link": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-solar-113701603.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T11:37:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "94cce705e7fc35d5",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?",
-      "link": "https://www.tikr.com/blog/mara-sinks-21-in-a-week-to-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261217-pfp9vfmr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T11:28:08+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "ca50471f03dd0326",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -134,17 +244,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "7ebdb5395ce1b155",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco Announces Changes to Senior Executive Team",
-      "link": "https://finance.yahoo.com/energy/articles/cameco-announces-changes-senior-executive-110800802.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T11:08:00+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "f374f44ce4f65d15",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -154,6 +253,17 @@
       "source": "News",
       "published": "2026-12-17T10:09:11+00:00",
       "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "ef482d6bbf305349",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC Rui Xiang regular Bond (0P0001C9TT.SZ) interactive stock chart - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uS1RSdG1YTUxTYWs2LUpmbHpGNHI1Wk9vWm9FTG9RNFE4ZFdPR0txUlROWHRIdlJUMUVST0ZSV1VCcVB0MXRaUnJ3YklvMzlLYWp5M1cwNldWMUFZa2drVGxQbkowQQ?oc=5",
+      "source": "Yahoo Finance Australia",
+      "published": "2026-12-17T09:44:26+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "484abd14e6bd6640",
@@ -200,39 +310,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "6d5fd50a9610e264",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners",
-      "link": "https://www.barchart.com/story/news/9315695/how-to-play-iren-stock-as-nvidia-warns-of-risks-to-neocloud-partners?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T18:38:57+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "a9dc47d954a65312",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far",
-      "link": "https://www.tikr.com/blog/coreweave-stock-citizens-jmp-180-price-target?ref=yahoofinance&tlnk=yf-261216-hxx644gm&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T16:07:43+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "a2985606a5923e2c",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller",
-      "link": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T15:50:43+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "927d010799332e49",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -255,39 +332,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "c23663ae059e44df",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Cameco Is Down 35.3% in 2026. Its Westinghouse Stake Could Be Worth Nearly the Whole Company",
-      "link": "https://www.tikr.com/blog/cameco-is-down-35-3-in-2026-its-westinghouse-stake-could-be-worth-nearly-the-whole-company?ref=yahoofinance&tlnk=yf-261216-hxwxh87f&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T01:58:26+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "2d59108e6a6a0656",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "The Eastern Company Declares 346th Consecutive Quarterly Cash Dividend - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0JCZlVxM2Z5czUwTDE0VlJUUDFoX1d1ODFhNTZNWkE0RkxIMkpaeVJJY0FjSVcwczNma2RjeGxjZGN2akFwV0NFRUdDS3ZJMDdKb2FTZ09nSDUwUFNGUzdjSC1GZi1NUFNWMDNxRGxnUzMwcmFtWWdNSGZBWkM4TEtNRE9CTTg1SkdpQkJtMVhvWHpxNmlfSDJyNF84NHRvLVVUQXpsSXo3YnhucHU4bUlDYk96Zw?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-15T22:20:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "1512598ff185543a",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Could Nu Holdings Actually Climb 52%? Or Is Needham Totally Wrong?",
-      "link": "https://www.tikr.com/blog/could-nu-holdings-actually-climb-52-or-is-needham-totally-wrong?ref=yahoofinance&tlnk=yf-261215-ppghg26f&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T12:27:44+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "5ac36e9504164d50",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -307,50 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFJDUDZVdnJ6RHUwUm5nQWpaTWpIdk4ySXJ6Yl9wNXd2NUMyTEh3anFPUkNUT2NsaHRGYlFLNkw1RndxSVdEY2d6UVA0Rnd5X095QlB3blM1STZvelNkZDZBNVBpT1JFTzNoNlRlQUJvX3hNT0hSSXVieklOZVdVdUN6ZVZxNTU4empuMEZEWTFoVnlHd0VVdA?oc=5",
       "source": "Yahoo Finance",
       "published": "2026-12-15T05:12:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "58019979bf84e20a",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings (NU) Is Now a Full-Service Bank in Mexico. What Changes Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-now-full-014100711.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T01:41:00+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "aad6d7d8aa0f4b3c",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-14T08:00:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "8efcc3ead6afa6d2",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-14T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "bcdc2cb6c8189d1f",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-10T08:00:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
