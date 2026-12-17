@@ -1,26 +1,15 @@
 {
-  "updated": "2026-12-17T06:10:21Z",
+  "updated": "2026-12-17T13:25:28Z",
   "items": [
     {
-      "id": "2f2be6b3880fe260",
+      "id": "628aba56c5b3dde4",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Prediction: This Will Be the Worst-Performing Magnificent Seven Stock in 2027",
-      "link": "https://www.fool.com/investing/2026/12/17/prediction-this-will-be-the-worst-performing-magnificent-seven-stock-in-2027/?.tsrc=rss",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+      "link": "https://www.fool.com/investing/2026/12/17/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T05:50:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6142ad699b809655",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T05:12:50+00:00",
+      "published": "2026-12-17T13:15:01+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
@@ -31,63 +20,151 @@
       "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
       "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T04:07:43+00:00",
+      "published": "2026-12-17T13:12:28+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "7f68ff892de0ad1e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Coinbase takes on Wall Street with stock perpetuals",
-      "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T04:00:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "db929dff1c9a0d9f",
+      "id": "85d6edd9f59b4445",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
-      "link": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker%E2%80%99s-lack-of.html?.tsrc=rss",
+      "title": "Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales",
+      "link": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T03:58:00+00:00",
+      "published": "2026-12-17T13:12:15+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "572bde085beccab7",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter",
-      "link": "https://247wallst.com/investing/2026/12/16/tesla-shareholders-allege-musk-diverted-500-million-of-nvidia-chips-to-x-and-xai-now-spacex-has-an-ai-unit-that-brought-in-7-56-billion-in-the-third-quarter/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T03:24:18+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "3d26e1e27cd4e24a",
+      "id": "72933265b8ca294d",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Google to Pay Record $1 Billion Over Gemini Rollout to Children: Zohran Mamdani Says ‘Big Tech Doesn’t Dictate How Our Kids Learn’",
-      "link": "https://finance.yahoo.com/technology/ai/articles/google-pay-record-1-billion-025025727.html?.tsrc=rss",
+      "title": "Tokens Will Drive AI Stocks Forward Or Derail Them. What Investors Should Know.",
+      "link": "https://finance.yahoo.com/m/5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8/tokens-will-drive-ai-stocks.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T02:50:25+00:00",
+      "published": "2026-12-17T13:00:26+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "4576fc7390e9a77d",
+      "id": "6f1a001c478186ad",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-      "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/?.tsrc=rss",
+      "title": "Gix: Deliverz.AI Reports 9,000+ Robotic Deliveries at Sheba Medical Center, Wins The 2026 Supply Chainer Award",
+      "link": "https://finance.yahoo.com/healthcare/articles/gix-deliverz-ai-reports-9-125500254.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T01:51:40+00:00",
+      "published": "2026-12-17T12:55:00+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "4ff6cc618e6485aa",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Cathie Wood’s ARK Invest Sees $46 Trillion in SpaceX Profit by 2036",
+      "link": "https://finance.yahoo.com/m/7052a68b-4aad-3fb2-9da6-dfcd2858988e/cathie-wood%E2%80%99s-ark-invest-sees.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T12:31:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "0d7e59ca3e819571",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-spacex-broadcom-121500589.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T12:15:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "81976bba50b46eac",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Which Uranium And Coal ETFs Offer More Than The LNG Coal Spike?",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/uranium-coal-etfs-offer-more-121056079.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T12:10:56+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "4591b82576e2c00d",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Trident Extends Gold Mineralization Well Below and Southwest of the Former Cameco Mine Workings at Contact Lake",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/trident-extends-gold-mineralization-well-115500232.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T11:55:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "891515ae06567d21",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Latest News In Energy Transition - Solar Innovations Power Europe's Major Infrastructure Projects",
+      "link": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-solar-113701603.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T11:37:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "94cce705e7fc35d5",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "MARA Sinks 21% in a Week to a New 52-Week Low. Is the Selling Overdone?",
+      "link": "https://www.tikr.com/blog/mara-sinks-21-in-a-week-to-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261217-pfp9vfmr&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T11:28:08+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "ca50471f03dd0326",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Will Recycled Fiber Partnership Change On Holding (ONON) Stock Narrative",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/recycled-fiber-partnership-change-holding-111123182.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T11:11:23+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "7ebdb5395ce1b155",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco Announces Changes to Senior Executive Team",
+      "link": "https://finance.yahoo.com/energy/articles/cameco-announces-changes-senior-executive-110800802.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T11:08:00+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "f374f44ce4f65d15",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "On Holding (ONON) Stock Could Be Cheap After Its 41% Slide",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-stock-could-cheap-100911992.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T10:09:11+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "484abd14e6bd6640",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "On Holding (ONON) Could Be 63% Undervalued Following Its Spinnova Fiber Project",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-could-63-undervalued-090854407.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T09:08:54+00:00",
+      "logo": "logos/ONON.svg"
     },
     {
       "id": "271424916824cad4",
@@ -156,28 +233,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "6465408457f94e0b",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153023081.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T15:30:23+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "a91095204caa2bcf",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Spinnova and On Explore the Use of Textile Waste-Based Fibers in Future Products",
-      "link": "https://finance.yahoo.com/technology/articles/spinnova-explore-textile-waste-based-141400451.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T14:14:00+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "927d010799332e49",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -198,17 +253,6 @@
       "source": "GuruFocus",
       "published": "2026-12-16T08:13:05+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "22f0c5ae9b2456d7",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Zacks Investment Ideas feature highlights: General Mills, Nike, Adidas, Deckers Outdoor and On",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-074600200.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T07:46:00+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "c23663ae059e44df",
@@ -233,28 +277,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "8ad7784b97b3fd0e",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Prediction: 2 Nuclear Stocks That Will Be Worth More Than Oklo 5 Years From Now",
-      "link": "https://www.fool.com/investing/2026/12/15/prediction-2-nuclear-stocks-that-will-be-worth-more-than-oklo-5-years-from-now/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T20:05:02+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "90669c01f2a502ff",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "On Holding’s reliance on paid web traffic raises concerns over growth outlook",
-      "link": "https://www.proactiveinvestors.com/companies/news/1103620/on-holding-s-reliance-on-paid-web-traffic-raises-concerns-over-growth-outlook-1103620.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T20:04:00+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "1512598ff185543a",
       "ticker": "NU",
       "symbol": "NU",
@@ -277,17 +299,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "e1c089dbc4ffc6e2",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "BWX Technologies Is Down 26% in 2026. Its CEO Says the Price Doesn’t Reflect “Company Performance.” Time to Load Up?",
-      "link": "https://www.tikr.com/blog/bwx-technologies-is-down-28-in-2026-its-ceo-says-the-price-doesnt-reflect-company-performance-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-5qpjfgrm&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-15T11:07:11+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "71e1a6ccc790b974",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -308,17 +319,6 @@
       "source": "News",
       "published": "2026-12-15T01:41:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "0afc8d9c9ff2ccc5",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up?",
-      "link": "https://www.tikr.com/blog/centrus-energy-dropped-32-in-a-month-even-as-it-was-hitting-the-gas-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261214-3hj7jx2f&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-14T19:17:38+00:00",
-      "logo": "logos/CCJ.svg"
     },
     {
       "id": "aad6d7d8aa0f4b3c",
