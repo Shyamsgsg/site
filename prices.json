@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-18T09:55:01+00:00",
+  "updated": "2026-12-18T17:59:39+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6468,
-    "AUDUSD_change_pct": 1.1874,
-    "USDSGD": 1.3016,
-    "USDSGD_change_pct": -0.1726
+    "AUDUSD": 0.6473,
+    "AUDUSD_change_pct": 1.2656,
+    "USDSGD": 1.3021,
+    "USDSGD_change_pct": -0.1342
   },
   "quotes": {
     "NU": {
-      "price": 12.64,
-      "previous_close": 12.32,
-      "change_pct": 2.5974,
+      "price": 12.78,
+      "previous_close": 12.64,
+      "change_pct": 1.1076,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "Nu Holdings Ltd.",
-      "market_time": "2026-12-17T21:00:02+00:00",
+      "market_time": "2026-12-18T17:59:37+00:00",
       "stale": false
     },
     "BOC.AX": {
@@ -49,83 +49,83 @@
       "stale": false
     },
     "ONON": {
-      "price": 28.67,
-      "previous_close": 28.559999,
-      "change_pct": 0.3852,
+      "price": 28.425,
+      "previous_close": 28.67,
+      "change_pct": -0.8546,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "On Holding AG",
-      "market_time": "2026-12-17T21:00:02+00:00",
+      "market_time": "2026-12-18T17:59:31+00:00",
       "stale": false
     },
     "IREN": {
-      "price": 13.19,
-      "previous_close": 12.29,
-      "change_pct": 7.323,
+      "price": 13.655,
+      "previous_close": 13.19,
+      "change_pct": 3.5254,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "IREN Limited",
-      "market_time": "2026-12-17T21:00:01+00:00",
+      "market_time": "2026-12-18T17:59:37+00:00",
       "stale": false
     },
     "CCJ": {
       "price": 67.82,
-      "previous_close": 64.290001,
-      "change_pct": 5.4907,
+      "previous_close": 67.82,
+      "change_pct": 0.0,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "Cameco Corporation",
-      "market_time": "2026-12-17T21:00:02+00:00",
+      "market_time": "2026-12-18T17:59:15+00:00",
       "stale": false
     },
     "GOOG": {
-      "price": 275.29,
-      "previous_close": 261.959991,
-      "change_pct": 5.0886,
+      "price": 278.12,
+      "previous_close": 275.290009,
+      "change_pct": 1.028,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "Alphabet Inc.",
-      "market_time": "2026-12-17T21:00:01+00:00",
+      "market_time": "2026-12-18T17:59:36+00:00",
       "stale": false
     },
     "TSLA": {
-      "price": 376.03,
-      "previous_close": 363.559998,
-      "change_pct": 3.43,
+      "price": 390.175,
+      "previous_close": 376.029999,
+      "change_pct": 3.7617,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "Tesla, Inc.",
-      "market_time": "2026-12-17T21:00:00+00:00",
+      "market_time": "2026-12-18T17:59:35+00:00",
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6468,
+      "price": 0.6473,
       "previous_close": 0.63921,
-      "change_pct": 1.1874,
+      "change_pct": 1.2656,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-18T09:53:44+00:00",
+      "market_time": "2026-12-18T17:57:45+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.3016,
+      "price": 1.3021,
       "previous_close": 1.30385,
-      "change_pct": -0.1726,
+      "change_pct": -0.1342,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-18T09:55:00+00:00",
+      "market_time": "2026-12-18T17:59:36+00:00",
       "stale": false
     },
     "^GSPC": {
-      "price": 7196.6,
-      "previous_close": 6974.080078,
-      "change_pct": 3.1907,
+      "price": 7288.72,
+      "previous_close": 7196.600098,
+      "change_pct": 1.28,
       "currency": "USD",
       "exchange": "SNP",
       "long_name": "S&P 500",
-      "market_time": "2026-12-17T22:04:54+00:00",
+      "market_time": "2026-12-18T17:59:38+00:00",
       "stale": false
     }
   },
