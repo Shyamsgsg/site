@@ -1,49 +1,159 @@
 {
-  "updated": "2026-12-17T19:47:18Z",
+  "updated": "2026-12-18T00:45:47Z",
   "items": [
     {
-      "id": "0ff9306018a6fb54",
+      "id": "dd9c3e43efbccd6e",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google",
-      "link": "https://finance.yahoo.com/technology/ai/articles/clutch-report-b2b-buyers-now-191800327.html?.tsrc=rss",
+      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T19:18:00+00:00",
+      "published": "2026-12-18T00:29:22+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "904ce7489b18fadf",
+      "id": "2fea5c0bc00f1a73",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network",
-      "link": "https://www.tikr.com/blog/bill-ackman-backs-the-bull-case-on-uber-commoditized-robotaxis-help-its-network?ref=yahoofinance&tlnk=yf-261217-rv83gj98&.tsrc=rss",
+      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+      "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T19:08:09+00:00",
+      "published": "2026-12-18T00:26:01+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "c32a8ba07ebdfa47",
+      "id": "c05ce7ca5303fd48",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T23:20:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "91554dcbab539683",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co. Director Everets Receives 796 Shares as Fees - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnh3Ylh0M0xOV1BuVEl5aldsbXRiWW5TSm5acm5Ec2FwLVIyai1pUlZ1YzFUbkhvZ0pJMU1kbVBvWTV2VjhnV0NrTWVVNmVlQm5xS29zTGJZVnBtaGV1ZDg4M1B3ZDNSMmo0TkxDXzhfaHdULVhPenl3SE1lNVB3RVNwSF9TaWNRM3gzQUxlNklWQnNVVjhIUVlRVk9VNTVUc2REX0tR?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T23:18:44+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "93555d3d83036a03",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "link": "https://finance.yahoo.com/technology/articles/google-finance-lands-iphone-dedicated-190129464.html?.tsrc=rss",
+      "title": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
+      "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T19:01:29+00:00",
+      "published": "2026-12-17T23:13:59+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "a72575c83f55212b",
+      "id": "02a157b9b8b5516b",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "$1 Billion Penalty Doesn’t Mean Anything To Google",
-      "link": "https://247wallst.com/investing/2026/12/17/1-billion-penalty-doesnt-mean-anything-to-google/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-17T18:54:43+00:00",
+      "published": "2026-12-17T23:07:28+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "e8bf64ef05a27040",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "The Eastern (EML) Director Chan Galbato Buys 1003 Shares - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVFTZmxCQkxsOUF2dngtcHExWVJxekhUb3pKNzQyalgxQV9URGRMQkgweVpKQlZFOHBPYnRIQVczME5pVWdZbTBDZWZsRWFhZlIyOVI3Y0FodzFpWDRDWWFzVldTcW1ndDBFVkpjZXM0TjJhRHFMWmg4c2MzR3RKdDBWWW9QZnRpSl9DNXRwWFU1REluREd5Tg?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-17T23:06:13+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "e0b1dd110e2d8cf5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T22:33:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b416457b5b7b3977",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
+      "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T22:30:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "90fac169b070b020",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern (EML) director Galbato bought 1,003 shares for $32.6K at $32.51 - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVRpSDRubGhyNDkxeC1aT2FwMU9UODBQczloRmtIdXRzZWozdkNKQnJUbkhsWTVZMm9TeTdzOU41U2p0ejZoUVhjbnNUX0YzNXcyaDRZc2FTZWk3RURWTDFnZG51UFhTZEhMRWFhQWNBSVZzQzR3b1ByVlFYX1pGZ3NEZUc2TXgyRF9ORk5FSFlwTXRLRUZkYmhLUVkzdHhUX0RuNUZKaw?oc=5",
+      "source": "Quantisnow",
+      "published": "2026-12-17T21:04:21+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "784b399a51acced8",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
+      "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T21:03:11+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "5dd1a741bc897ed1",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co’s Galbato Gets 1,003 Shares Under Director’s Fee Program - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjVINXlqVE9nZ0tPTXdNZVZEU2ppd2c3OXJHU2lNWXhFeEZwNVdXdHZiWHRHWmJHV3NPb05kekRQcnBlQjV6WDIyMm9QaWFVSU42czJrRTJPWk5naTdVVEFZcEVZYUh5ZEtoTVNvcHFiZ0ZYUExwbW9zR2dkclBFVnF5RXhiczhLeE5wVjgzYnV4WG1zdTFyTW5mV1AtRTVhM3I4WHh3?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T20:59:25+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "28b3f1b8cb26bb62",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Could Miss Street Views, Oppenheimer Says. Options Traders Expect an 8.29% Move Either Way.",
+      "link": "https://www.tikr.com/blog/nike-could-miss-street-views-oppenheimer-says-options-traders-expect-an-8-29-move-either-way?ref=yahoofinance&tlnk=yf-261217-5jmj35m9&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T20:52:35+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "bc5151a8b39326ee",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN (IREN) Put Its First Managed AI Capacity Into Service",
+      "link": "https://finance.yahoo.com/technology/ai/articles/iren-iren-put-first-managed-201016183.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-17T20:10:16+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "00c3ed3c93f5feda",
@@ -57,26 +167,15 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "ac65a7977f0128bb",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings",
-      "link": "https://www.tikr.com/blog/tesla-rises-4-as-ai-rally-lifts-nasdaq-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261217-m3gj9g9c&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T18:33:38+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "0b3ba1fe9000cf0d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
-      "link": "https://247wallst.com/investing/2026/12/17/meta-will-give-employees-monthly-ai-token-budgets-starting-in-january/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T18:32:35+00:00",
-      "logo": "logos/TSLA.svg"
+      "id": "42b6089a3c087eba",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Peterson's Magnolia BOC I Distributes 2.4M Shares in Kind - kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX293ZDVNcTBLVkxWUXAyZy1JVjlMU0JUTVdxb01aZU8xUEsySnoyd0p5OThVTmotdHYyNk9Hc3pCcjR4SUxHYktZX3hfZmJDMklnZDNzNDM1ZG01STdQbUdfLWpMU3laVFlzcW80b25yTDRjZWxKV1EzWUtLTVF2TjFiNEQ1emlqSDBmeGV0ejlPUTVZSFdUV1pn?oc=5",
+      "source": "kalkine.com",
+      "published": "2026-12-17T18:16:03+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "2660a5e7eae91ab0",
@@ -101,17 +200,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "d9b3413a76b0a916",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?",
-      "link": "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T17:48:46+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "307d28c25ae8f74a",
       "ticker": "NU",
       "symbol": "NU",
@@ -121,17 +209,6 @@
       "source": "News",
       "published": "2026-12-17T17:25:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "301083cb17438b6a",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
-      "link": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T17:17:04+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "0634b250344ec3e1",
@@ -145,17 +222,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "752bf759573d60eb",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern (EML) director DiSanto received 703 shares - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1R0NUt0bnJTT3NzUXBONl9nWlBfTjJKLVIzTGpydGxfWG1nLVNrY0ktRHZEa0YtZTEtdFJZVGlFZ1oxYVVoNk5nb2lROTBhUjJXUWE4OC1aNkFHX19FOXBfZk96VlFrZkhWeW9mbEZYMkhoYmNDZjlZVVNiMHktM3UzQ0kzTVNLNzFJV1ltbEVTRUNRVHlNRnZLc2tfUG9Cc1pGR3hqTm9VcnJCbm91N1hn?oc=5",
-      "source": "Quantisnow",
-      "published": "2026-12-17T15:58:23+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "93746e78dbd20d78",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -165,28 +231,6 @@
       "source": "News",
       "published": "2026-12-17T15:30:17+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "be3545ede75a07f3",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Soars 10% as Neoclouds Rally and First Managed Cluster Goes Live: “A Substantial Proof Point”",
-      "link": "https://www.tikr.com/blog/iren-soars-10-as-neoclouds-rally-and-first-managed-cluster-goes-live-a-substantial-proof-point?ref=yahoofinance&tlnk=yf-261217-wf76mm8p&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T15:25:10+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "0eff9b041d080ad1",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co. Director DiSanto Gets 703 Shares in Fees - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUpLRnBZc3M4bzlrZ2UwSHBtNGJmckRJYkVkY3FkTmVzUjFfVmptUlJUM053VDhNRnNmUm1fdWlqbFBmbHowZ0JPYjI4R2VWdGl0RlhmSXpCZFJqQklicFNfNUdHdDBJWDRCWGtrekdiREljZWdMNFRKS1NQancySXlyRHk2Z09kcnh4UktCLVliUnV1NGJuWmVxSjNDU1BnaWNDdVBn?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T14:47:36+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "e431cf9199c750da",
@@ -299,39 +343,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "3e9f129fbf3296ef",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Is It Worth Investing in On Holding (ONON) Based on Wall Street's Bullish Views?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-holding-onon-based-194742382.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T19:47:42+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "927d010799332e49",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Quotes 1,148,255 Ordinary Shares Issued 10 December 2026 Under Employee Incentive Scheme - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSU0ydVE4ZHZ4Y1RHNTRMbEVtVmNDalJkNXhvY25JLWdUSjdCbjhXeXRWR0JhRXFCMjVPcTVxTS1WYnhNZ1RWM21YM3AtelE3SzdMcXREUzdPeHFtYUZEZ254cjdDWXJzYmozOF9COEpIaEUwNlZnRXFfODg0aW9wbHRNQ2FMa0Y2Uk8wR0NfaDJndnRoLXQycFhBRjhzU05waC1LdVJjeXdPMUhmcHk2bDN5RVRQRjljMXlham1PSEVLQTgxanhReUQ4Nm05N2JCSHhTRVFtcmI?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-16T08:32:27+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "bc679bc558116d4b",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co (EML) Declares $0.11 Quarterly Dividend, Payable March 15 - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQThRZWtpa2VLd2tQam84SVFKelVkbVc2aURGWTN6aFBYYUt5WWptQzFTX09nQ0FSWXVVd2ZBRjM2Wm1lZ3Rld0NMcGRlaktOMENhUGtIWHNVT3NwdzN3aUxPU1p6X1ZGcVg0Sk1WcVR6bFJPX0Fab29HVzhBbEpqWElNMWJJbjJQR1lHOElUem1sdDk4YkNlZE9maXUzRFdGZVhGTA?oc=5",
-      "source": "GuruFocus",
-      "published": "2026-12-16T08:13:05+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "5ac36e9504164d50",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -340,17 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjhoNHNUSFlaM1ZEV2hKV1IxdlFyWFh4S3gyMTlnanI5dXA5WWRjaHBkS2RUbUdQNU9MekZGVzNZaklUdzF5a3k0NDFfQjhFaGpiZU0yWTZPT2hyeGY2R2xWMDBBNTBOMDVDSGpqOEN4SVVGcS1MVEtnakZYbWpPeE9IcUFoaGlwZUtJMExWSkhrM01IMVY3Q1FUU0t6QjdrZUZFTzFkNVUtTkpxbmFsRWVhQ2FzeVpzM0hIYUFQejFGTHM?oc=5",
       "source": "Kalkine",
       "published": "2026-12-15T11:24:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "71e1a6ccc790b974",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC Aviation (SEHK:2588) Stock Trades Close To Fair Value Today - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFJDUDZVdnJ6RHUwUm5nQWpaTWpIdk4ySXJ6Yl9wNXd2NUMyTEh3anFPUkNUT2NsaHRGYlFLNkw1RndxSVdEY2d6UVA0Rnd5X095QlB3blM1STZvelNkZDZBNVBpT1JFTzNoNlRlQUJvX3hNT0hSSXVieklOZVdVdUN6ZVZxNTU4empuMEZEWTFoVnlHd0VVdA?oc=5",
-      "source": "Yahoo Finance",
-      "published": "2026-12-15T05:12:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
