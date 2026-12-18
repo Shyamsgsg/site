@@ -1,26 +1,92 @@
 {
-  "updated": "2026-12-18T00:45:47Z",
+  "updated": "2026-12-18T09:49:47Z",
   "items": [
     {
-      "id": "dd9c3e43efbccd6e",
+      "id": "a045920a8945c908",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Expands AI Cloud Services Ahead of $4 Billion Revenue Target",
+      "link": "https://finance.yahoo.com/technology/ai/articles/iren-expands-ai-cloud-services-093834626.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T09:38:34+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "9db1ce795793c1f2",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+      "link": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T00:29:22+00:00",
+      "published": "2026-12-18T09:26:01+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "2fea5c0bc00f1a73",
+      "id": "4ec7efd8afc2278d",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Applied Digital Just Dropped 19% in a Month Despite a $5.4 Billion Lease. Time to Buy?",
+      "link": "https://www.tikr.com/blog/applied-digital-just-dropped-19-in-a-month-despite-a-5-4-billion-lease-time-to-buy?ref=yahoofinance&tlnk=yf-261218-72pp45g7&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T09:24:02+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "71de3fae25b16696",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest",
+      "link": "https://www.tikr.com/blog/nike-has-earned-0-84-a-share-so-far-its-guide-leaves-at-most-0-51-for-the-rest?ref=yahoofinance&tlnk=yf-261218-9xvx3mfp&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T09:22:59+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "0bcd4b89515416bc",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
-      "link": "https://www.fool.com/investing/2026/12/17/nvidia-sold-about-usd6-5-billion-of-intel-and-bought-more-spacex-here-s-which-one-i-d-buy/?.tsrc=rss",
+      "title": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
+      "link": "https://www.tikr.com/blog/mizuho-sees-18-downside-in-the-trade-desk-is-the-bad-news-already-priced-in?ref=yahoofinance&tlnk=yf-261218-rxwp6x82&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T00:26:01+00:00",
+      "published": "2026-12-18T08:15:57+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "521c1a752faf60c7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+      "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T08:05:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "eb6e01eb64bf85fb",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+      "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T08:05:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f509164cea976a62",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+      "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-050757517.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T05:07:57+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
@@ -44,28 +110,6 @@
       "source": "StockTitan",
       "published": "2026-12-17T23:18:44+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "93555d3d83036a03",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Amazon’s Mix of Enterprise, Frontier Models and Custom Chips Is “Underappreciated by the Market,” per Eric Sheridan. Time to Buy?",
-      "link": "https://www.tikr.com/blog/amazons-mix-of-enterprise-frontier-models-and-custom-chips-is-underappreciated-by-the-market-per-eric-sheridan-time-to-buy?ref=yahoofinance&tlnk=yf-261217-cpj446gr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T23:13:59+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "02a157b9b8b5516b",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T23:07:28+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "e8bf64ef05a27040",
@@ -101,36 +145,14 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "90fac169b070b020",
+      "id": "c859dda6402ddbd3",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "Eastern (EML) director Galbato bought 1,003 shares for $32.6K at $32.51 - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVRpSDRubGhyNDkxeC1aT2FwMU9UODBQczloRmtIdXRzZWozdkNKQnJUbkhsWTVZMm9TeTdzOU41U2p0ejZoUVhjbnNUX0YzNXcyaDRZc2FTZWk3RURWTDFnZG51UFhTZEhMRWFhQWNBSVZzQzR3b1ByVlFYX1pGZ3NEZUc2TXgyRF9ORk5FSFlwTXRLRUZkYmhLUVkzdHhUX0RuNUZKaw?oc=5",
-      "source": "Quantisnow",
-      "published": "2026-12-17T21:04:21+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "784b399a51acced8",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Promises 2027 “Will Be Even Wilder.” Tesla’s Robotaxi Now Has to Show Up in Its Revenue",
-      "link": "https://www.tikr.com/blog/musk-promises-2027-will-be-even-wilder-teslas-robotaxi-now-has-to-show-up-in-its-revenue?ref=yahoofinance&tlnk=yf-261217-mcfgjvmj&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T21:03:11+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "5dd1a741bc897ed1",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co’s Galbato Gets 1,003 Shares Under Director’s Fee Program - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjVINXlqVE9nZ0tPTXdNZVZEU2ppd2c3OXJHU2lNWXhFeEZwNVdXdHZiWHRHWmJHV3NPb05kekRQcnBlQjV6WDIyMm9QaWFVSU42czJrRTJPWk5naTdVVEFZcEVZYUh5ZEtoTVNvcHFiZ0ZYUExwbW9zR2dkclBFVnF5RXhiczhLeE5wVjgzYnV4WG1zdTFyTW5mV1AtRTVhM3I4WHh3?oc=5",
+      "title": "Eastern Co’s Mitarotonda Gets 1,106 Director’s Fee Shares - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVNIblM2el9YR280NEFOdTg1WTgzd2d5NUkwclpwel9zdDVVdDI2OEZpYUpsc20zeDgzTXJ2T2phNXJuZUt6dERNa1BqSUQ3VWJqMWF1NVVOOG5jTER1ZWJfZXBQakpOVVFyLWdWbmpCWUwwSHpXWVRsbkdRMUNYRXFQTzZreEU1a1N5YjJEb3VUNHF1TmhBSFViMV9EalNsSlhLM1JB?oc=5",
       "source": "StockTitan",
-      "published": "2026-12-17T20:59:25+00:00",
+      "published": "2026-12-17T20:54:43+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -143,6 +165,17 @@
       "source": "News",
       "published": "2026-12-17T20:52:35+00:00",
       "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "f6e776e8d62b2e36",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co's Scott Gets 774 Shares Under Director's Fee Program - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXluUnpSSzJoYlNzc2lvdmxrV2lkdmJKU2hYanhjZGlVZzB5cjBNNTRvSFlvQy1Dbk15LTVNOEM0SXRzaG9peHBTY0pCRmhLZUQ0dHJ4RUVSemc1NUw2VGRxUkp5TFFEb0QtTk9MMDd2Z2FkZXRNLTRsV29JamhtdU94SGRmZXdmQVk4V2xub21KMXR0SUJEUEpjTTRxZGNMa2hkdFV3?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T20:49:05+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "bc5151a8b39326ee",
@@ -209,28 +242,6 @@
       "source": "News",
       "published": "2026-12-17T17:25:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "0634b250344ec3e1",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
-      "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-bounces-but-fund-money-keeps-heading-out?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T16:02:48+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "93746e78dbd20d78",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017684.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T15:30:17+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "e431cf9199c750da",
@@ -310,15 +321,15 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "484abd14e6bd6640",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "On Holding (ONON) Could Be 63% Undervalued Following Its Spinnova Fiber Project",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-could-63-undervalued-090854407.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T09:08:54+00:00",
-      "logo": "logos/ONON.svg"
+      "id": "cb055060f29ed6a3",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC Rui Xiang regular Bond (0P0001C9TT.SZ) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcFdtRzJndS0yM1BjcG1rNWxIc0RTWFl2WGVEYkEwYWNYR2x0TXV6bjBBWmxjaTFXVlROS1d6eWswVmVMQkx4M1lpTWtobXNTUVFrWkQyYUFDUm0tbldZTkxwZXA0dw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-17T09:33:01+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "271424916824cad4",
@@ -341,17 +352,6 @@
       "source": "News",
       "published": "2026-12-16T21:05:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "5ac36e9504164d50",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper (ASX:BOC) Shares Climb as Panguna Redevelopment Strategy Remains in Focus - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjhoNHNUSFlaM1ZEV2hKV1IxdlFyWFh4S3gyMTlnanI5dXA5WWRjaHBkS2RUbUdQNU9MekZGVzNZaklUdzF5a3k0NDFfQjhFaGpiZU0yWTZPT2hyeGY2R2xWMDBBNTBOMDVDSGpqOEN4SVVGcS1MVEtnakZYbWpPeE9IcUFoaGlwZUtJMExWSkhrM01IMVY3Q1FUU0t6QjdrZUZFTzFkNVUtTkpxbmFsRWVhQ2FzeVpzM0hIYUFQejFGTHM?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-15T11:24:00+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "100f84de1493c850",
