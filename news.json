@@ -1,38 +1,170 @@
 {
-  "updated": "2026-12-18T09:49:47Z",
+  "updated": "2026-12-18T17:45:02Z",
   "items": [
     {
-      "id": "a045920a8945c908",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Expands AI Cloud Services Ahead of $4 Billion Revenue Target",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-expands-ai-cloud-services-093834626.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T09:38:34+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "9db1ce795793c1f2",
+      "id": "1d56de30d3fbd2fb",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
-      "link": "https://www.fool.com/investing/2026/12/18/not-nvidia-not-alphabet-ai-stock-buy-with-usd5000-before-2027-broadcom/?.tsrc=rss",
+      "title": "Google reverses major AI policy in $1 billion settlement",
+      "link": "https://www.thestreet.com/latest-news/google-reverses-major-ai-policy-in-1-billion-settlement?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T09:26:01+00:00",
+      "published": "2026-12-18T17:33:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "4ec7efd8afc2278d",
+      "id": "7146059991267387",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Miconex Launch ‘Shop Local’ Campaign in the USA to Boost Local Businesses",
+      "link": "https://finance.yahoo.com/small-business/articles/miconex-launch-shop-local-campaign-172600043.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T17:26:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "e57cedf3ae11af1b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
+      "link": "https://stocktwits.com/news-articles/markets/equity/google-launches-gemini-helium-as-a-lower-cost-ai-model-amid-pricing-war-with-open-ai-anthropic/cNdduIkRa5k?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T17:12:53+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c27655ae860ab051",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet Stock: What Is Behind Thursday's Move?",
+      "link": "https://www.trefis.com/stock/googl/articles/636833/alphabet-stock-what-is-behind-thursday-s-move/2026-12-18?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T17:03:32+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "1a06eec385e1ae7e",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids",
+      "link": "https://firstformoney.com/elon-musk-gives-update-on-plan-for-spacex-and-personal-shares-hes-donating-to-trump-accounts-for-kids/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T17:02:19+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "3e31321caa209a65",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Reddit Soars 6% as Analysts Cheer Google Talks Update: “Our Conversations Are Ongoing”",
+      "link": "https://www.tikr.com/blog/reddit-soars-6-as-analysts-cheer-google-talks-update-our-conversations-are-ongoing?ref=yahoofinance&tlnk=yf-261218-3c5mx9g6&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T16:39:30+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "b099965b97a62378",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Falls 4% on China-Led Sales Miss: CEO Sees “Significant Work Ahead”",
+      "link": "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead?ref=yahoofinance&tlnk=yf-261218-69jv5mgw&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T16:22:52+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "b98d4ae159c1aae4",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-yeah-thats-160008959.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T16:00:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "0b9f68c07c2c4691",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
+      "link": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T15:49:43+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "32facbc285ea5dd1",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "Applied Digital Just Dropped 19% in a Month Despite a $5.4 Billion Lease. Time to Buy?",
-      "link": "https://www.tikr.com/blog/applied-digital-just-dropped-19-in-a-month-despite-a-5-4-billion-lease-time-to-buy?ref=yahoofinance&tlnk=yf-261218-72pp45g7&.tsrc=rss",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018815.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T09:24:02+00:00",
+      "published": "2026-12-18T15:30:18+00:00",
       "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "f05b688712d5df59",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt",
+      "link": "https://247wallst.com/investing/2026/12/18/cathie-woods-flagship-fund-holds-more-spacex-than-anything-but-tesla-the-stock-is-up-9-this-week-ahead-of-starships-double-catch-attempt/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T14:47:35+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "130f601d0d904470",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "‘In This Stressed Market, We’d Defend $7.50,’ Says Freedom Capital’s Paul Meeks. TeraWulf Has Tumbled 14% in a Month as It Lands a $5.25 Billion Bond Deal",
+      "link": "https://247wallst.com/investing/2026/12/18/in-this-stressed-market-wed-defend-7-50-says-freedom-capitals-paul-meeks-terawulf-has-tumbled-14-in-a-month-as-it-lands-a-5-25-billion-bond-deal/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T14:17:27+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "2f32f7e61bac2d7b",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+      "link": "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T12:55:23+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "f4c6045720d69315",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here’s the Bull Case",
+      "link": "https://247wallst.com/investing/2026/12/18/iren-is-targeting-1-2-gw-of-ai-data-center-capacity-by-2027-heres-the-bull-case/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T12:47:51+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "17fc015620826a8d",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Emergent Metals Corp (EML.MU) stock price, news, quote and history - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRUsyWEw0blpUN1kzTTJ2VTlvaE43VTN4eUVwRnVUVFgwQVl2QmhKVzFzTmltOHRvZjZTNWpXWlBOajR2bUJXZjBJOUNST1M2UVBNUW9QQlRrYTVNY2NkdGM0SQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-18T12:33:36+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "71de3fae25b16696",
@@ -44,61 +176,6 @@
       "source": "News",
       "published": "2026-12-18T09:22:59+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "0bcd4b89515416bc",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Mizuho Sees 18% Downside in The Trade Desk. Is the Bad News Already Priced In?",
-      "link": "https://www.tikr.com/blog/mizuho-sees-18-downside-in-the-trade-desk-is-the-bad-news-already-priced-in?ref=yahoofinance&tlnk=yf-261218-rxwp6x82&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T08:15:57+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "521c1a752faf60c7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
-      "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T08:05:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "eb6e01eb64bf85fb",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
-      "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T08:05:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "f509164cea976a62",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-      "link": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-050757517.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T05:07:57+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "c05ce7ca5303fd48",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T23:20:02+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "91554dcbab539683",
@@ -123,39 +200,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "e0b1dd110e2d8cf5",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T22:33:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "b416457b5b7b3977",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'",
-      "link": "https://finance.yahoo.com/technology/articles/elon-musks-tesla-cybercab-undercuts-223008308.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T22:30:08+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "c859dda6402ddbd3",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co’s Mitarotonda Gets 1,106 Director’s Fee Shares - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbVNIblM2el9YR280NEFOdTg1WTgzd2d5NUkwclpwel9zdDVVdDI2OEZpYUpsc20zeDgzTXJ2T2phNXJuZUt6dERNa1BqSUQ3VWJqMWF1NVVOOG5jTER1ZWJfZXBQakpOVVFyLWdWbmpCWUwwSHpXWVRsbkdRMUNYRXFQTzZreEU1a1N5YjJEb3VUNHF1TmhBSFViMV9EalNsSlhLM1JB?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T20:54:43+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "28b3f1b8cb26bb62",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -165,28 +209,6 @@
       "source": "News",
       "published": "2026-12-17T20:52:35+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "f6e776e8d62b2e36",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co's Scott Gets 774 Shares Under Director's Fee Program - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXluUnpSSzJoYlNzc2lvdmxrV2lkdmJKU2hYanhjZGlVZzB5cjBNNTRvSFlvQy1Dbk15LTVNOEM0SXRzaG9peHBTY0pCRmhLZUQ0dHJ4RUVSemc1NUw2VGRxUkp5TFFEb0QtTk9MMDd2Z2FkZXRNLTRsV29JamhtdU94SGRmZXdmQVk4V2xub21KMXR0SUJEUEpjTTRxZGNMa2hkdFV3?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T20:49:05+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "bc5151a8b39326ee",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN (IREN) Put Its First Managed AI Capacity Into Service",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-iren-put-first-managed-201016183.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T20:10:16+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "00c3ed3c93f5feda",
@@ -220,17 +242,6 @@
       "source": "StockTitan",
       "published": "2026-12-17T18:08:32+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "96a1699f132675e1",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
-      "link": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T17:53:40+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "307d28c25ae8f74a",
@@ -296,17 +307,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/recycled-fiber-partnership-change-holding-111123182.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-17T11:11:23+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "f374f44ce4f65d15",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "On Holding (ONON) Stock Could Be Cheap After Its 41% Slide",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-stock-could-cheap-100911992.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T10:09:11+00:00",
       "logo": "logos/ONON.svg"
     },
     {
