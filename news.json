@@ -1,60 +1,126 @@
 {
-  "updated": "2026-12-19T05:26:27Z",
+  "updated": "2026-12-19T12:29:13Z",
   "items": [
     {
-      "id": "0e19d714f4fa3f67",
+      "id": "a0464d01172d264d",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
+      "title": "Tesla Stock And The China Minerals Question Investors Cannot Ignore",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-china-minerals-investors-121045676.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-19T04:17:00+00:00",
+      "published": "2026-12-19T12:10:45+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "eeb299ace178ec03",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
-      "link": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T03:35:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "337526d6849fee67",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T02:49:45+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "980e617200ca08dd",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T01:30:06+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "8f83b01b023545d1",
+      "id": "8fded9bc3f0f38c5",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
-      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
+      "title": "Alibaba’s Qwen3.8 Flash Beats Qwen4 Max and Claude Fable 5.1 on the DualEntry Accounting AI Benchmark",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen3-8-flash-beats-120700138.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-19T01:15:55+00:00",
+      "published": "2026-12-19T12:07:00+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "84712b2cb42c76a9",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "MarketBeat Week In Review - 12/14",
+      "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "12/18",
+      "published": "2026-12-19T12:00:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "52c33fa1c5cc7649",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/19/broadcom-is-down-28-from-its-high-is-it-a-buy-for-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T11:35:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "e19290bfa475148e",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027?",
+      "link": "https://www.fool.com/investing/2026/12/19/should-you-buy-tesla-stock-before-its-first-delivery-report-of-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T11:20:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f5a546928daa31e7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "6 Big Funds Bought TeraWulf Last Quarter. It’s Down 24% Since. Time to Buy?",
+      "link": "https://www.tikr.com/blog/6-big-funds-bought-terawulf-last-quarter-its-down-41-since-time-to-buy?ref=yahoofinance&tlnk=yf-261219-rcfjj7x4&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T10:41:07+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "cd5006b0d01e7248",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Prediction: SpaceX Will Be the Most-Watched Stock of 2027, and Elon Musk Is Only Part of the Reason",
+      "link": "https://www.fool.com/investing/2026/12/19/prediction-spacex-will-be-the-most-watched-stock-of-2027-and-elon-musk-is-only-part-of-the-reason/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T09:37:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e1df414bc8b13fbe",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Company (EML) Stock Chart - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ac1o3bFhEN0xfdVF3OE5hUDAxaEVQUWFqSmVybDV4ZnAzR1RFXzJDbjdNRXJ0MkFiMllwUVdWVi1nU3Q0emJkenpXNHpCTlk?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-19T08:39:51+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "0c6a9ded7b4a3622",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Could Fervo Energy Actually Climb 122%? Or Is Roth MKM Totally Wrong?",
+      "link": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-122-or-is-roth-mkm-totally-wrong?ref=yahoofinance&tlnk=yf-261219-ghxr8g47&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T07:31:33+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "ce6c7a9449162ac8",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Caught Out By Nu's Fall? Here's What Investors Missed",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caught-nus-fall-heres-investors-060841701.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T06:08:41+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "4e7b34354bb9192a",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "ATB Cormark’s $50 Target Says Riot Platforms’ Selloff Went Too Far",
+      "link": "https://www.tikr.com/blog/atb-cormarks-50-target-says-riot-platforms-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261219-qvxh823m&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T06:06:44+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "0a344f8b5e54576c",
@@ -66,39 +132,6 @@
       "source": "News",
       "published": "2026-12-19T00:08:33+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "0d129da343c89f34",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-      "link": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T23:05:01+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "35c74a431aa8f624",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T22:37:39+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6957bcb5b7e1bed3",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-      "link": "https://finance.yahoo.com/m/6ea805cd-87e6-399c-9bda-7e59b73aa338/berkshire-is-losing-on-its.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T22:24:00+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "917f85f6ce707d84",
@@ -131,17 +164,6 @@
       "link": "https://www.tikr.com/blog/texas-plans-to-delay-data-center-reviews-irens-2gw-sweetwater-hub-is-considered-baseload?ref=yahoofinance&tlnk=yf-261218-qxf3vpr4&.tsrc=rss",
       "source": "News",
       "published": "2026-12-18T20:08:01+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "6a65ed790c93837d",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "TeraWulf Soars 6% as AI Infrastructure Stocks Rebound With the Market",
-      "link": "https://www.tikr.com/blog/terawulf-soars-6-as-ai-infrastructure-stocks-rebound-with-the-market?ref=yahoofinance&tlnk=yf-261218-j6vvh25m&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T19:39:59+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -178,6 +200,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "17fc015620826a8d",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Emergent Metals Corp (EML.MU) stock price, news, quote and history - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRUsyWEw0blpUN1kzTTJ2VTlvaE43VTN4eUVwRnVUVFgwQVl2QmhKVzFzTmltOHRvZjZTNWpXWlBOajR2bUJXZjBJOUNST1M2UVBNUW9QQlRrYTVNY2NkdGM0SQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "2026-12-18T12:33:36+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "71de3fae25b16696",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -197,28 +230,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnh3Ylh0M0xOV1BuVEl5aldsbXRiWW5TSm5acm5Ec2FwLVIyai1pUlZ1YzFUbkhvZ0pJMU1kbVBvWTV2VjhnV0NrTWVVNmVlQm5xS29zTGJZVnBtaGV1ZDg4M1B3ZDNSMmo0TkxDXzhfaHdULVhPenl3SE1lNVB3RVNwSF9TaWNRM3gzQUxlNklWQnNVVjhIUVlRVk9VNTVUc2REX0tR?oc=5",
       "source": "StockTitan",
       "published": "2026-12-17T23:18:44+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "e8bf64ef05a27040",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "The Eastern (EML) Director Chan Galbato Buys 1003 Shares - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVFTZmxCQkxsOUF2dngtcHExWVJxekhUb3pKNzQyalgxQV9URGRMQkgweVpKQlZFOHBPYnRIQVczME5pVWdZbTBDZWZsRWFhZlIyOVI3Y0FodzFpWDRDWWFzVldTcW1ndDBFVkpjZXM0TjJhRHFMWmg4c2MzR3RKdDBWWW9QZnRpSl9DNXRwWFU1REluREd5Tg?oc=5",
-      "source": "GuruFocus",
-      "published": "2026-12-17T23:06:13+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "5dd1a741bc897ed1",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co’s Galbato Gets 1,003 Shares Under Director’s Fee Program - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjVINXlqVE9nZ0tPTXdNZVZEU2ppd2c3OXJHU2lNWXhFeEZwNVdXdHZiWHRHWmJHV3NPb05kekRQcnBlQjV6WDIyMm9QaWFVSU42czJrRTJPWk5naTdVVEFZcEVZYUh5ZEtoTVNvcHFiZ0ZYUExwbW9zR2dkclBFVnF5RXhiczhLeE5wVjgzYnV4WG1zdTFyTW5mV1AtRTVhM3I4WHh3?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T20:59:25+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -341,17 +352,6 @@
       "source": "Yahoo! Finance Canada",
       "published": "2026-12-17T09:33:01+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "271424916824cad4",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
-      "link": "https://stocktwits.com/news-articles/markets/equity/hood-stock-adds-1-robinhood-applies-for-national-banking-trust-license/cNdGFJqRacT?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-16T22:25:43+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "100f84de1493c850",
