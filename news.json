@@ -1,60 +1,115 @@
 {
-  "updated": "2026-12-18T22:09:45Z",
+  "updated": "2026-12-19T05:26:27Z",
   "items": [
     {
-      "id": "cf43fc8c692d371d",
+      "id": "0e19d714f4fa3f67",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T04:17:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "eeb299ace178ec03",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet.",
+      "link": "https://www.fool.com/investing/2026/12/18/not-robotaxis-not-energy-the-business-elon-musk-says-will-be-80-of-teslas-revenue-doesnt-have-a-single-paying-customer-yet/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T03:35:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "337526d6849fee67",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T02:49:45+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "980e617200ca08dd",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T01:30:06+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "8f83b01b023545d1",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
+      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+      "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-being-sued-four-011555996.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T21:50:00+00:00",
+      "published": "2026-12-19T01:15:55+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "f9c4a93de1c7708e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+      "id": "0a344f8b5e54576c",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn’t Cheap",
+      "link": "https://www.tikr.com/blog/nike-stock-is-back-at-2013-prices-in-its-worst-year-in-at-least-2-decades-it-still-isnt-cheap?ref=yahoofinance&tlnk=yf-261218-7gv3x768&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T21:41:58+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-19T00:08:33+00:00",
+      "logo": "logos/ONON.svg"
     },
     {
-      "id": "2b43e247db63b76c",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Australia Electric Vehicle Charging Infrastructure Market Forecast to Grow from AUD 640 Million (2025) to AUD 2.37 Billion by 2035, Profiling Tesla, Ampol, Chargefox & 6 Other Key Players",
-      "link": "https://finance.yahoo.com/energy/articles/australia-electric-vehicle-charging-infrastructure-213600627.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T21:36:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "41e28ae8b6885084",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Middle East and Africa Electric Vehicle Market Forecast to Grow from $4 Billion (2025) to $18 Billion by 2035, Profiling Tesla, BYD, Nissan & 6 Other Key Players",
-      "link": "https://finance.yahoo.com/energy/articles/middle-east-africa-electric-vehicle-213500254.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T21:35:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "d2f5be6472b3d60c",
+      "id": "0d129da343c89f34",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
-      "link": "https://www.thestreet.com/crypto/markets/anthropic-is-helping-pay-a-bitcoin-miners-interest-bill?.tsrc=rss",
+      "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+      "link": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T21:30:00+00:00",
+      "published": "2026-12-18T23:05:01+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "35c74a431aa8f624",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T22:37:39+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6957bcb5b7e1bed3",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+      "link": "https://finance.yahoo.com/m/6ea805cd-87e6-399c-9bda-7e59b73aa338/berkshire-is-losing-on-its.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T22:24:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "917f85f6ce707d84",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot",
+      "link": "https://blockspace.media/podcast/irens-new-600-mw-roscoe-site-and-batch-zero-approvals-plus-an-interview-with-hut-8-ceo-asher-genoot/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T21:32:06+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "d9c7bad6ff665d1a",
@@ -68,28 +123,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "e42731f754dfe1e4",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
-      "link": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T21:12:43+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "5e8799957e14cb56",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
-      "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T20:57:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "1a3669fb2ecd06ae",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -101,17 +134,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "078a0d468fb82015",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
-      "link": "https://www.tikr.com/blog/musk-calls-china-the-biggest-and-toughest-market-in-the-world-is-teslas-model-y-really-no-1?ref=yahoofinance&tlnk=yf-261218-xfh2jj7c&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T19:56:17+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "6a65ed790c93837d",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -120,17 +142,6 @@
       "link": "https://www.tikr.com/blog/terawulf-soars-6-as-ai-infrastructure-stocks-rebound-with-the-market?ref=yahoofinance&tlnk=yf-261218-j6vvh25m&.tsrc=rss",
       "source": "News",
       "published": "2026-12-18T19:39:59+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "4fbbebd41545bf66",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64309110/iren-texas-data-center-financing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T18:13:58+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -308,17 +319,6 @@
       "source": "News",
       "published": "2026-12-17T12:10:56+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "ca50471f03dd0326",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Will Recycled Fiber Partnership Change On Holding (ONON) Stock Narrative",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/recycled-fiber-partnership-change-holding-111123182.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T11:11:23+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "ef482d6bbf305349",
