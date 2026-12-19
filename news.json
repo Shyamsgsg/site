@@ -1,16 +1,82 @@
 {
-  "updated": "2026-12-19T19:10:12Z",
+  "updated": "2026-12-19T23:55:07Z",
   "items": [
     {
-      "id": "d6c90d599026c52d",
+      "id": "0de034108d4d4175",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
-      "link": "https://www.tikr.com/blog/tesla-can-cut-5-off-a-ride-and-still-come-out-a-dollar-ahead-of-uber-says-jim-cramer?ref=yahoofinance&tlnk=yf-261219-9j6946wf&.tsrc=rss",
+      "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
+      "link": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-19T17:37:27+00:00",
+      "published": "2026-12-19T23:35:01+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "99a1af6934840777",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T23:07:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "733fcd565bcd8feb",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+      "link": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T23:07:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5f0cad40485e2e44",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+      "link": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T21:35:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "c8d6dd7b010c5f53",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T20:50:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "03b1aa360f3eb873",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "link": "https://247wallst.com/investing/2026/12/19/bill-ackman-owns-30-million-uber-shares-jim-cramer-says-avoid-the-stock-as-waymo-and-tesla-robotaxis-close-in/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T20:07:25+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6b744d73f7f9a41f",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T19:36:44+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "9546d43ee1dccfa6",
@@ -24,48 +90,15 @@
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "c8bbb41d27ca1cfb",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
-      "link": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T17:20:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "8b9e11e7cd60a9b6",
+      "id": "834b9fe30b9c3860",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-      "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+      "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
+      "link": "https://www.barchart.com/story/news/9364881/google-stock-has-a-515-target-in-sight-as-investors-begin-to-recognize-alphabets-ai-potential?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-19T15:52:08+00:00",
+      "published": "2026-12-19T16:00:03+00:00",
       "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "2582ae7ab6031a2c",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
-      "link": "https://www.thestreet.com/investing/stocks/elon-musks-spacex-stock-giveaway-just-hit-a-new-twist?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T15:37:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "0810dba58aeb881e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
-      "link": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T15:36:31+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "8af228b48612710d",
@@ -77,28 +110,6 @@
       "source": "News",
       "published": "2026-12-19T15:20:53+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "70155dd41cab5144",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
-      "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T15:06:30+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "3306727797c457e6",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
-      "link": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T15:06:28+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "ce6c7a9449162ac8",
@@ -123,6 +134,17 @@
       "logo": "logos/IREN.svg"
     },
     {
+      "id": "b8b2aae64e535629",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Corporation (BOC) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PS2VST3d1MDZacG5QbFhSaVdQS3FoV1ZFSDlPdHM0cDhtNFduRzBxWFkyb0lfUE9qZUgyRlAzb0FKSUh4dVdLRlExQWwxTm85Q21PV0VDVEVsc1lnbW54cUotLWRZdXc?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-19T01:10:31+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "0a344f8b5e54576c",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -134,25 +156,14 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "917f85f6ce707d84",
+      "id": "745266fd216b5c19",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot",
-      "link": "https://blockspace.media/podcast/irens-new-600-mw-roscoe-site-and-batch-zero-approvals-plus-an-interview-with-hut-8-ceo-asher-genoot/?.tsrc=rss",
+      "title": "IREN reveals new 600 MW Roscoe site among Batch Zero approvals",
+      "link": "https://blockspace.media/short/iren-reveals-new-600-mw-roscoe-site-among-batch-zero-approvals/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-18T21:32:06+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "d9c7bad6ff665d1a",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-massive-sell-off-211600375.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T21:16:00+00:00",
+      "published": "2026-12-18T22:42:23+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -340,17 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uS1RSdG1YTUxTYWs2LUpmbHpGNHI1Wk9vWm9FTG9RNFE4ZFdPR0txUlROWHRIdlJUMUVST0ZSV1VCcVB0MXRaUnJ3YklvMzlLYWp5M1cwNldWMUFZa2drVGxQbkowQQ?oc=5",
       "source": "Yahoo Finance Australia",
       "published": "2026-12-17T09:44:26+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "5ac36e9504164d50",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper (ASX:BOC) Shares Climb as Panguna Redevelopment Strategy Remains in Focus - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjhoNHNUSFlaM1ZEV2hKV1IxdlFyWFh4S3gyMTlnanI5dXA5WWRjaHBkS2RUbUdQNU9MekZGVzNZaklUdzF5a3k0NDFfQjhFaGpiZU0yWTZPT2hyeGY2R2xWMDBBNTBOMDVDSGpqOEN4SVVGcS1MVEtnakZYbWpPeE9IcUFoaGlwZUtJMExWSkhrM01IMVY3Q1FUU0t6QjdrZUZFTzFkNVUtTkpxbmFsRWVhQ2FzeVpzM0hIYUFQejFGTHM?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-15T11:24:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
