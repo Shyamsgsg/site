@@ -284,3 +284,7 @@ body:not(.no-values) .novals-only{display:none!important}
   .pc-pills{gap:5px}
   .pc-pills button{padding:6px 9px;font-size:12px}
 }
+
+/* discrete paper-book link in the footer */
+.pb-link{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;margin:-8px 0 -8px -6px;font-size:12px;line-height:1;text-decoration:none;color:rgba(33,44,47,.28)}
+.pb-link:hover,.pb-link:focus-visible{color:rgba(33,44,47,.7)}

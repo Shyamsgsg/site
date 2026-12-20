@@ -300,3 +300,7 @@ video{display:block}
   border-color:rgba(255,255,255,.12);margin-top:8px;
 }
 .inv-disclosure{margin:28px 0 0}
+
+/* discrete paper-book link in the footer */
+.pb-link{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;margin:-8px 0 -8px -6px;font-size:12px;line-height:1;text-decoration:none;color:rgba(255,255,255,.28)!important}
+.pb-link:hover,.pb-link:focus-visible{color:rgba(255,255,255,.7)!important}

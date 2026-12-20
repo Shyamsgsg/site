@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Substack Paper Trading Book (US$100k)</title>
+  <meta name="theme-color" content="#21004f" />
+  <link rel="apple-touch-icon" href="media/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="media/favicon.png" />
+  <link rel="icon" href="media/emblem-s.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&amp;family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="paper-book.css?v=20261220-1" />
+</head>
+<body>
+  <header class="pb-header">
+    <div class="pb-header-inner">
+      <a class="pb-back" href="https://surabhi.com.sg/">&larr; surabhi.com.sg</a>
+      <h1>Substack Paper Trading Book (US$100k)</h1>
+      <p class="pb-updated" id="pb-updated">Loading…</p>
+    </div>
+  </header>
+
+  <main class="pb-main">
+    <section class="pb-cards" id="pb-cards" aria-label="Summary"></section>
+
+    <nav class="pb-tabs" role="tablist" aria-label="Paper book sections">
+      <button role="tab" id="tab-open" aria-controls="panel-open" aria-selected="true">Open Positions</button>
+      <button role="tab" id="tab-orders" aria-controls="panel-orders" aria-selected="false">Resting Orders</button>
+      <button role="tab" id="tab-weekly" aria-controls="panel-weekly" aria-selected="false">Weekly Scorecard</button>
+      <button role="tab" id="tab-closed" aria-controls="panel-closed" aria-selected="false">Closed Trades</button>
+    </nav>
+
+    <section class="pb-panel" role="tabpanel" id="panel-open" aria-labelledby="tab-open"><div class="pb-scroll" id="open-table"></div></section>
+    <section class="pb-panel" role="tabpanel" id="panel-orders" aria-labelledby="tab-orders" hidden><div class="pb-scroll" id="orders-table"></div></section>
+    <section class="pb-panel" role="tabpanel" id="panel-weekly" aria-labelledby="tab-weekly" hidden><div id="weekly"></div></section>
+    <section class="pb-panel" role="tabpanel" id="panel-closed" aria-labelledby="tab-closed" hidden><div class="pb-scroll" id="closed-table"></div></section>
+
+    <p class="pb-error" id="pb-error" hidden>The paper book data could not be loaded.</p>
+  </main>
+
+  <footer class="pb-footer">
+    <p>Research support only, not advice.</p>
+    <p><a href="https://surabhi.com.sg/">surabhi.com.sg</a></p>
+  </footer>
+
+  <script src="paper-book.js?v=20261220-1"></script>
+</body>
+</html>
