@@ -1,16 +1,126 @@
 {
-  "updated": "2026-12-20T12:35:47Z",
+  "updated": "2026-12-20T19:23:46Z",
   "items": [
     {
-      "id": "bc9410badcda5f49",
+      "id": "8dbd04506036a140",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
-      "link": "https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/?.tsrc=rss",
+      "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+      "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-20T12:20:02+00:00",
+      "published": "2026-12-20T17:28:27+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "7c693f7e0a7ab770",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike’s CFO Tells Staff It Will “Drain $4 Billion” Over 12 Months. Its Dividend Already Tops Its Earnings Guide",
+      "link": "https://www.tikr.com/blog/nikes-cfo-tells-staff-it-will-drain-4-billion-over-12-months-its-dividend-already-tops-its-earnings-guide?ref=yahoofinancedividend&tlnk=yf-261220-cfq382j8&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T17:19:17+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "2afe46ffa193ee4d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+      "link": "https://www.fool.com/investing/2026/12/20/forget-robotaxi-rivian-ai-ambitions-much-bigger-than-you-think/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T16:43:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "ea5dda7a2baaea34",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Stock Jumps 7.5% as 3.2 GW of Texas Projects Get Base Load Status",
+      "link": "https://247wallst.com/investing/2026/12/20/iren-stock-jumps-7-5-as-3-2-gw-of-texas-projects-get-base-load-status/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T16:42:12+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "17232ea751e01b77",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Centrus Energy Is Down 67% in 2026: Dead Money, or Due for a Bounce?",
+      "link": "https://www.tikr.com/blog/centrus-energy-is-down-69-in-2026-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261220-f3w9238p&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T16:07:16+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "6040f9ad0eaf6177",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+      "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T15:50:21+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "9d3ee295dcac1156",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+      "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T15:38:30+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "f914b0d5c122b254",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+      "link": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T15:29:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6cd06e4b0a1aa877",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-sunrun-run-fell-58-150841752.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T15:08:41+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "6e946e57e46e80c2",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+      "link": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T14:52:39+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "304f657bc967619d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
+      "link": "https://www.fool.com/investing/2026/12/20/moats-lame-musk-trillion-spacex-ipo-puts-warren-buffett-favorite-idea-to-test/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T14:38:02+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "ac1a24a9d154122d",
@@ -24,83 +134,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "d3aa02e75906f072",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Prediction: This Will Be the First Stock to Reach a $4 Trillion Valuation in 2027",
-      "link": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-first-stock-to-reach-a-usd4-trillion-valuation-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T11:20:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "2bcee837b9a7d4a7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Anthropic’s AI Will Do a Month’s Work in “Under Four Minutes,” per Chamath Palihapitiya. Its $2 Trillion Valuation Needs That",
-      "link": "https://www.tikr.com/blog/anthropics-ai-will-do-a-months-work-in-under-four-minutes-per-chamath-palihapitiya-its-2-trillion-valuation-needs-that?ref=yahoofinance&tlnk=yf-261220-v9rp8vp6&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T10:56:22+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "4468376d0e4db307",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
-      "link": "https://www.tikr.com/blog/spacex-tesla-merger-has-a-strong-likelihood-of-returning-in-2027-per-gary-black-spacex-holders-would-foot-the-bill?ref=yahoofinance&tlnk=yf-261220-vjh5fwhr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T10:50:30+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "03e0f3e39ddf783f",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.",
-      "link": "https://www.fool.com/investing/2026/12/20/berkshire-hathaway-owns-alphabet-heres-why-warren-buffetts-successor-might-buy-more/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T10:48:01+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "a8406d9116a30c84",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
-      "link": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T10:25:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "5a49bc3792fade08",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla’s Robotaxi Lead Could Go the Way of EVs: “Now Everyone Offers One,” Warns Gary Black",
-      "link": "https://www.tikr.com/blog/teslas-robotaxi-lead-could-go-the-way-of-evs-now-everyone-offers-one-warns-gary-black?ref=yahoofinance&tlnk=yf-261220-hjh7hpr9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T07:59:09+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "b8c3f5dcac830281",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
-      "link": "https://www.fool.com/investing/2026/12/20/prediction-where-spacex-stock-goes-after-the-tesla-merger-decision/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T05:50:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "b0ddc3ff3af15b92",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -112,17 +145,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "69a0a6c8c528ee82",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC stock fundamentals income | TradingNews - Latest financial news and data - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rMDRGSXhvRnVCZ243LWt6b3NrUE04Q3ZQdTFmSHg1T1E3TW83c0o0c2phcWdSNGxVVnBvbmZpUnNfWmpPSEVXRjhDdTB3a2dpdVJtLWE5QXJoTWJnUjhJUjlaRnVzTHJLTVdPdHY4bnByUQ?oc=5",
-      "source": "TradingNEWS",
-      "published": "2026-12-19T22:11:50+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "6b744d73f7f9a41f",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -131,17 +153,6 @@
       "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
       "source": "News",
       "published": "2026-12-19T19:36:44+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "8af228b48612710d",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
-      "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T15:20:53+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -255,17 +266,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "28b3f1b8cb26bb62",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Nike Could Miss Street Views, Oppenheimer Says. Options Traders Expect an 8.29% Move Either Way.",
-      "link": "https://www.tikr.com/blog/nike-could-miss-street-views-oppenheimer-says-options-traders-expect-an-8-29-move-either-way?ref=yahoofinance&tlnk=yf-261217-5jmj35m9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T20:52:35+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "00c3ed3c93f5feda",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -332,17 +332,6 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "81976bba50b46eac",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Which Uranium And Coal ETFs Offer More Than The LNG Coal Spike?",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/uranium-coal-etfs-offer-more-121056079.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T12:10:56+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
       "id": "ef482d6bbf305349",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -351,6 +340,17 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uS1RSdG1YTUxTYWs2LUpmbHpGNHI1Wk9vWm9FTG9RNFE4ZFdPR0txUlROWHRIdlJUMUVST0ZSV1VCcVB0MXRaUnJ3YklvMzlLYWp5M1cwNldWMUFZa2drVGxQbkowQQ?oc=5",
       "source": "Yahoo Finance Australia",
       "published": "2026-12-17T09:44:26+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "5ac36e9504164d50",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bougainville Copper (ASX:BOC) Shares Climb as Panguna Redevelopment Strategy Remains in Focus - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjhoNHNUSFlaM1ZEV2hKV1IxdlFyWFh4S3gyMTlnanI5dXA5WWRjaHBkS2RUbUdQNU9MekZGVzNZaklUdzF5a3k0NDFfQjhFaGpiZU0yWTZPT2hyeGY2R2xWMDBBNTBOMDVDSGpqOEN4SVVGcS1MVEtnakZYbWpPeE9IcUFoaGlwZUtJMExWSkhrM01IMVY3Q1FUU0t6QjdrZUZFTzFkNVUtTkpxbmFsRWVhQ2FzeVpzM0hIYUFQejFGTHM?oc=5",
+      "source": "Kalkine",
+      "published": "2026-12-15T11:24:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
