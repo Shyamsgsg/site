@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-19T23:55:07Z",
+  "updated": "2026-12-20T05:16:12Z",
   "items": [
+    {
+      "id": "7fdc1922fda65840",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
+      "link": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T00:06:22+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b0ddc3ff3af15b92",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
+      "link": "https://www.tikr.com/blog/iren-is-down-80-from-its-june-high-what-will-it-take-to-get-back-to-70?ref=yahoofinance&tlnk=yf-261219-xxpcrgx6&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-19T23:36:18+00:00",
+      "logo": "logos/IREN.svg"
+    },
     {
       "id": "0de034108d4d4175",
       "ticker": "TSLA",
@@ -43,17 +65,6 @@
       "link": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-19T21:35:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "c8d6dd7b010c5f53",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
-      "link": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T20:50:02+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -154,17 +165,6 @@
       "source": "News",
       "published": "2026-12-19T00:08:33+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "745266fd216b5c19",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN reveals new 600 MW Roscoe site among Batch Zero approvals",
-      "link": "https://blockspace.media/short/iren-reveals-new-600-mw-roscoe-site-among-batch-zero-approvals/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T22:42:23+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "160d3b57b83d5131",
