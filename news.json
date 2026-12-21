@@ -1,93 +1,170 @@
 {
-  "updated": "2026-12-21T10:52:00Z",
+  "updated": "2026-12-21T21:09:10Z",
   "items": [
     {
-      "id": "7026c959521a26a7",
+      "id": "6d9623341e6a9505",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
-      "link": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/?.tsrc=rss",
+      "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
+      "link": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T10:00:33+00:00",
+      "published": "2026-12-21T20:40:16+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "a58d5605ea519d52",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Retail Therapy — Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
-      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-karmax-tesla-funko-rally-petco-stellantis-lennar-stocks-lead-the-declines/cNdQc8QRa3i?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T09:06:35+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7e40335fd7e81337",
+      "id": "ed40f2d6bc666862",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
-      "link": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-bernstein-see-ai-capex-boom-giving-way-to-credit-discipline-in-2027-meta-google-hyperscalers-better-placed-to-reap-gain/cNdQcNHRa3L?.tsrc=rss",
+      "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?",
+      "link": "https://www.fool.com/investing/2026/12/21/sundar-pichai-alphabet-hit-with-usd1-billion-ftc-penalty-shareholders-worried/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T09:04:18+00:00",
+      "published": "2026-12-21T20:35:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "c99f0f4869ed1569",
+      "id": "577075d38b01a370",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’",
-      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-amazon-google-renting-ai-073038263.html?.tsrc=rss",
+      "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+      "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T07:30:38+00:00",
+      "published": "2026-12-21T20:30:04+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "20135f788cfc8513",
+      "id": "b9b97e7e283d79c2",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Said Kids Would Get SpaceX Shares “a Few Days Before Christmas.” He Delivered. Holders Shouldn’t Expect It to Stop",
+      "link": "https://www.tikr.com/blog/musk-said-kids-would-get-spacex-shares-a-few-days-before-christmas-he-delivered-holders-shouldnt-expect-it-to-stop?ref=yahoofinance&tlnk=yf-261221-cc3vpv33&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T20:11:55+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "0b99a93f74848e0c",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla (TSLA) Is Under Texas Safety Review After Cybercab Crash",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-under-texas-safety-200548402.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T20:05:48+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "49e2aa2f0b27a274",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/paul-isaac-warns-of-ai-valuation-excesses-flags-nvidia-risks-while-eyeing-opportunities-in-amazon-alphabet-energy-and-gold-stocks/cNdfzUtRa3I?.tsrc=rss",
+      "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+      "link": "https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T06:47:47+00:00",
+      "published": "2026-12-21T20:00:10+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "39f945be1a4be2a9",
+      "id": "2723d309dfa2322b",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
-      "link": "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html?.tsrc=rss",
+      "title": "Why Is SpaceX Worth 34 Times Paccar?",
+      "link": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T05:34:55+00:00",
+      "published": "2026-12-21T19:50:06+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "909f54f53e65c579",
+      "id": "429cd2a84d46c7d6",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk sends strong warning to U.S. on China’s solar surge",
-      "link": "https://www.thestreet.com/economy/elon-musk-strong-warning-to-us-on-china-solar-surge-national-debt?.tsrc=rss",
+      "title": "Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-investor-ross-gerber-upgrades-fsd-verdict-pretty-good-becomes-very-good/cNdQK2pRaEi?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T04:07:00+00:00",
+      "published": "2026-12-21T18:45:26+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "218183c8c61ce100",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
+      "id": "df783a4ee0b8aa39",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius Is Down 63% From Its June High. Cantor Fitzgerald Just Downgraded It, and It’s Not About Demand",
+      "link": "https://www.tikr.com/blog/nebius-is-down-63-from-its-june-high-cantor-fitzgerald-just-downgraded-it-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261221-9x7fh5m2&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-21T02:23:01+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-21T17:48:45+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "14685dca3ff85a85",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Breaks Below $33.10 Support - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnVGMGhvZHdEODVYVkxHY3JRV2tqNWdOWmxBN2FNSUpkYi1WbXR0b1FQQ3F0cGppLURyWDFQWVpsbVNvQldkMUxnS2R5dUF1R2xkVjNDazVEZUU5MFRKQjA1ODR4U0dIQ3ZtdnhwNmNaWkh4QTR5X0ljdkhvLUU1clQtVVZURFRUUVpyWXZITU03UWdaWDVySUprNTBCR0VJWXlQUkQ1akxPV2tZbFFQaXpfcDIycEp0ZmMyZkkwNjFXTmE1VjZHYlNOYVVWVnpiNFpF?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-21T16:30:02+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "aaf30bc98b92cbfb",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike's 5% Yield Is Tempting—But Patience Has a Price",
+      "link": "https://www.dividendstocks.com/articles/nikes-5-yield-is-temptingbut-patience-has-a-price/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T16:30:00+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "32aad1107b13aea5",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T15:30:17+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "b4dd25273a624cdc",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Expands AI Cloud & Texas Power Projects: What's Next for the Stock?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/iren-expands-ai-cloud-texas-150900644.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T15:09:00+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "000ccb61792c0e82",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+      "link": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T14:24:14+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a86ff2cbf4ab34f1",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Digital Payment Today - Fintech Revolutionizing Lending With Embedded Credit Solutions",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/digital-payment-today-fintech-revolutionizing-123735653.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T12:37:35+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "6008d0d507626b3f",
@@ -101,17 +178,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "57b11696d66b09f4",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "What Is IREN (IREN) Signaling With Its Newly Revealed 600 MW Texas Project?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-iren-signaling-newly-revealed-210720266.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T21:07:20+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "7c693f7e0a7ab770",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -123,28 +189,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "ea5dda7a2baaea34",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Stock Jumps 7.5% as 3.2 GW of Texas Projects Get Base Load Status",
-      "link": "https://247wallst.com/investing/2026/12/20/iren-stock-jumps-7-5-as-3-2-gw-of-texas-projects-get-base-load-status/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T16:42:12+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "47f6fe17e227805e",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
-      "link": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T16:30:03+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "17232ea751e01b77",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -154,17 +198,6 @@
       "source": "News",
       "published": "2026-12-20T16:07:16+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "ac1a24a9d154122d",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
-      "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-miners-ai-week-iren-clsk-glxy-win-texas-power-as-bitcoin-miners-push-into-ai/cNd9GXdRadk?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T12:07:56+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "69a0a6c8c528ee82",
@@ -266,17 +299,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "71de3fae25b16696",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest",
-      "link": "https://www.tikr.com/blog/nike-has-earned-0-84-a-share-so-far-its-guide-leaves-at-most-0-51-for-the-rest?ref=yahoofinance&tlnk=yf-261218-9xvx3mfp&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T09:22:59+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "a8f90c1be54abceb",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -285,17 +307,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNFdsamVsRmd4MGhYV3hXYm9jekREODgxS2NjNTh3dHQyTW4wMEl2QlZwYUZWblFjZUhyQ00ybzJ3blByMmF5c1VFSjlDT19JYlFIRVJCN2djNzgwN0dHMURYRnNXUXh4?oc=5",
       "source": "Stocks Down Under",
       "published": "2026-12-18T08:00:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "39d9802a10186b3d",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Project Arlo and Client Renewals Shape the Next Chapter for EML Payments (ASX:EML) - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVIZEVkQ2NySFJmZlFUam5Jb0RUeEZiT3oxaGpicWlKemZHUndGcFowMnluM2JPQ1RtOTlmMkhBQzJTcF9XdVlYejJIRDBrakNZWHNqQTNjU05IMExmLXU0VFhjZGpZVnV3U2JuVGVFQ0g1VWZCTlFSV05HQzM5Vjdnbk93SjBLWWdjQUFHMlNGU2kwNnVvNnJOR0gwYlpTaFFDR0RHenlYRFBzLXZfcFJMck1NYlo2Y0E?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-18T05:26:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -341,17 +352,6 @@
       "source": "News",
       "published": "2026-12-17T13:59:00+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "789b5eb525c2db80",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "PointFive Named a Pioneer in the 2026 Gartner® Emerging Market Quadrant for AI FinOps Tools",
-      "link": "https://finance.yahoo.com/technology/ai/articles/pointfive-named-pioneer-2026-gartner-133500584.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T13:35:00+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "100f84de1493c850",
