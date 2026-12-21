@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-21T00:28:56Z",
+  "updated": "2026-12-21T10:52:00Z",
   "items": [
+    {
+      "id": "7026c959521a26a7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
+      "link": "https://247wallst.com/videos/early-netflix-investor-believes-this-9-healthcare-stock-could-10x/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T10:00:33+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a58d5605ea519d52",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Retail Therapy — Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",
+      "link": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-etf-diverge-karmax-tesla-funko-rally-petco-stellantis-lennar-stocks-lead-the-declines/cNdQc8QRa3i?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T09:06:35+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "7e40335fd7e81337",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
+      "link": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-bernstein-see-ai-capex-boom-giving-way-to-credit-discipline-in-2027-meta-google-hyperscalers-better-placed-to-reap-gain/cNdQcNHRa3L?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T09:04:18+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c99f0f4869ed1569",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’",
+      "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-amazon-google-renting-ai-073038263.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T07:30:38+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "20135f788cfc8513",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Paul Isaac Warns Of AI Valuation Excesses, Flags Nvidia Risks While Eyeing Opportunities In Amazon, Alphabet, Energy And Gold Stocks",
+      "link": "https://stocktwits.com/news-articles/markets/equity/paul-isaac-warns-of-ai-valuation-excesses-flags-nvidia-risks-while-eyeing-opportunities-in-amazon-alphabet-energy-and-gold-stocks/cNdfzUtRa3I?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T06:47:47+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "39f945be1a4be2a9",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
+      "link": "https://finance.yahoo.com/technology/ai/articles/trying-restrict-research-confuses-us-053455166.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T05:34:55+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "909f54f53e65c579",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk sends strong warning to U.S. on China’s solar surge",
+      "link": "https://www.thestreet.com/economy/elon-musk-strong-warning-to-us-on-china-solar-surge-national-debt?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T04:07:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "218183c8c61ce100",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-21T02:23:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
     {
       "id": "6008d0d507626b3f",
       "ticker": "BOC",
@@ -11,17 +99,6 @@
       "source": "Stock Traders Daily",
       "published": "2026-12-20T23:06:03+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "803984c3d8304e6a",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
-      "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T22:52:04+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "57b11696d66b09f4",
@@ -35,39 +112,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "a93b44b14b22f059",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
-      "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T21:04:55+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "17a9ae5f6c22d4d6",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
-      "link": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T19:20:59+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "8dbd04506036a140",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
-      "link": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T17:28:27+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "7c693f7e0a7ab770",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -77,17 +121,6 @@
       "source": "News",
       "published": "2026-12-20T17:19:17+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "2afe46ffa193ee4d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
-      "link": "https://www.fool.com/investing/2026/12/20/forget-robotaxi-rivian-ai-ambitions-much-bigger-than-you-think/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T16:43:01+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "ea5dda7a2baaea34",
@@ -123,39 +156,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "6040f9ad0eaf6177",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
-      "link": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T15:50:21+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "f997778476fd8ba4",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%",
-      "link": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T15:48:37+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "9d3ee295dcac1156",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
-      "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T15:38:30+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "ac1a24a9d154122d",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -178,6 +178,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "b8b2aae64e535629",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Corporation (BOC) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PS2VST3d1MDZacG5QbFhSaVdQS3FoV1ZFSDlPdHM0cDhtNFduRzBxWFkyb0lfUE9qZUgyRlAzb0FKSUh4dVdLRlExQWwxTm85Q21PV0VDVEVsc1lnbW54cUotLWRZdXc?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-19T21:47:04+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "ce6c7a9449162ac8",
       "ticker": "NU",
       "symbol": "NU",
@@ -187,17 +198,6 @@
       "source": "News",
       "published": "2026-12-19T06:08:41+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "b8b2aae64e535629",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Corporation (BOC) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PS2VST3d1MDZacG5QbFhSaVdQS3FoV1ZFSDlPdHM0cDhtNFduRzBxWFkyb0lfUE9qZUgyRlAzb0FKSUh4dVdLRlExQWwxTm85Q21PV0VDVEVsc1lnbW54cUotLWRZdXc?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-19T01:10:31+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "0a344f8b5e54576c",
@@ -277,6 +277,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "a8f90c1be54abceb",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Limited (ASX:EML) Share Price, Forecast & Analysis - Stocks Down Under",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNFdsamVsRmd4MGhYV3hXYm9jekREODgxS2NjNTh3dHQyTW4wMEl2QlZwYUZWblFjZUhyQ00ybzJ3blByMmF5c1VFSjlDT19JYlFIRVJCN2djNzgwN0dHMURYRnNXUXh4?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-18T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "39d9802a10186b3d",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -285,17 +296,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVIZEVkQ2NySFJmZlFUam5Jb0RUeEZiT3oxaGpicWlKemZHUndGcFowMnluM2JPQ1RtOTlmMkhBQzJTcF9XdVlYejJIRDBrakNZWHNqQTNjU05IMExmLXU0VFhjZGpZVnV3U2JuVGVFQ0g1VWZCTlFSV05HQzM5Vjdnbk93SjBLWWdjQUFHMlNGU2kwNnVvNnJOR0gwYlpTaFFDR0RHenlYRFBzLXZfcFJMck1NYlo2Y0E?oc=5",
       "source": "Kalkine",
       "published": "2026-12-18T05:26:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "91554dcbab539683",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co. Director Everets Receives 796 Shares as Fees - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnh3Ylh0M0xOV1BuVEl5aldsbXRiWW5TSm5acm5Ec2FwLVIyai1pUlZ1YzFUbkhvZ0pJMU1kbVBvWTV2VjhnV0NrTWVVNmVlQm5xS29zTGJZVnBtaGV1ZDg4M1B3ZDNSMmo0TkxDXzhfaHdULVhPenl3SE1lNVB3RVNwSF9TaWNRM3gzQUxlNklWQnNVVjhIUVlRVk9VNTVUc2REX0tR?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T23:18:44+00:00",
       "logo": "logos/EML.svg"
     },
     {
