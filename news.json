@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-20T19:23:46Z",
+  "updated": "2026-12-21T00:28:56Z",
   "items": [
+    {
+      "id": "6008d0d507626b3f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC Rejected at $13.86 Resistance, $12.74 Support Next - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXNacjNfbEU1RzBBLW1kTE1ZUldNWS01ZjlSaGFVZU95eVNkeUI1Uk0xM0R5dTZ5TlhIYUM3cC1RTWFZeGRkVXZCcFM3UUs5dXRLRzJrN3VQT0toOGcxNzNBNlN1RUtUNVN6SFlBNFRnOThGblhXTjJxbmhxUHZxYk9pRW9FLWdOY3Jhd1dQdXVMc3JOc0Vxbmx0Nmt5OGRrQktybUw4QWl3bVdraDB1RjVoa0dScjh0SDkxdkU2aVNFU0hwQzdyUWVrZDhKMkdOM3ZmM0ZpZWtkY0d3TzQzcDN4WFgzZ1Vvd1Fv?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-20T23:06:03+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "803984c3d8304e6a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+      "link": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T22:52:04+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "57b11696d66b09f4",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "What Is IREN (IREN) Signaling With Its Newly Revealed 600 MW Texas Project?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/iren-iren-signaling-newly-revealed-210720266.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T21:07:20+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a93b44b14b22f059",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+      "link": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T21:04:55+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "17a9ae5f6c22d4d6",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+      "link": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T19:20:59+00:00",
+      "logo": "logos/TSLA.svg"
+    },
     {
       "id": "8dbd04506036a140",
       "ticker": "GOOG",
@@ -46,6 +101,17 @@
       "logo": "logos/IREN.svg"
     },
     {
+      "id": "47f6fe17e227805e",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+      "link": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T16:30:03+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
       "id": "17232ea751e01b77",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -68,6 +134,17 @@
       "logo": "logos/GOOG.svg"
     },
     {
+      "id": "f997778476fd8ba4",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%",
+      "link": "https://www.barchart.com/story/news/9371755/tesla-stock-price-is-too-high-imo-elon-musk-wiped-14-billion-off-his-own-company-with-one-tweet-investors-who-ignored-him-are-up-647?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-20T15:48:37+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
       "id": "9d3ee295dcac1156",
       "ticker": "GOOG",
       "symbol": "GOOG",
@@ -77,50 +154,6 @@
       "source": "News",
       "published": "2026-12-20T15:38:30+00:00",
       "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "f914b0d5c122b254",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
-      "link": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T15:29:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "6cd06e4b0a1aa877",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-sunrun-run-fell-58-150841752.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T15:08:41+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "6e946e57e46e80c2",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-      "link": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T14:52:39+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "304f657bc967619d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-      "link": "https://www.fool.com/investing/2026/12/20/moats-lame-musk-trillion-spacex-ipo-puts-warren-buffett-favorite-idea-to-test/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T14:38:02+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "ac1a24a9d154122d",
@@ -134,26 +167,15 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "b0ddc3ff3af15b92",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?",
-      "link": "https://www.tikr.com/blog/iren-is-down-80-from-its-june-high-what-will-it-take-to-get-back-to-70?ref=yahoofinance&tlnk=yf-261219-xxpcrgx6&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T23:36:18+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "6b744d73f7f9a41f",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T19:36:44+00:00",
-      "logo": "logos/IREN.svg"
+      "id": "69a0a6c8c528ee82",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC stock fundamentals income | TradingNews - Latest financial news and data - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rMDRGSXhvRnVCZ243LWt6b3NrUE04Q3ZQdTFmSHg1T1E3TW83c0o0c2phcWdSNGxVVnBvbmZpUnNfWmpPSEVXRjhDdTB3a2dpdVJtLWE5QXJoTWJnUjhJUjlaRnVzTHJLTVdPdHY4bnByUQ?oc=5",
+      "source": "TradingNEWS",
+      "published": "2026-12-19T22:11:50+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "ce6c7a9449162ac8",
@@ -233,6 +255,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "bcdc2cb6c8189d1f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-18T10:19:12+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "71de3fae25b16696",
       "ticker": "ONON",
       "symbol": "ONON",
@@ -242,6 +275,17 @@
       "source": "News",
       "published": "2026-12-18T09:22:59+00:00",
       "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "39d9802a10186b3d",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Project Arlo and Client Renewals Shape the Next Chapter for EML Payments (ASX:EML) - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVIZEVkQ2NySFJmZlFUam5Jb0RUeEZiT3oxaGpicWlKemZHUndGcFowMnluM2JPQ1RtOTlmMkhBQzJTcF9XdVlYejJIRDBrakNZWHNqQTNjU05IMExmLXU0VFhjZGpZVnV3U2JuVGVFQ0g1VWZCTlFSV05HQzM5Vjdnbk93SjBLWWdjQUFHMlNGU2kwNnVvNnJOR0gwYlpTaFFDR0RHenlYRFBzLXZfcFJMck1NYlo2Y0E?oc=5",
+      "source": "Kalkine",
+      "published": "2026-12-18T05:26:00+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "91554dcbab539683",
@@ -255,17 +299,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "e8bf64ef05a27040",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "The Eastern (EML) Director Chan Galbato Buys 1003 Shares - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVFTZmxCQkxsOUF2dngtcHExWVJxekhUb3pKNzQyalgxQV9URGRMQkgweVpKQlZFOHBPYnRIQVczME5pVWdZbTBDZWZsRWFhZlIyOVI3Y0FodzFpWDRDWWFzVldTcW1ndDBFVkpjZXM0TjJhRHFMWmg4c2MzR3RKdDBWWW9QZnRpSl9DNXRwWFU1REluREd5Tg?oc=5",
-      "source": "GuruFocus",
-      "published": "2026-12-17T23:06:13+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "00c3ed3c93f5feda",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -275,17 +308,6 @@
       "source": "News",
       "published": "2026-12-17T18:52:44+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "42b6089a3c087eba",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Peterson's Magnolia BOC I Distributes 2.4M Shares in Kind - kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX293ZDVNcTBLVkxWUXAyZy1JVjlMU0JUTVdxb01aZU8xUEsySnoyd0p5OThVTmotdHYyNk9Hc3pCcjR4SUxHYktZX3hfZmJDMklnZDNzNDM1ZG01STdQbUdfLWpMU3laVFlzcW80b25yTDRjZWxKV1EzWUtLTVF2TjFiNEQ1emlqSDBmeGV0ejlPUTVZSFdUV1pn?oc=5",
-      "source": "kalkine.com",
-      "published": "2026-12-17T18:16:03+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "307d28c25ae8f74a",
@@ -330,28 +352,6 @@
       "source": "News",
       "published": "2026-12-17T13:35:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "ef482d6bbf305349",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC Rui Xiang regular Bond (0P0001C9TT.SZ) interactive stock chart - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uS1RSdG1YTUxTYWs2LUpmbHpGNHI1Wk9vWm9FTG9RNFE4ZFdPR0txUlROWHRIdlJUMUVST0ZSV1VCcVB0MXRaUnJ3YklvMzlLYWp5M1cwNldWMUFZa2drVGxQbkowQQ?oc=5",
-      "source": "Yahoo Finance Australia",
-      "published": "2026-12-17T09:44:26+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "5ac36e9504164d50",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bougainville Copper (ASX:BOC) Shares Climb as Panguna Redevelopment Strategy Remains in Focus - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjhoNHNUSFlaM1ZEV2hKV1IxdlFyWFh4S3gyMTlnanI5dXA5WWRjaHBkS2RUbUdQNU9MekZGVzNZaklUdzF5a3k0NDFfQjhFaGpiZU0yWTZPT2hyeGY2R2xWMDBBNTBOMDVDSGpqOEN4SVVGcS1MVEtnakZYbWpPeE9IcUFoaGlwZUtJMExWSkhrM01IMVY3Q1FUU0t6QjdrZUZFTzFkNVUtTkpxbmFsRWVhQ2FzeVpzM0hIYUFQejFGTHM?oc=5",
-      "source": "Kalkine",
-      "published": "2026-12-15T11:24:00+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "100f84de1493c850",
