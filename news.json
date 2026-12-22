@@ -1,38 +1,225 @@
 {
-  "updated": "2026-12-22T10:28:22Z",
+  "updated": "2026-12-22T19:27:22Z",
   "items": [
     {
-      "id": "17879adeb801cc83",
+      "id": "9d7ca8f1fca77532",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Big Tech's AI spending kept growing this year: Chart",
-      "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+      "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
+      "link": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T10:00:00+00:00",
+      "published": "2026-12-22T19:12:00+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "9061292be3ef1235",
+      "id": "a433a3a6c3df6ffb",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html?.tsrc=rss",
+      "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T08:33:00+00:00",
+      "published": "2026-12-22T19:04:46+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "33a02a4c8c2b599c",
+      "id": "e212658f53132735",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Should Google's $200 Billion AI Bill Make You Sell?",
+      "link": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T19:00:03+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "b0df5aa842acddee",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Monster Beverage vs. On Holding: Which Company Enjoys the Better Revenue Trend?",
+      "link": "https://www.fool.com/coverage/charts/2026/12/22/monster-beverage-vs-on-holding-which-company-enjoys-the-better-revenue-trend/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T18:20:02+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "a6e88c3792bc49fa",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Could AI spending peak earlier than investors expect by 2028?",
+      "link": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T18:16:27+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "19fbe62ce4d71523",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss",
+      "title": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks",
+      "link": "https://247wallst.com/investing/2026/12/22/nebius-falls-7-despite-landing-a-778-million-ai-computing-deal-with-israel-as-chip-curbs-rattle-ai-infrastructure-stocks/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T06:45:07+00:00",
+      "published": "2026-12-22T17:57:25+00:00",
       "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "d35f3c4e0c373d52",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”",
+      "link": "https://www.tikr.com/blog/iren-sinks-10-as-chip-bill-targets-gpu-rentals-china-warns-u-s-is-hurting-itself?ref=yahoofinance&tlnk=yf-261222-276vg8w6&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T17:48:35+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "9c0692843de9e462",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T17:10:50+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "5a437b29ef9f1227",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "What Is The Best Case For Rivian Stock Now?",
+      "link": "https://www.trefis.com/stock/rivn/articles/637517/what-is-the-best-case-for-rivian-stock-now/2026-12-22?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T17:00:47+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "c3c6ac263815c726",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Why Did General Motors Stock Move?",
+      "link": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T16:50:31+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2cc30c81fd48bd62",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "What Moved Ford Motor Stock On Monday?",
+      "link": "https://www.trefis.com/stock/f/articles/637702/what-moved-ford-motor-stock-on-monday/2026-12-22?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T16:41:10+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "57ea847b6e82b365",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018546.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T15:30:18+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "e094e4fc595f1c74",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Holdings Just Gained 9% in a Month on a $2 Billion Buyback. Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/nu-holdings-stock-2-billion-buyback?ref=yahoofinance&tlnk=yf-261222-q66q894h&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T14:36:45+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "98f5f79ebe41687f",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Nike Would Need to More Than Quadruple Just to Get $1,000 From Five Years Ago Back to Even",
+      "link": "https://247wallst.com/investing/2026/12/22/nike-would-need-to-more-than-quadruple-just-to-get-1000-from-five-years-ago-back-to-even/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T14:36:01+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "25d0e9ac58146882",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Could IREN Actually Climb 86%? Or Is Cantor Fitzgerald Totally Wrong?",
+      "link": "https://www.tikr.com/blog/could-iren-actually-climb-86-or-is-cantor-fitzgerald-totally-wrong?ref=yahoofinance&tlnk=yf-261222-w4fxgp6r&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T14:07:34+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "de8ba9f517ed9b1d",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Cameco Keeps Sliding: Why National Bank Still Sees 34% Upside After Cutting Its Target",
+      "link": "https://www.tikr.com/blog/cameco-keeps-sliding-why-national-bank-still-sees-34-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261222-8cfvm588&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T14:07:09+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "7b6cd723574e0b7d",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bougainville Copper Limited Market Cap – ASX:BOC - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CYk1NWGVjc3AtNkdxd08zWjNpc2ZFcHJKSjYyUWFWbTlGRGs0RHl6RFNfRFAzOU5aNkQ1YWlNWmRSaFBaSnpDdnNlODAxTm1GX3k2U0xVM0dhX2MyMVdycE1rZ01rU3ZGSFMzUG5wX1RZSWhh?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-22T12:17:50+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "fd33a95b22421fd2",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Robinhood Markets vs. Nu: What Their Revenue Growth Reveals About These Two Fintech Stocks",
+      "link": "https://www.fool.com/coverage/charts/2026/12/22/robinhood-markets-vs-nu-what-their-revenue-growth-reveals-about-these-two-fintech-stocks/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T11:08:01+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "0cc74a0a32fa7edd",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Dutch Bros vs. On: Dutch Bros Is Growing 75% Faster Than On Holding. So Why Does On Look Like the Better Stock for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/22/dutch-bros-vs-on-dutch-bros-is-growing-75-faster-than-on-holding-so-why-does-on-look-like-the-better-stock-for-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T10:26:01+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "d69633fc0c63f65f",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "MercadoLibre Trades Under 2x Sales Despite a Record Growth Streak. Here’s Why",
+      "link": "https://www.tikr.com/blog/mercadolibre-trades-under-2x-sales-despite-a-record-growth-streak-heres-why?ref=yahoofinance&tlnk=yf-261222-pp32qvqf&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T06:36:13+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "ec270332d925d1ff",
@@ -46,39 +233,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "38fb1d363233bb87",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "DoorDash Just Gained 15% in a Month: Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/doordash-just-gained-15-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-g22v6hcr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T06:23:26+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "afe9586d3b1ffa22",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave Is Down 60% From Its May High. Cantor Fitzgerald Still Sees $104",
-      "link": "https://www.tikr.com/blog/coreweave-is-down-60-from-its-may-high-cantor-fitzgerald-still-sees-104?ref=yahoofinance&tlnk=yf-261222-p6f2jfqr&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T05:56:44+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1527bdebf6a6f9f0",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Satya Nadella Echoes Jamie Dimon: Paying AI Labs for Cyber Defense Is “Buying a Fire Extinguisher From the Arsonists”",
-      "link": "https://www.tikr.com/blog/satya-nadella-echoes-jamie-dimon-paying-ai-labs-for-cyber-defense-is-buying-a-fire-extinguisher-from-the-arsonists?ref=yahoofinance&tlnk=yf-261222-cc4fxpc2&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T05:15:19+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "977727fbc633f2ba",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -90,50 +244,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "0aa0a3c1f19567f1",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-      "link": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T01:20:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "259febd8495962dc",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-      "link": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T00:05:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "9e7107b8de22ab06",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "See The Metropolitan, the redevelopment of Metrocenter",
-      "link": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T23:59:12+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "90de00d4b6b7379e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T23:05:19+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "e2bbb506b5435ff6",
       "ticker": "NU",
       "symbol": "NU",
@@ -143,17 +253,6 @@
       "source": "News",
       "published": "2026-12-21T21:53:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "df783a4ee0b8aa39",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Nebius Is Down 63% From Its June High. Cantor Fitzgerald Just Downgraded It, and It’s Not About Demand",
-      "link": "https://www.tikr.com/blog/nebius-is-down-63-from-its-june-high-cantor-fitzgerald-just-downgraded-it-and-its-not-about-demand?ref=yahoofinance&tlnk=yf-261221-9x7fh5m2&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T17:48:45+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "14685dca3ff85a85",
@@ -178,28 +277,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "32aad1107b13aea5",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T15:30:17+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "a86ff2cbf4ab34f1",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Digital Payment Today - Fintech Revolutionizing Lending With Embedded Credit Solutions",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/digital-payment-today-fintech-revolutionizing-123735653.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T12:37:35+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "6008d0d507626b3f",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -209,17 +286,6 @@
       "source": "Stock Traders Daily",
       "published": "2026-12-20T23:06:03+00:00",
       "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "7c693f7e0a7ab770",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Nike’s CFO Tells Staff It Will “Drain $4 Billion” Over 12 Months. Its Dividend Already Tops Its Earnings Guide",
-      "link": "https://www.tikr.com/blog/nikes-cfo-tells-staff-it-will-drain-4-billion-over-12-months-its-dividend-already-tops-its-earnings-guide?ref=yahoofinancedividend&tlnk=yf-261220-cfq382j8&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-20T17:19:17+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "17232ea751e01b77",
@@ -244,50 +310,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "b8b2aae64e535629",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Corporation (BOC) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PS2VST3d1MDZacG5QbFhSaVdQS3FoV1ZFSDlPdHM0cDhtNFduRzBxWFkyb0lfUE9qZUgyRlAzb0FKSUh4dVdLRlExQWwxTm85Q21PV0VDVEVsc1lnbW54cUotLWRZdXc?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-19T21:47:04+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "ce6c7a9449162ac8",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Caught Out By Nu's Fall? Here's What Investors Missed",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/caught-nus-fall-heres-investors-060841701.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T06:08:41+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "0a344f8b5e54576c",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Nike Stock Is Back at 2013 Prices in Its Worst Year in at Least 2 Decades. It Still Isn’t Cheap",
-      "link": "https://www.tikr.com/blog/nike-stock-is-back-at-2013-prices-in-its-worst-year-in-at-least-2-decades-it-still-isnt-cheap?ref=yahoofinance&tlnk=yf-261218-7gv3x768&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-19T00:08:33+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "160d3b57b83d5131",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and Bought Amazon, Nu Holdings and Coupang",
-      "link": "https://247wallst.com/investing/2026/12/18/3g-capital-co-founded-by-billionaire-jorge-paulo-lemann-tripled-its-taiwan-semiconductor-stake-and-bought-amazon-nu-holdings-and-coupang/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T17:37:47+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
       "id": "7146059991267387",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -297,17 +319,6 @@
       "source": "News",
       "published": "2026-12-18T17:26:00+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "b099965b97a62378",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Nike Falls 4% on China-Led Sales Miss: CEO Sees “Significant Work Ahead”",
-      "link": "https://www.tikr.com/blog/nike-falls-4-on-china-led-sales-miss-ceo-sees-significant-work-ahead?ref=yahoofinance&tlnk=yf-261218-69jv5mgw&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T16:22:52+00:00",
-      "logo": "logos/ONON.svg"
     },
     {
       "id": "17fc015620826a8d",
@@ -340,17 +351,6 @@
       "link": "https://247wallst.com/investing/2026/12/17/on-this-day-in-1938-otto-hahn-split-the-uranium-atom-and-released-100-million-times-the-energy-of-burning-carbon-but-the-stocks-built-on-that-discovery-are-down-as-much-as-81-in-2026/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-17T18:52:44+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "e431cf9199c750da",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142433929.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T14:24:33+00:00",
       "logo": "logos/CCJ.svg"
     },
     {
