@@ -1,16 +1,93 @@
 {
-  "updated": "2026-12-22T02:44:01Z",
+  "updated": "2026-12-22T10:28:22Z",
   "items": [
     {
-      "id": "80e9ae5439bfb406",
+      "id": "17879adeb801cc83",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
-      "link": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "title": "Big Tech's AI spending kept growing this year: Chart",
+      "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T01:43:02+00:00",
+      "published": "2026-12-22T10:00:00+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "9061292be3ef1235",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "TokenEase Launches Unified AI API Platform With No Top-Up Fees and Pay-As-You-Go Access to Leading AI Models",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tokenease-launches-unified-ai-api-083300977.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T08:33:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "33a02a4c8c2b599c",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T06:45:07+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "ec270332d925d1ff",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Opinion: 2027 Is “Going to Be Massive for the US Nuclear Power Industry,” per Shaun Maguire. Cameco Sells the Fuel",
+      "link": "https://www.tikr.com/blog/opinion-2027-is-going-to-be-massive-for-the-us-nuclear-power-industry-per-shaun-maguire-cameco-sells-the-fuel?ref=yahoofinance&tlnk=yf-261222-c2wxh38v&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T06:26:13+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "38fb1d363233bb87",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "DoorDash Just Gained 15% in a Month: Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/doordash-just-gained-15-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-g22v6hcr&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T06:23:26+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "afe9586d3b1ffa22",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave Is Down 60% From Its May High. Cantor Fitzgerald Still Sees $104",
+      "link": "https://www.tikr.com/blog/coreweave-is-down-60-from-its-may-high-cantor-fitzgerald-still-sees-104?ref=yahoofinance&tlnk=yf-261222-p6f2jfqr&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T05:56:44+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1527bdebf6a6f9f0",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Satya Nadella Echoes Jamie Dimon: Paying AI Labs for Cyber Defense Is “Buying a Fire Extinguisher From the Arsonists”",
+      "link": "https://www.tikr.com/blog/satya-nadella-echoes-jamie-dimon-paying-ai-labs-for-cyber-defense-is-buying-a-fire-extinguisher-from-the-arsonists?ref=yahoofinance&tlnk=yf-261222-cc4fxpc2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T05:15:19+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "977727fbc633f2ba",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bougainville Copper (ASX:BOC) Stock Moves Up 8.00% Today: What Is the Latest? - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG9UUDN0Y2RNdHc0Nmh0ZkZkSUZrajlMS1N1OENZTGpydllCYlB2QmZaVDFVY3Y4Rm9WUFpvUGlUMlV6OFRJaHBtZ2V4dW56NXZFWVJES2xpMnNQLTExR2pQRDNvam9tanpYWFdURmZFN1lPRnJUMlpNZGxjX0dMRV9fYzdwdlo2NHAzX18zbEtNQ1NraXZqdElLdWZsY05yR2d6RzFXeF8?oc=5",
+      "source": "Kalkine",
+      "published": "2026-12-22T03:02:00+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "0aa0a3c1f19567f1",
@@ -22,17 +99,6 @@
       "source": "News",
       "published": "2026-12-22T01:20:02+00:00",
       "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "39c755754dd64ae3",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T00:13:03+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "259febd8495962dc",
@@ -68,17 +134,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "2e2d8a37e098e01d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T22:20:15+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "e2bbb506b5435ff6",
       "ticker": "NU",
       "symbol": "NU",
@@ -88,17 +143,6 @@
       "source": "News",
       "published": "2026-12-21T21:53:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "cbcb1b88fe27e1d5",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-      "link": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T21:48:47+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "df783a4ee0b8aa39",
@@ -142,28 +186,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-21T15:30:17+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "b4dd25273a624cdc",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Expands AI Cloud & Texas Power Projects: What's Next for the Stock?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/iren-expands-ai-cloud-texas-150900644.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T15:09:00+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "000ccb61792c0e82",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
-      "link": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-21T14:24:14+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -299,17 +321,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "bcdc2cb6c8189d1f",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-18T10:19:12+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "39d9802a10186b3d",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -340,17 +351,6 @@
       "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142433929.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-17T14:24:33+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "17c75f4f07d96530",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "3 Nuclear Power Stocks to Watch in 2027 as AI Drives Energy Demand",
-      "link": "https://finance.yahoo.com/energy/articles/3-nuclear-power-stocks-watch-135900896.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-17T13:59:00+00:00",
       "logo": "logos/CCJ.svg"
     },
     {
