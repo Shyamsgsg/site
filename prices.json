@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22T03:44:38+00:00",
+  "updated": "2026-12-22T04:58:06+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6484,
-    "AUDUSD_change_pct": 0.3001,
-    "USDSGD": 1.3019,
-    "USDSGD_change_pct": -0.0123
+    "AUDUSD": 0.6483,
+    "AUDUSD_change_pct": 0.2846,
+    "USDSGD": 1.3016,
+    "USDSGD_change_pct": -0.0353
   },
   "quotes": {
     "NU": {
@@ -35,17 +35,17 @@
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "EML Payments Limited",
-      "market_time": "2026-12-22T03:23:53+00:00",
+      "market_time": "2026-12-22T04:37:53+00:00",
       "stale": false
     },
     "GTK.AX": {
-      "price": 4.47,
+      "price": 4.46,
       "previous_close": 4.37,
-      "change_pct": 2.2883,
+      "change_pct": 2.0595,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-22T03:24:10+00:00",
+      "market_time": "2026-12-22T04:38:00+00:00",
       "stale": false
     },
     "ONON": {
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6484,
+      "price": 0.6483,
       "previous_close": 0.64646,
-      "change_pct": 0.3001,
+      "change_pct": 0.2846,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-22T03:44:09+00:00",
+      "market_time": "2026-12-22T04:56:11+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.3019,
+      "price": 1.3016,
       "previous_close": 1.30206,
-      "change_pct": -0.0123,
+      "change_pct": -0.0353,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-22T03:44:36+00:00",
+      "market_time": "2026-12-22T04:58:03+00:00",
       "stale": false
     },
     "^GSPC": {
