@@ -1,38 +1,115 @@
 {
-  "updated": "2026-12-22T19:27:22Z",
+  "updated": "2026-12-23T01:28:12Z",
   "items": [
     {
-      "id": "9d7ca8f1fca77532",
+      "id": "538045bed86ce11f",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+      "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-23T00:30:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a5aa4d6c55098319",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
+      "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T23:50:16+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "958c241ee0fc5186",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "link": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
+      "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
+      "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T19:12:00+00:00",
+      "published": "2026-12-22T23:30:07+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "a433a3a6c3df6ffb",
+      "id": "53a4cff2328ffbfe",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+      "title": "5 Most Valuable Companies in the World Right Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T19:04:46+00:00",
+      "published": "2026-12-22T23:16:30+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "e212658f53132735",
+      "id": "e2c72a3540c43bce",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Should Google's $200 Billion AI Bill Make You Sell?",
-      "link": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T19:00:03+00:00",
+      "published": "2026-12-22T22:28:02+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "474c7d3b97170db4",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens",
+      "link": "https://finance.yahoo.com/energy/articles/brookfield-sells-3b-hydropower-stake-220810891.html?.tsrc=rss",
+      "source": "Bloomberg",
+      "published": "2026-12-22T22:08:10+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5a712554194362be",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+      "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T21:50:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "674bf44616b7e53d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-22T21:47:24+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "20708f4bfd08563d",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Elgethun Capital Management Adds Boston Omaha (BOC) Stock - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkNURUJLWGRuYVBZYlBkVGJudEN2MUdnbVNOMWZReVNJUkU1RHFkeE9DZkpGWUhjS0NwQWhMU2ZKZm9YYVRYYUwtMEhPZHlnYWljenZJNnBHNGtCcF9NYkhJMC1ENWhSSVZiT0hiNlpiYTEtcUw0MERfMUJGOTJFdmFCWms5NDNmbXVNaXhkSzdjX1BRdlVRNk5n?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-22T21:03:40+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "3beb04264da808e4",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Elgethun Reports 5.1% Beneficial Stake in Boston Omaha | BOC SEC Filing - Form SCHEDULE 13G - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQmsyRTFQLW1DOWFfZFF0Y19PcmdleTZJVFRmbHhEdTk5eU5wUjVUQjFKU2FrWmpBdWcwamdOSllleFNmMXJnMVFLdXhqNi0xLTNpR09TekdrWUxuZng3Z2hHOG1fUFdwTEpJRzhyRTJhZ2hHUV9hd01Nb2FqTURDb1N0d2FlVnZfUVNSX2NvQmhGTERRcFNGSUZVRWljX09sWkR0U2kyR1lrNS1qUkVkLTB2dk5BNndQWDhOdG8tVnk?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-22T19:21:03+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "b0df5aa842acddee",
@@ -44,17 +121,6 @@
       "source": "News",
       "published": "2026-12-22T18:20:02+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "a6e88c3792bc49fa",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Could AI spending peak earlier than investors expect by 2028?",
-      "link": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T18:16:27+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "19fbe62ce4d71523",
@@ -79,48 +145,15 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "9c0692843de9e462",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
+      "id": "00f7509a9ba93d5b",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "How to Play IREN Stock on Its Managed-Services Win",
+      "link": "https://www.barchart.com/story/news/9398034/how-to-play-iren-stock-on-its-managed-services-win?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T17:10:50+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "5a437b29ef9f1227",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "What Is The Best Case For Rivian Stock Now?",
-      "link": "https://www.trefis.com/stock/rivn/articles/637517/what-is-the-best-case-for-rivian-stock-now/2026-12-22?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T17:00:47+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "c3c6ac263815c726",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Why Did General Motors Stock Move?",
-      "link": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T16:50:31+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "2cc30c81fd48bd62",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "What Moved Ford Motor Stock On Monday?",
-      "link": "https://www.trefis.com/stock/f/articles/637702/what-moved-ford-motor-stock-on-monday/2026-12-22?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T16:41:10+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-22T16:45:37+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "57ea847b6e82b365",
@@ -154,17 +187,6 @@
       "source": "News",
       "published": "2026-12-22T14:36:01+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "25d0e9ac58146882",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Could IREN Actually Climb 86%? Or Is Cantor Fitzgerald Totally Wrong?",
-      "link": "https://www.tikr.com/blog/could-iren-actually-climb-86-or-is-cantor-fitzgerald-totally-wrong?ref=yahoofinance&tlnk=yf-261222-w4fxgp6r&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T14:07:34+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "de8ba9f517ed9b1d",
@@ -277,17 +299,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "6008d0d507626b3f",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC Rejected at $13.86 Resistance, $12.74 Support Next - Stock Traders Daily",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXNacjNfbEU1RzBBLW1kTE1ZUldNWS01ZjlSaGFVZU95eVNkeUI1Uk0xM0R5dTZ5TlhIYUM3cC1RTWFZeGRkVXZCcFM3UUs5dXRLRzJrN3VQT0toOGcxNzNBNlN1RUtUNVN6SFlBNFRnOThGblhXTjJxbmhxUHZxYk9pRW9FLWdOY3Jhd1dQdXVMc3JOc0Vxbmx0Nmt5OGRrQktybUw4QWl3bVdraDB1RjVoa0dScjh0SDkxdkU2aVNFU0hwQzdyUWVrZDhKMkdOM3ZmM0ZpZWtkY0d3TzQzcDN4WFgzZ1Vvd1Fv?oc=5",
-      "source": "Stock Traders Daily",
-      "published": "2026-12-20T23:06:03+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "17232ea751e01b77",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -297,28 +308,6 @@
       "source": "News",
       "published": "2026-12-20T16:07:16+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "69a0a6c8c528ee82",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC stock fundamentals income | TradingNews - Latest financial news and data - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rMDRGSXhvRnVCZ243LWt6b3NrUE04Q3ZQdTFmSHg1T1E3TW83c0o0c2phcWdSNGxVVnBvbmZpUnNfWmpPSEVXRjhDdTB3a2dpdVJtLWE5QXJoTWJnUjhJUjlaRnVzTHJLTVdPdHY4bnByUQ?oc=5",
-      "source": "TradingNEWS",
-      "published": "2026-12-19T22:11:50+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "7146059991267387",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Miconex Launch ‘Shop Local’ Campaign in the USA to Boost Local Businesses",
-      "link": "https://finance.yahoo.com/small-business/articles/miconex-launch-shop-local-campaign-172600043.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T17:26:00+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "17fc015620826a8d",
@@ -340,6 +329,17 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVIZEVkQ2NySFJmZlFUam5Jb0RUeEZiT3oxaGpicWlKemZHUndGcFowMnluM2JPQ1RtOTlmMkhBQzJTcF9XdVlYejJIRDBrakNZWHNqQTNjU05IMExmLXU0VFhjZGpZVnV3U2JuVGVFQ0g1VWZCTlFSV05HQzM5Vjdnbk93SjBLWWdjQUFHMlNGU2kwNnVvNnJOR0gwYlpTaFFDR0RHenlYRFBzLXZfcFJMck1NYlo2Y0E?oc=5",
       "source": "Kalkine",
       "published": "2026-12-18T05:26:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "91554dcbab539683",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eastern Co. Director Everets Receives 796 Shares as Fees - StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnh3Ylh0M0xOV1BuVEl5aldsbXRiWW5TSm5acm5Ec2FwLVIyai1pUlZ1YzFUbkhvZ0pJMU1kbVBvWTV2VjhnV0NrTWVVNmVlQm5xS29zTGJZVnBtaGV1ZDg4M1B3ZDNSMmo0TkxDXzhfaHdULVhPenl3SE1lNVB3RVNwSF9TaWNRM3gzQUxlNklWQnNVVjhIUVlRVk9VNTVUc2REX0tR?oc=5",
+      "source": "StockTitan",
+      "published": "2026-12-17T23:18:44+00:00",
       "logo": "logos/EML.svg"
     },
     {
