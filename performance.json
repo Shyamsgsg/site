@@ -959,23 +959,23 @@
   },
   {
    "date": "2026-12-23",
-   "index": 84.51208,
-   "spx": 7318.07,
-   "audusd": 0.6493,
-   "usdsgd": 1.3015,
+   "index": 84.977412,
+   "spx": 7356.66,
+   "audusd": 0.6503,
+   "usdsgd": 1.3013,
    "prices": {
-    "NU": 13.12,
+    "NU": 13.245,
     "BOC.AX": 0.125,
     "EML.AX": 0.245,
     "GTK.AX": 4.46,
-    "ONON": 27.85,
-    "IREN": 12.34,
-    "CCJ": 66.69,
-    "GOOG": 286.02,
-    "TSLA": 392.16
+    "ONON": 28.115,
+    "IREN": 12.474,
+    "CCJ": 67.68,
+    "GOOG": 285.07,
+    "TSLA": 393.42
    }
   }
  ],
- "updated": "2026-12-23T11:42:06+00:00",
+ "updated": "2026-12-23T19:28:50+00:00",
  "method": "Time-weighted, chain-linked daily index (base 100 at inception close). USD, equities only."
 }
