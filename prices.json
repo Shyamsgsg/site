@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T00:11:55+00:00",
+  "updated": "2026-12-23T03:12:35+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6506,
-    "AUDUSD_change_pct": 0.1891,
-    "USDSGD": 1.3008,
-    "USDSGD_change_pct": 0.0138
+    "AUDUSD": 0.6501,
+    "AUDUSD_change_pct": 0.1121,
+    "USDSGD": 1.301,
+    "USDSGD_change_pct": 0.0292
   },
   "quotes": {
     "NU": {
@@ -29,23 +29,23 @@
       "stale": false
     },
     "EML.AX": {
-      "price": 0.25,
+      "price": 0.255,
       "previous_close": 0.255,
-      "change_pct": -1.9608,
+      "change_pct": 0.0,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "EML Payments Limited",
-      "market_time": "2026-12-22T23:45:39+00:00",
+      "market_time": "2026-12-23T02:48:50+00:00",
       "stale": false
     },
     "GTK.AX": {
-      "price": 4.515,
+      "price": 4.45,
       "previous_close": 4.48,
-      "change_pct": 0.7812,
+      "change_pct": -0.6696,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-22T23:49:21+00:00",
+      "market_time": "2026-12-23T02:51:45+00:00",
       "stale": false
     },
     "ONON": {
@@ -99,33 +99,33 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6506,
+      "price": 0.6501,
       "previous_close": 0.649372,
-      "change_pct": 0.1891,
+      "change_pct": 0.1121,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-23T00:10:09+00:00",
+      "market_time": "2026-12-23T03:12:08+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.3008,
+      "price": 1.301,
       "previous_close": 1.30062,
-      "change_pct": 0.0138,
+      "change_pct": 0.0292,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-23T00:11:54+00:00",
+      "market_time": "2026-12-23T03:12:33+00:00",
       "stale": false
     },
     "^GSPC": {
-      "price": 7349.16,
-      "previous_close": 7301.330078,
-      "change_pct": 0.6551,
+      "price": 7318.07,
+      "previous_close": 7349.160156,
+      "change_pct": -0.423,
       "currency": "USD",
       "exchange": "SNP",
       "long_name": "S&P 500",
-      "market_time": "2026-12-21T21:00:00+00:00",
+      "market_time": "2026-12-22T21:36:55+00:00",
       "stale": false
     }
   },
