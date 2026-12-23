@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-23T03:12:35+00:00",
+  "updated": "2026-12-23T04:12:08+00:00",
   "show_values": false,
   "positions": 9,
   "weights": {
-    "NU": 9.8914,
-    "BOC": 0.0215,
-    "EML": 8.7006,
-    "GTK": 11.4924,
-    "ONON": 18.2266,
-    "IREN": 5.7251,
-    "CCJ": 7.2711,
-    "GOOG": 6.7179,
-    "TSLA": 31.9535
+    "NU": 9.8842,
+    "BOC": 0.0214,
+    "EML": 8.6809,
+    "GTK": 11.5695,
+    "ONON": 18.2135,
+    "IREN": 5.721,
+    "CCJ": 7.2658,
+    "GOOG": 6.713,
+    "TSLA": 31.9305
   },
   "performance": {
     "inception_date": "2026-10-10",
-    "since_inception_pct": -15.1997,
+    "since_inception_pct": -15.1386,
     "ytd_year": 2026,
     "ytd_base_date": "2026-10-10",
-    "ytd_pct": -15.1997,
-    "day_pct": -0.8662,
-    "index": 84.8003,
+    "ytd_pct": -15.1386,
+    "day_pct": -0.7641,
+    "index": 84.8614,
     "as_of": "2026-12-23",
-    "spx_since_inception_pct": -6.3172,
-    "spx_ytd_pct": -6.3172,
-    "spx_day_pct": -0.423,
+    "spx_since_inception_pct": -5.9192,
+    "spx_ytd_pct": -5.9192,
+    "spx_day_pct": 0.6551,
     "series": [
       [
         "2026-10-10",
@@ -293,8 +293,8 @@
       ],
       [
         "2026-12-23",
-        84.8003,
-        93.6828
+        84.8614,
+        94.0808
       ]
     ]
   }
