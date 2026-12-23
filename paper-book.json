@@ -1,18 +1,18 @@
 {
  "title": "Substack Paper Trading Book (US$100k)",
- "last_updated_ist": "23 Dec 2026, 09:32 IST",
- "last_updated_iso": "2026-12-23T09:32+05:30",
- "state_last_updated_raw": "2026-12-23 09:32 PGT",
+ "last_updated_ist": "23 Dec 2026, 12:40 IST",
+ "last_updated_iso": "2026-12-23T12:40+05:30",
+ "state_last_updated_raw": "2026-12-23 12:40 PGT",
  "summary": {
   "starting_capital_usd": 100000.0,
   "inception_date": "2026-10-28",
-  "total_equity_usd": 98085.99,
-  "cash_usd": 7221.31,
-  "total_pnl_usd": -1914.01,
-  "total_pnl_pct": -1.91,
+  "total_equity_usd": 98080.53,
+  "cash_usd": 7669.26,
+  "total_pnl_usd": -1919.47,
+  "total_pnl_pct": -1.92,
   "open_lots": 32,
-  "closed_lots": 33,
-  "resting_orders": 2,
+  "closed_lots": 34,
+  "resting_orders": 4,
   "spy_to_date_pct": -5.49,
   "book_vs_spy_to_date_pp": 3.54,
   "spy_as_of": "2026-12-18"
@@ -231,9 +231,9 @@
    "entry_date": "2026-12-07",
    "entry_price": 67.805,
    "live_price": 75.31,
-   "shares": 11.2262,
-   "value_usd": 845.45,
-   "pnl_usd": 84.26,
+   "shares": 5.2781,
+   "value_usd": 397.49,
+   "pnl_usd": 39.61,
    "pnl_pct": 11.07,
    "stop_price": 57.8,
    "stop_rule": "$57.80 (-15% hard stop vs author $68)",
@@ -417,14 +417,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 15.2684,
-   "live_price": 15.1201,
+   "live_price": 15.1037,
    "shares": 163.7369,
-   "value_usd": 2475.72,
-   "pnl_usd": -24.28,
-   "pnl_pct": -0.97,
+   "value_usd": 2473.03,
+   "pnl_usd": -26.97,
+   "pnl_pct": -1.08,
    "stop_price": 12.8754,
    "stop_rule": "$12.8754 (-15% hard stop vs author £11.90 = $15.1475 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 17.4
+   "pct_above_stop": 17.3
   },
   {
    "id": "SS-29",
@@ -553,14 +553,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 0.905,
-   "live_price": 0.9127,
+   "live_price": 0.9117,
    "shares": 2762.4309,
-   "value_usd": 2521.27,
-   "pnl_usd": 21.27,
-   "pnl_pct": 0.85,
+   "value_usd": 2518.51,
+   "pnl_usd": 18.51,
+   "pnl_pct": 0.74,
    "stop_price": 0.7682,
    "stop_rule": "$0.7682 (-15% hard stop vs author 71p = $0.9038 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 18.8
+   "pct_above_stop": 18.7
   }
  ],
  "resting_orders": [
@@ -585,6 +585,28 @@
    "signal_date": "2026-12-17",
    "stop_rule": "$311.10 (-15% hard stop vs author $366; author stop 353, later breakeven)",
    "note": "SixSigmaResearch 2026-12-17: author added at 366; live $391.05 >2% above, so resting limit at author price"
+  },
+  {
+   "ticker": "SPCX",
+   "name": "Space Exploration Technologies Corp.",
+   "pub": "SixSigmaResearch",
+   "action": "ADD TRANCHE",
+   "limit_price": 147.0,
+   "alloc_usd": 2500.0,
+   "signal_date": "2026-12-23",
+   "stop_rule": "$124.95 (-15% hard stop vs author $147.00)",
+   "note": "SixSigmaResearch 2026-12-23: author added at 147; live $150.35 >2% above, so resting limit at author price"
+  },
+  {
+   "ticker": "LPTH",
+   "name": "LightPath Technologies, Inc.",
+   "pub": "Dick Capital",
+   "action": "ADD TRANCHE",
+   "limit_price": 7.08,
+   "alloc_usd": 5000.0,
+   "signal_date": "2026-12-23",
+   "stop_rule": "$6.02 (-15% hard stop vs author $7.08)",
+   "note": "Dick Capital 2026-12-23: author added at 7.08; live $7.31 >2% above, so resting limit at author price"
   }
  ],
  "weekly_scorecard": {
@@ -763,6 +785,19 @@
   ]
  },
  "closed_trades": [
+  {
+   "id": "AUTO-HOOD-20261207-PARTIAL-20261223",
+   "ticker": "HOOD",
+   "pub": "SixSigmaResearch",
+   "entry_date": "2026-12-07",
+   "entry_price": 67.805,
+   "exit_date": "2026-12-23",
+   "exit_price": 75.31,
+   "shares": 5.9481,
+   "pnl_usd": 44.64,
+   "pnl_pct": 11.07,
+   "reason": "PARTIAL TRIM: Portfolio Live updates, SixSigmaCapital, Wed 23 Dec 8:32 AM PGT: 'HOOD: I trimmed 10% of my share counts here at 78 for the +21%. ... I will employ a stop on at least part of the position at 64's.'"
+  },
   {
    "id": "SS-21",
    "ticker": "QXO",
