@@ -1,92 +1,92 @@
 {
-  "updated": "2026-12-23T01:28:12Z",
+  "updated": "2026-12-23T10:24:31Z",
   "items": [
     {
-      "id": "538045bed86ce11f",
+      "id": "25476ecc4b50e601",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+      "link": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-094801744.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-23T09:48:01+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "0c650918380d0f9e",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-23T09:30:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "17957346484ad71e",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Phrasly Relaunches Human Auto Typer Chrome Extension with AI Humanizer and AI Detector",
+      "link": "https://finance.yahoo.com/technology/ai/articles/phrasly-relaunches-human-auto-typer-075000039.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-23T07:50:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "66fe613b10117316",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
-      "link": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html?.tsrc=rss",
+      "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-072600547.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-23T00:30:00+00:00",
+      "published": "2026-12-23T07:26:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "a5aa4d6c55098319",
+      "id": "f0d3a35f1105f99d",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Anthropic and OpenAI “Don’t Have the Balance Sheets to Withstand a Price War,” per Steve Eisman. That’s Great News for Alphabet",
+      "link": "https://www.tikr.com/blog/anthropic-and-openai-dont-have-the-balance-sheets-to-withstand-a-price-war-per-steve-eisman-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261223-2gj6h2wf&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-23T04:52:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c3a9e5ae892ea581",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy",
-      "link": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm&.tsrc=rss",
+      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T23:50:16+00:00",
+      "published": "2026-12-23T04:42:14+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "958c241ee0fc5186",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "'Immediately Contact': Trump Pitches 3 States as Data Center Hubs, Says They Have 'Everything Going'and Want Business",
-      "link": "https://finance.yahoo.com/technology/articles/immediately-contact-trump-pitches-3-233007541.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T23:30:07+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "53a4cff2328ffbfe",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "5 Most Valuable Companies in the World Right Now",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T23:16:30+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "e2c72a3540c43bce",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T22:28:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "474c7d3b97170db4",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens",
-      "link": "https://finance.yahoo.com/energy/articles/brookfield-sells-3b-hydropower-stake-220810891.html?.tsrc=rss",
-      "source": "Bloomberg",
-      "published": "2026-12-22T22:08:10+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "5a712554194362be",
+      "id": "b6a9fe7f720a467e",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
-      "link": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/?.tsrc=rss",
+      "title": "Piper Sandler Raises Its Tesla Target to $490. Is It Still Too Low?",
+      "link": "https://www.tikr.com/blog/piper-sandler-raises-its-tesla-target-to-490-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-xp2wjffm&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T21:50:02+00:00",
+      "published": "2026-12-23T04:37:39+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "674bf44616b7e53d",
+      "id": "b5355a17fdef7351",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html?.tsrc=rss",
+      "title": "NIO Stock Trails TSLA, RIVN, LI In 2026 — The EV Maker Is Betting On CATL And Tesla-Style Battery Tech For 2027 Comeback",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nio-stock-trails-tsla-rivn-li-2026-betting-catl-tesla-style-battery-tech-2027/cNdKJCuRaI8?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-22T21:47:24+00:00",
+      "published": "2026-12-23T04:07:51+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -310,6 +310,17 @@
       "logo": "logos/CCJ.svg"
     },
     {
+      "id": "7146059991267387",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Miconex Launch ‘Shop Local’ Campaign in the USA to Boost Local Businesses",
+      "link": "https://finance.yahoo.com/small-business/articles/miconex-launch-shop-local-campaign-172600043.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-18T17:26:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "17fc015620826a8d",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -329,17 +340,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXVIZEVkQ2NySFJmZlFUam5Jb0RUeEZiT3oxaGpicWlKemZHUndGcFowMnluM2JPQ1RtOTlmMkhBQzJTcF9XdVlYejJIRDBrakNZWHNqQTNjU05IMExmLXU0VFhjZGpZVnV3U2JuVGVFQ0g1VWZCTlFSV05HQzM5Vjdnbk93SjBLWWdjQUFHMlNGU2kwNnVvNnJOR0gwYlpTaFFDR0RHenlYRFBzLXZfcFJMck1NYlo2Y0E?oc=5",
       "source": "Kalkine",
       "published": "2026-12-18T05:26:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "91554dcbab539683",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Co. Director Everets Receives 796 Shares as Fees - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnh3Ylh0M0xOV1BuVEl5aldsbXRiWW5TSm5acm5Ec2FwLVIyai1pUlZ1YzFUbkhvZ0pJMU1kbVBvWTV2VjhnV0NrTWVVNmVlQm5xS29zTGJZVnBtaGV1ZDg4M1B3ZDNSMmo0TkxDXzhfaHdULVhPenl3SE1lNVB3RVNwSF9TaWNRM3gzQUxlNklWQnNVVjhIUVlRVk9VNTVUc2REX0tR?oc=5",
-      "source": "StockTitan",
-      "published": "2026-12-17T23:18:44+00:00",
       "logo": "logos/EML.svg"
     },
     {
