@@ -1,15 +1,15 @@
 {
  "title": "Substack Paper Trading Book (US$100k)",
- "last_updated_ist": "24 Dec 2026, 12:36 IST",
- "last_updated_iso": "2026-12-24T12:36+05:30",
- "state_last_updated_raw": "2026-12-24 12:36 PGT",
+ "last_updated_ist": "25 Dec 2026, 09:35 IST",
+ "last_updated_iso": "2026-12-25T09:35+05:30",
+ "state_last_updated_raw": "2026-12-25 09:35 PGT",
  "summary": {
   "starting_capital_usd": 100000.0,
   "inception_date": "2026-10-28",
-  "total_equity_usd": 98339.33,
+  "total_equity_usd": 99248.13,
   "cash_usd": 2375.88,
-  "total_pnl_usd": -1660.67,
-  "total_pnl_pct": -1.66,
+  "total_pnl_usd": -751.87,
+  "total_pnl_pct": -0.75,
   "open_lots": 34,
   "closed_lots": 34,
   "resting_orders": 3,
@@ -26,14 +26,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-11-05",
    "entry_price": 33.74,
-   "live_price": 30.71,
+   "live_price": 30.58,
    "shares": 103.7344,
-   "value_usd": 3185.68,
-   "pnl_usd": -314.32,
-   "pnl_pct": -8.98,
+   "value_usd": 3172.2,
+   "pnl_usd": -327.8,
+   "pnl_pct": -9.37,
    "stop_price": 28.68,
    "stop_rule": "$28.68 (-15% hard stop vs paper entry; weekly 8 Nov, was none)",
-   "pct_above_stop": 7.1
+   "pct_above_stop": 6.6
   },
   {
    "id": "SS-47",
@@ -43,14 +43,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-07",
    "entry_price": 1329.0601,
-   "live_price": 1365.01,
+   "live_price": 1344.54,
    "shares": 1.881,
-   "value_usd": 2567.58,
-   "pnl_usd": 67.58,
-   "pnl_pct": 2.7,
+   "value_usd": 2529.08,
+   "pnl_usd": 29.08,
+   "pnl_pct": 1.16,
    "stop_price": 1108.84,
    "stop_rule": "$1,108.84 (-15% hard stop vs author EUR 1200 = $1,304.52)",
-   "pct_above_stop": 23.1
+   "pct_above_stop": 21.3
   },
   {
    "id": "AU-3",
@@ -60,14 +60,14 @@
    "book": "Aurelion Index + SixSigma Bio",
    "entry_date": "2026-10-28",
    "entry_price": 45.06,
-   "live_price": 46.53,
+   "live_price": 47.05,
    "shares": 144.2521,
-   "value_usd": 6712.05,
-   "pnl_usd": 212.05,
-   "pnl_pct": 3.26,
+   "value_usd": 6787.06,
+   "pnl_usd": 287.06,
+   "pnl_pct": 4.42,
    "stop_price": 41.5,
    "stop_rule": "$41.50 (-8% stop)",
-   "pct_above_stop": 12.1
+   "pct_above_stop": 13.4
   },
   {
    "id": "SS-35",
@@ -77,14 +77,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-23",
    "entry_price": 7.34,
-   "live_price": 6.81,
+   "live_price": 7.01,
    "shares": 340.5995,
-   "value_usd": 2319.48,
-   "pnl_usd": -180.52,
-   "pnl_pct": -7.22,
+   "value_usd": 2387.6,
+   "pnl_usd": -112.4,
+   "pnl_pct": -4.5,
    "stop_price": 6.21,
    "stop_rule": "$6.21 (-15% hard stop vs author $7.30)",
-   "pct_above_stop": 9.7
+   "pct_above_stop": 12.9
   },
   {
    "id": "AUTO-CLPT-20261207",
@@ -94,14 +94,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-07",
    "entry_price": 7.3,
-   "live_price": 6.81,
+   "live_price": 7.01,
    "shares": 85.1493,
-   "value_usd": 579.87,
-   "pnl_usd": -41.72,
-   "pnl_pct": -6.71,
+   "value_usd": 596.9,
+   "pnl_usd": -24.69,
+   "pnl_pct": -3.97,
    "stop_price": 6.21,
    "stop_rule": "$6.21 (-15% hard stop vs author $7.30)",
-   "pct_above_stop": 9.7
+   "pct_above_stop": 12.9
   },
   {
    "id": "SS-11",
@@ -111,14 +111,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-10-30",
    "entry_price": 32.435,
-   "live_price": 30.23,
+   "live_price": 30.32,
    "shares": 107.9081,
-   "value_usd": 3262.06,
-   "pnl_usd": -237.94,
-   "pnl_pct": -6.8,
+   "value_usd": 3271.77,
+   "pnl_usd": -228.23,
+   "pnl_pct": -6.52,
    "stop_price": 27.2,
    "stop_rule": "$27.20 (-15% hard stop vs author $32)",
-   "pct_above_stop": 11.1
+   "pct_above_stop": 11.5
   },
   {
    "id": "DC-FFIV-20261211",
@@ -128,14 +128,14 @@
    "book": "Long-Term Portfolio",
    "entry_date": "2026-12-11",
    "entry_price": 398.95,
-   "live_price": 448.04,
+   "live_price": 450.1,
    "shares": 12.5329,
-   "value_usd": 5615.24,
-   "pnl_usd": 615.24,
-   "pnl_pct": 12.3,
+   "value_usd": 5641.06,
+   "pnl_usd": 641.06,
+   "pnl_pct": 12.82,
    "stop_price": 398.95,
    "stop_rule": "$398.95 (breakeven = paper entry; weekly 20 Dec raised from $344.12: open gain +13.77% at 18 Dec close $453.9)",
-   "pct_above_stop": 12.3
+   "pct_above_stop": 12.8
   },
   {
    "id": "SS-6",
@@ -145,14 +145,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-10-30",
    "entry_price": 281.4,
-   "live_price": 289.42,
+   "live_price": 292.91,
    "shares": 12.4378,
-   "value_usd": 3599.75,
-   "pnl_usd": 99.75,
-   "pnl_pct": 2.85,
+   "value_usd": 3643.16,
+   "pnl_usd": 143.16,
+   "pnl_pct": 4.09,
    "stop_price": 239.7,
    "stop_rule": "$239.70 (-15% hard stop vs author $282)",
-   "pct_above_stop": 20.7
+   "pct_above_stop": 22.2
   },
   {
    "id": "SS-7",
@@ -162,14 +162,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-10-30",
    "entry_price": 279.03,
-   "live_price": 289.42,
+   "live_price": 292.91,
    "shares": 12.5435,
-   "value_usd": 3630.34,
-   "pnl_usd": 130.34,
-   "pnl_pct": 3.72,
+   "value_usd": 3674.12,
+   "pnl_usd": 174.12,
+   "pnl_pct": 4.97,
    "stop_price": 235.45,
    "stop_rule": "$235.45 (-15% hard stop vs author $277)",
-   "pct_above_stop": 22.9
+   "pct_above_stop": 24.4
   },
   {
    "id": "SS-27",
@@ -179,14 +179,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-19",
    "entry_price": 274.28,
-   "live_price": 289.42,
+   "live_price": 292.91,
    "shares": 9.1148,
-   "value_usd": 2638.01,
-   "pnl_usd": 138.01,
-   "pnl_pct": 5.52,
+   "value_usd": 2669.82,
+   "pnl_usd": 169.82,
+   "pnl_pct": 6.79,
    "stop_price": 231.92,
    "stop_rule": "$231.92 (-15% hard stop vs author $272.85)",
-   "pct_above_stop": 24.8
+   "pct_above_stop": 26.3
   },
   {
    "id": "SS-32",
@@ -196,14 +196,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 265.29,
-   "live_price": 289.42,
+   "live_price": 292.91,
    "shares": 9.4236,
-   "value_usd": 2727.38,
-   "pnl_usd": 227.38,
-   "pnl_pct": 9.1,
+   "value_usd": 2760.27,
+   "pnl_usd": 260.27,
+   "pnl_pct": 10.41,
    "stop_price": 224.4,
    "stop_rule": "$224.40 (-15% hard stop vs author $264)",
-   "pct_above_stop": 29.0
+   "pct_above_stop": 30.5
   },
   {
    "id": "SS-31",
@@ -213,14 +213,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 62.17,
-   "live_price": 75.31,
+   "live_price": 76.64,
    "shares": 40.2123,
-   "value_usd": 3028.39,
-   "pnl_usd": 528.39,
-   "pnl_pct": 21.14,
+   "value_usd": 3081.87,
+   "pnl_usd": 581.87,
+   "pnl_pct": 23.27,
    "stop_price": 62.17,
    "stop_rule": "$62.17 (breakeven = paper entry; weekly 6 Dec raised from $52.70: open gain +11.08% at 4 Dec close $69.06)",
-   "pct_above_stop": 21.1
+   "pct_above_stop": 23.3
   },
   {
    "id": "AUTO-HOOD-20261207",
@@ -230,14 +230,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-07",
    "entry_price": 67.805,
-   "live_price": 75.31,
+   "live_price": 76.64,
    "shares": 5.2781,
-   "value_usd": 397.49,
-   "pnl_usd": 39.61,
-   "pnl_pct": 11.07,
+   "value_usd": 404.51,
+   "pnl_usd": 46.63,
+   "pnl_pct": 13.03,
    "stop_price": 57.8,
    "stop_rule": "$57.80 (-15% hard stop vs author $68)",
-   "pct_above_stop": 30.3
+   "pct_above_stop": 32.6
   },
   {
    "id": "AUTO-HOOD-20261211",
@@ -247,14 +247,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-11",
    "entry_price": 67.0,
-   "live_price": 75.31,
+   "live_price": 76.64,
    "shares": 8.0425,
-   "value_usd": 605.68,
-   "pnl_usd": 66.83,
-   "pnl_pct": 12.4,
+   "value_usd": 616.38,
+   "pnl_usd": 77.53,
+   "pnl_pct": 14.39,
    "stop_price": 56.95,
    "stop_rule": "$56.95 (-15% hard stop vs author $67)",
-   "pct_above_stop": 32.2
+   "pct_above_stop": 34.6
   },
   {
    "id": "SS-41",
@@ -264,14 +264,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-30",
    "entry_price": 70.3375,
-   "live_price": 69.71,
+   "live_price": 70.5475,
    "shares": 28.4343,
-   "value_usd": 1982.16,
-   "pnl_usd": -17.84,
-   "pnl_pct": -0.89,
+   "value_usd": 2005.97,
+   "pnl_usd": 5.97,
+   "pnl_pct": 0.3,
    "stop_price": 59.5,
    "stop_rule": "$59.50 (-15% hard stop vs author GBP 53.723 = $69.997 at GBPUSD 1.3029, 30 Nov close)",
-   "pct_above_stop": 17.2
+   "pct_above_stop": 18.6
   },
   {
    "id": "AUTO-IGLN-20261224",
@@ -281,14 +281,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-24",
    "entry_price": 69.27,
-   "live_price": 69.71,
+   "live_price": 70.5475,
    "shares": 4.2353,
-   "value_usd": 295.24,
-   "pnl_usd": 1.86,
-   "pnl_pct": 0.64,
+   "value_usd": 298.79,
+   "pnl_usd": 5.41,
+   "pnl_pct": 1.84,
    "stop_price": 58.47,
    "stop_rule": "$58.47 (-15% hard stop vs author GBP 54 = $68.7852 at GBPUSD 1.2738)",
-   "pct_above_stop": 19.2
+   "pct_above_stop": 20.7
   },
   {
    "id": "AUTO-LPTH-20261223",
@@ -298,14 +298,14 @@
    "book": "Trading Portfolio",
    "entry_date": "2026-12-23",
    "entry_price": 7.08,
-   "live_price": 7.0,
+   "live_price": 7.13,
    "shares": 706.2147,
-   "value_usd": 4943.5,
-   "pnl_usd": -56.5,
-   "pnl_pct": -1.13,
+   "value_usd": 5035.31,
+   "pnl_usd": 35.31,
+   "pnl_pct": 0.71,
    "stop_price": 6.02,
    "stop_rule": "$6.02 (-15% hard stop vs author $7.08)",
-   "pct_above_stop": 16.3
+   "pct_above_stop": 18.4
   },
   {
    "id": "AUTO-META-20261120",
@@ -315,14 +315,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-11-20",
    "entry_price": 582.935,
-   "live_price": 732.04,
+   "live_price": 736.89,
    "shares": 3.4359,
-   "value_usd": 2515.22,
-   "pnl_usd": 512.29,
-   "pnl_pct": 25.58,
+   "value_usd": 2531.88,
+   "pnl_usd": 528.95,
+   "pnl_pct": 26.41,
    "stop_price": 582.93,
    "stop_rule": "$582.93 (breakeven = paper entry; weekly 13 Dec raised from $499.80: open gain +17.91% at 11 Dec close $687.34)",
-   "pct_above_stop": 25.6
+   "pct_above_stop": 26.4
   },
   {
    "id": "SS-30",
@@ -332,14 +332,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 560.84,
-   "live_price": 732.04,
+   "live_price": 736.89,
    "shares": 4.4576,
-   "value_usd": 3263.14,
-   "pnl_usd": 763.14,
-   "pnl_pct": 30.53,
+   "value_usd": 3284.76,
+   "pnl_usd": 784.76,
+   "pnl_pct": 31.39,
    "stop_price": 560.84,
    "stop_rule": "$560.84 (breakeven = paper entry; weekly 29 Nov raised from $478.55: open gain +12.15% at 27 Nov close $628.96)",
-   "pct_above_stop": 30.5
+   "pct_above_stop": 31.4
   },
   {
    "id": "AUTO-MNTN-20261106",
@@ -349,14 +349,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-11-06",
    "entry_price": 4.72,
-   "live_price": 6.27,
+   "live_price": 6.24,
    "shares": 1059.322,
-   "value_usd": 6641.95,
-   "pnl_usd": 1641.95,
-   "pnl_pct": 32.84,
+   "value_usd": 6610.17,
+   "pnl_usd": 1610.17,
+   "pnl_pct": 32.2,
    "stop_price": 4.72,
    "stop_rule": "$4.72 (breakeven = paper entry; weekly 6 Dec raised from $4.01: open gain +17.58% at 4 Dec close $5.55)",
-   "pct_above_stop": 32.8
+   "pct_above_stop": 32.2
   },
   {
    "id": "DC-7",
@@ -366,14 +366,14 @@
    "book": "Long-Term Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 85.32,
-   "live_price": 88.74,
+   "live_price": 89.83,
    "shares": 29.3015,
-   "value_usd": 2600.22,
-   "pnl_usd": 100.22,
-   "pnl_pct": 4.01,
+   "value_usd": 2632.15,
+   "pnl_usd": 132.15,
+   "pnl_pct": 5.29,
    "stop_price": 72.52,
    "stop_rule": "$72.52 (-15% hard stop vs paper entry $85.32; weekly 22 Nov reset — author endorsement price is DCA-adjusted cost, stop was above market)",
-   "pct_above_stop": 22.4
+   "pct_above_stop": 23.9
   },
   {
    "id": "AUTO-NOW-20261204",
@@ -383,14 +383,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-12-04",
    "entry_price": 85.6,
-   "live_price": 78.9,
+   "live_price": 80.26,
    "shares": 17.5234,
-   "value_usd": 1382.6,
-   "pnl_usd": -117.4,
-   "pnl_pct": -7.83,
+   "value_usd": 1406.43,
+   "pnl_usd": -93.57,
+   "pnl_pct": -6.24,
    "stop_price": 72.76,
    "stop_rule": "$72.76 (-15% hard stop vs author $85.60)",
-   "pct_above_stop": 8.4
+   "pct_above_stop": 10.3
   },
   {
    "id": "AUTO-NOW-20261211",
@@ -400,14 +400,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-11",
    "entry_price": 77.4972,
-   "live_price": 78.9,
+   "live_price": 80.26,
    "shares": 3.4957,
-   "value_usd": 275.81,
-   "pnl_usd": 4.9,
-   "pnl_pct": 1.81,
+   "value_usd": 280.56,
+   "pnl_usd": 9.65,
+   "pnl_pct": 3.57,
    "stop_price": 65.71,
    "stop_rule": "$65.71 (-15% hard stop vs author $77.30)",
-   "pct_above_stop": 20.1
+   "pct_above_stop": 22.1
   },
   {
    "id": "AUTO-NOW-20261221",
@@ -417,14 +417,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-21",
    "entry_price": 79.41,
-   "live_price": 78.9,
+   "live_price": 80.26,
    "shares": 3.6825,
-   "value_usd": 290.55,
-   "pnl_usd": -1.88,
-   "pnl_pct": -0.64,
+   "value_usd": 295.56,
+   "pnl_usd": 3.13,
+   "pnl_pct": 1.07,
    "stop_price": 67.58,
    "stop_rule": "$67.58 (-15% hard stop vs author $79.50)",
-   "pct_above_stop": 16.8
+   "pct_above_stop": 18.8
   },
   {
    "id": "DC-9",
@@ -434,14 +434,14 @@
    "book": "Long-Term Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 30.075,
-   "live_price": 27.85,
+   "live_price": 28.65,
    "shares": 83.1255,
-   "value_usd": 2315.05,
-   "pnl_usd": -184.95,
-   "pnl_pct": -7.4,
+   "value_usd": 2381.55,
+   "pnl_usd": -118.45,
+   "pnl_pct": -4.74,
    "stop_price": 25.56,
    "stop_rule": "$25.56 (-15% hard stop vs paper entry $30.075; weekly 22 Nov reset — author endorsement price is DCA-adjusted cost, stop was above market)",
-   "pct_above_stop": 9.0
+   "pct_above_stop": 12.1
   },
   {
    "id": "SS-PSN-20261217",
@@ -451,14 +451,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 15.2684,
-   "live_price": 15.09,
+   "live_price": 15.3662,
    "shares": 163.7369,
-   "value_usd": 2470.79,
-   "pnl_usd": -29.21,
-   "pnl_pct": -1.17,
+   "value_usd": 2516.01,
+   "pnl_usd": 16.01,
+   "pnl_pct": 0.64,
    "stop_price": 12.8754,
    "stop_rule": "$12.8754 (-15% hard stop vs author £11.90 = $15.1475 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 17.2
+   "pct_above_stop": 19.3
   },
   {
    "id": "SS-29",
@@ -468,14 +468,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 646.72,
-   "live_price": 677.26,
+   "live_price": 680.84,
    "shares": 3.8657,
-   "value_usd": 2618.08,
-   "pnl_usd": 118.08,
-   "pnl_pct": 4.72,
+   "value_usd": 2631.92,
+   "pnl_usd": 131.92,
+   "pnl_pct": 5.28,
    "stop_price": 540.6,
    "stop_rule": "$540.60 (-15% hard stop vs author $636)",
-   "pct_above_stop": 25.3
+   "pct_above_stop": 25.9
   },
   {
    "id": "AUTO-QTWO-20261208",
@@ -485,14 +485,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-12-08",
    "entry_price": 61.41,
-   "live_price": 60.52,
+   "live_price": 61.23,
    "shares": 40.71,
-   "value_usd": 2463.77,
-   "pnl_usd": -36.23,
-   "pnl_pct": -1.45,
+   "value_usd": 2492.67,
+   "pnl_usd": -7.33,
+   "pnl_pct": -0.29,
    "stop_price": 52.2,
    "stop_rule": "$52.20 (-15% hard stop vs author $61.41)",
-   "pct_above_stop": 15.9
+   "pct_above_stop": 17.3
   },
   {
    "id": "SS-24",
@@ -502,14 +502,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-11-17",
    "entry_price": 11.2299,
-   "live_price": 10.53,
+   "live_price": 10.81,
    "shares": 222.62,
-   "value_usd": 2344.19,
-   "pnl_usd": -155.81,
-   "pnl_pct": -6.23,
+   "value_usd": 2406.52,
+   "pnl_usd": -93.48,
+   "pnl_pct": -3.74,
    "stop_price": 9.61,
    "stop_rule": "$9.61 (-15% hard stop vs author $11.30)",
-   "pct_above_stop": 9.6
+   "pct_above_stop": 12.5
   },
   {
    "id": "AUTO-RDDT-20261119",
@@ -519,14 +519,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-11-19",
    "entry_price": 89.8,
-   "live_price": 114.23,
+   "live_price": 115.27,
    "shares": 38.9755,
-   "value_usd": 4452.17,
-   "pnl_usd": 952.17,
-   "pnl_pct": 27.2,
+   "value_usd": 4492.71,
+   "pnl_usd": 992.71,
+   "pnl_pct": 28.36,
    "stop_price": 89.8,
    "stop_rule": "$89.80 (breakeven = paper entry; weekly 20 Dec raised from $76.33: open gain +20.09% at 18 Dec close $107.84)",
-   "pct_above_stop": 27.2
+   "pct_above_stop": 28.4
   },
   {
    "id": "DC-11",
@@ -536,14 +536,14 @@
    "book": "Trading Portfolio",
    "entry_date": "2026-11-20",
    "entry_price": 22.06,
-   "live_price": 50.39,
+   "live_price": 49.91,
    "shares": 113.3273,
-   "value_usd": 5710.56,
-   "pnl_usd": 3210.56,
-   "pnl_pct": 128.42,
+   "value_usd": 5656.17,
+   "pnl_usd": 3156.17,
+   "pnl_pct": 126.25,
    "stop_price": 22.06,
    "stop_rule": "$22.06 (breakeven = paper entry; weekly 29 Nov raised from $18.75: open gain +18.45% at 27 Nov close $26.13)",
-   "pct_above_stop": 128.4
+   "pct_above_stop": 126.2
   },
   {
    "id": "AUTO-SNDK-20261222",
@@ -553,14 +553,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-12-22",
    "entry_price": 85.255,
-   "live_price": 86.34,
+   "live_price": 87.46,
    "shares": 29.3238,
-   "value_usd": 2531.82,
-   "pnl_usd": 31.82,
-   "pnl_pct": 1.27,
+   "value_usd": 2564.66,
+   "pnl_usd": 64.66,
+   "pnl_pct": 2.59,
    "stop_price": 73.78,
    "stop_rule": "$73.78 (-15% hard stop vs author $86.80; author stop ~85, later breakeven)",
-   "pct_above_stop": 17.0
+   "pct_above_stop": 18.5
   },
   {
    "id": "AUTO-STNE-20261105",
@@ -570,14 +570,14 @@
    "book": "ADD TRANCHE",
    "entry_date": "2026-11-05",
    "entry_price": 7.5,
-   "live_price": 7.46,
+   "live_price": 7.61,
    "shares": 466.6667,
-   "value_usd": 3481.33,
-   "pnl_usd": -18.67,
-   "pnl_pct": -0.53,
+   "value_usd": 3551.33,
+   "pnl_usd": 51.33,
+   "pnl_pct": 1.47,
    "stop_price": 6.38,
    "stop_rule": "$6.38 (-15% hard stop vs author $7.50)",
-   "pct_above_stop": 16.9
+   "pct_above_stop": 19.3
   },
   {
    "id": "SS-TW-20261217",
@@ -587,14 +587,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 0.905,
-   "live_price": 0.9109,
+   "live_price": 0.9272,
    "shares": 2762.4309,
-   "value_usd": 2516.3,
-   "pnl_usd": 16.3,
-   "pnl_pct": 0.65,
+   "value_usd": 2561.33,
+   "pnl_usd": 61.33,
+   "pnl_pct": 2.45,
    "stop_price": 0.7682,
    "stop_rule": "$0.7682 (-15% hard stop vs author 71p = $0.9038 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 18.6
+   "pct_above_stop": 20.7
   }
  ],
  "resting_orders": [
