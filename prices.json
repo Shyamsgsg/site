@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-23T23:49:48+00:00",
+  "updated": "2026-12-24T03:05:39+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6505,
-    "AUDUSD_change_pct": 0.1737,
-    "USDSGD": 1.3011,
-    "USDSGD_change_pct": 0.0369
+    "AUDUSD": 0.6515,
+    "AUDUSD_change_pct": 0.1491,
+    "USDSGD": 1.2993,
+    "USDSGD_change_pct": -0.0938
   },
   "quotes": {
     "NU": {
       "price": 13.24,
-      "previous_close": 12.87,
-      "change_pct": 2.8749,
+      "previous_close": 13.12,
+      "change_pct": 0.9146,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "Nu Holdings Ltd.",
@@ -29,29 +29,29 @@
       "stale": false
     },
     "EML.AX": {
-      "price": 0.25,
+      "price": 0.255,
       "previous_close": 0.245,
-      "change_pct": 2.0408,
+      "change_pct": 4.0816,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "EML Payments Limited",
-      "market_time": "2026-12-23T23:00:06+00:00",
+      "market_time": "2026-12-24T02:43:52+00:00",
       "stale": false
     },
     "GTK.AX": {
-      "price": 4.43,
+      "price": 4.48,
       "previous_close": 4.46,
-      "change_pct": -0.6726,
+      "change_pct": 0.4484,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-23T23:28:38+00:00",
+      "market_time": "2026-12-24T02:33:59+00:00",
       "stale": false
     },
     "ONON": {
       "price": 28.16,
-      "previous_close": 28.5,
-      "change_pct": -1.193,
+      "previous_close": 27.85,
+      "change_pct": 1.1131,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "On Holding AG",
@@ -60,8 +60,8 @@
     },
     "IREN": {
       "price": 12.65,
-      "previous_close": 13.5,
-      "change_pct": -6.2963,
+      "previous_close": 12.34,
+      "change_pct": 2.5122,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "IREN Limited",
@@ -70,8 +70,8 @@
     },
     "CCJ": {
       "price": 67.7,
-      "previous_close": 67.379997,
-      "change_pct": 0.4749,
+      "previous_close": 66.690002,
+      "change_pct": 1.5145,
       "currency": "USD",
       "exchange": "NYSE",
       "long_name": "Cameco Corporation",
@@ -80,8 +80,8 @@
     },
     "GOOG": {
       "price": 285.5,
-      "previous_close": 285.869995,
-      "change_pct": -0.1294,
+      "previous_close": 286.019989,
+      "change_pct": -0.1818,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "Alphabet Inc.",
@@ -90,8 +90,8 @@
     },
     "TSLA": {
       "price": 394.02,
-      "previous_close": 391.540009,
-      "change_pct": 0.6334,
+      "previous_close": 392.160004,
+      "change_pct": 0.4743,
       "currency": "USD",
       "exchange": "NasdaqGS",
       "long_name": "Tesla, Inc.",
@@ -99,29 +99,29 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6505,
-      "previous_close": 0.649372,
-      "change_pct": 0.1737,
+      "price": 0.6515,
+      "previous_close": 0.65053,
+      "change_pct": 0.1491,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-23T23:48:08+00:00",
+      "market_time": "2026-12-24T03:04:12+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.3011,
-      "previous_close": 1.30062,
-      "change_pct": 0.0369,
+      "price": 1.2993,
+      "previous_close": 1.30052,
+      "change_pct": -0.0938,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-23T23:49:43+00:00",
+      "market_time": "2026-12-24T03:05:36+00:00",
       "stale": false
     },
     "^GSPC": {
       "price": 7378.44,
-      "previous_close": 7349.160156,
-      "change_pct": 0.3984,
+      "previous_close": 7318.069824,
+      "change_pct": 0.8249,
       "currency": "USD",
       "exchange": "SNP",
       "long_name": "S&P 500",
