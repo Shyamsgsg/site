@@ -1,49 +1,126 @@
 {
-  "updated": "2026-12-25T10:47:02Z",
+  "updated": "2026-12-25T18:49:28Z",
   "items": [
     {
-      "id": "11accbda8934f8a5",
+      "id": "7801798ef5749a00",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-      "link": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v&.tsrc=rss",
+      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+      "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T10:12:39+00:00",
+      "published": "2026-12-25T18:35:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "9692d96b44540e38",
+      "id": "42d931e7de1849ae",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+      "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T17:07:17+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2ef7e4952a6feb3c",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
+      "link": "https://www.tikr.com/blog/nebius-is-down-68-from-its-june-high-what-will-it-take-to-get-back-to-290?ref=yahoofinance&tlnk=yf-261225-x2244c8p&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T17:06:22+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "cc087ab3b233a2e4",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-      "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+      "title": "Prediction: This Stock Could Double by the End of 2027",
+      "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T09:30:02+00:00",
+      "published": "2026-12-25T17:04:15+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "cae6b7cda8e2f6e7",
+      "id": "903c0609dee50c6d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+      "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T16:42:46+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "9f94296054adf2b5",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Data Center Load Could “Grow by 50% or More” at Berkshire’s Iowa Utility. Berkshire Has an AI Play After All",
-      "link": "https://www.tikr.com/blog/data-center-load-could-grow-by-50-or-more-at-berkshires-iowa-utility-berkshire-has-an-ai-play-after-all?ref=yahoofinance&tlnk=yf-261225-9qmj2p3x&.tsrc=rss",
+      "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+      "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T08:00:44+00:00",
+      "published": "2026-12-25T16:07:57+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "42e28dd5b1f688e0",
+      "id": "eda147734751dffe",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
-      "link": "https://www.tikr.com/blog/nvidia-will-release-a-flagship-larger-2-trillion-ish-model-says-an-nvidia-researcher-now-it-competes-with-its-customers?ref=yahoofinance&tlnk=yf-261225-6f64m94c&.tsrc=rss",
+      "title": "NIQ Q3: Google Partnership and a New Buyback",
+      "link": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T07:34:40+00:00",
+      "published": "2026-12-25T14:42:49+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d54d1d0162b31bcb",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+      "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T14:07:33+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "cc2a5a86f7ea9823",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze",
+      "link": "https://www.tikr.com/blog/coreweaves-capacity-is-3x-more-than-every-neocloud-combined-cantor-says-scale-should-help-it-win-the-financing-squeeze?ref=yahoofinance&tlnk=yf-261225-xw265xjm&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T12:17:55+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "eb3ab7fff1201a96",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T11:41:37+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1340704f91b2256e",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T11:11:01+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "4ac2ae75a7b41cbd",
@@ -57,50 +134,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "45bdcb3fae4ead25",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-      "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T03:05:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "9b529a0caee45e16",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Uber founder sends Elon Musk a rare message",
-      "link": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T02:37:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "b9c2512e5bb7ec64",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-      "link": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T01:30:04+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "11d7f0185b477e39",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
-      "link": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T21:45:20+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "3ffe1f93dd3a37f0",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -109,17 +142,6 @@
       "link": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-24T17:53:29+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1174421b634d45e5",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside",
-      "link": "https://www.tikr.com/blog/jefferies-cut-its-terawulf-target-to-12-from-14-it-still-sees-upside?ref=yahoofinance&tlnk=yf-261224-jfcm39m9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:17:31+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -189,17 +211,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "e3c4d0e1c4c5ea8b",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Emerges as a Top 2027 Pick Despite Jim Cramer’s Skepticism",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/iren-emerges-top-2027-pick-124623114.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T12:46:23+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "8ab7e399b436b233",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -209,17 +220,6 @@
       "source": "News",
       "published": "2026-12-24T12:31:00+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "43df712856177d96",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave Cratered 50% in 6 Months: This Citizens Analyst Predicts 220% Gains From Here",
-      "link": "https://247wallst.com/investing/2026/12/24/coreweave-cratered-50-in-6-months-this-citizens-analyst-predicts-220-gains-from-here/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T12:07:02+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "7bf38cf11e452267",
