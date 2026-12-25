@@ -1,27 +1,93 @@
 {
-  "updated": "2026-12-25T01:26:11Z",
+  "updated": "2026-12-25T10:47:02Z",
   "items": [
     {
-      "id": "3a3aad5eac6af548",
+      "id": "11accbda8934f8a5",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
+      "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+      "link": "https://www.tikr.com/blog/alphabets-tpu-chips-could-be-the-new-aws-thats-bad-news-for-nvidias-pricing-power?ref=yahoofinance&tlnk=yf-261225-4xr2923v&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-24T22:08:42+00:00",
+      "published": "2026-12-25T10:12:39+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "aa6fc78d3427f4da",
+      "id": "9692d96b44540e38",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-      "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss",
+      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-24T21:57:02+00:00",
+      "published": "2026-12-25T09:30:02+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "cae6b7cda8e2f6e7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Data Center Load Could “Grow by 50% or More” at Berkshire’s Iowa Utility. Berkshire Has an AI Play After All",
+      "link": "https://www.tikr.com/blog/data-center-load-could-grow-by-50-or-more-at-berkshires-iowa-utility-berkshire-has-an-ai-play-after-all?ref=yahoofinance&tlnk=yf-261225-9qmj2p3x&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T08:00:44+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "42e28dd5b1f688e0",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+      "link": "https://www.tikr.com/blog/nvidia-will-release-a-flagship-larger-2-trillion-ish-model-says-an-nvidia-researcher-now-it-competes-with-its-customers?ref=yahoofinance&tlnk=yf-261225-6f64m94c&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T07:34:40+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "4ac2ae75a7b41cbd",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Corporation Market Cap – NYSE:BOC - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MHdMV0dZbXJtTDFiNWhJeTM0TmYyeWdCVlBtdXFYdnBWakpjQVhGQlFqOHh4NnRKLUFtbk5MaDlfS2FLTWp0SC0yNHpGZTU2cmtmWWJnY0xqV2NpX3pnTWJZSnZ2eWVQQWRhZWdjbGZfV1VscVE?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-25T05:14:15+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "45bdcb3fae4ead25",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+      "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T03:05:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "9b529a0caee45e16",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Uber founder sends Elon Musk a rare message",
+      "link": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T02:37:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b9c2512e5bb7ec64",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Plans Thousands of New Jobs in Germany’s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+      "link": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T01:30:04+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "11d7f0185b477e39",
@@ -35,50 +101,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "5398321e5bd4721a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T21:45:05+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "d4c8907d0676d546",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T21:45:05+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "d515d31d3e064530",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
-      "link": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T21:34:34+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "a9ad67ce8cbf9791",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
-      "link": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:55:46+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "3ffe1f93dd3a37f0",
       "ticker": "IREN",
       "symbol": "IREN",
@@ -88,17 +110,6 @@
       "source": "News",
       "published": "2026-12-24T17:53:29+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "d5026412b46a3000",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
-      "link": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:38:34+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "1174421b634d45e5",
@@ -222,14 +233,14 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "54bf11cf2faf0c87",
+      "id": "6d61c565ba1b4cec",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "Emmerson Plc Market Cap – LSE:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NFVhdGJyWUZZS3hNOHlqc0IxUDBwUkFid2FFbmprb1QyZTNSZEtiUkN2U1pLWHdOM3BKRG5nSHJGWlFKeWtBanhJaTA0QWp5ekhPMXo4eEVpVVNBNHp4dVBlSTE2b2g5NldKbExPUVpOYnJW?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-24T06:32:37+00:00",
+      "title": "EML Payments Ltd (A8Y1.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83U0RGdi1pMHMwUzlVbDI5VXJZUkhyRUFMYWVLOVJ5ZHRwMDRrWE9HNDEyanpia3dLMnJ5M2x5Y1Z2c043ZmNOalB2U3pnQVJYenkzVDJpc0Q1WmNUTXgtY2diYWQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-24T05:27:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -241,6 +252,17 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRy1welFmZ0FIUXVtNjY2UWE3b2gwd2FBNGdVYTFUd2lIaGNNUVBoNDRhZ09ObzVjV1I1VzNhTFBDcFpTZjBNbEMxbk9leE5kMEFKN3NGZ2RrVC1WRTRBTm1RdVlIMzFEeUNRb0hmSHdkSXl4?oc=5",
       "source": "TradingView",
       "published": "2026-12-24T05:16:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "f394c16b8b3b9956",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Electric Metals USA Limited Market Cap – TSXV:EML - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wVU9BNTlpTl90bWhFZnk4LWhObUtEZWlZb3ZsU1dPZFV6aDU3Y1poY0hBT0RMdmlpWjBTQ09HLXo5QklzMUdvQTgzSzF4cUFUUTdiZHdMYTdMRl9velVYQTNHX0wyVzRTMEtXS3pOdk9xbldZalE?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-24T03:15:01+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -297,28 +319,6 @@
       "source": "Yahoo Finance UK",
       "published": "2026-12-23T07:13:02+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "9ca07d748b00e8ae",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (A8Y1.DU) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fY09qR3YwM0RQRGotZ2VqTXVuU1UyZ0pxcDcteHNSUjFfZTBvZ0lEN1k0cmVMTklMcWlDWXA2b2ppU1ZiZ1UyaF9uSFM4OUN6YzRuZUpCNVJzOFg2djM4TXBqSUQ?oc=5",
-      "source": "Yahoo Finance Australia",
-      "published": "2026-12-23T07:13:02+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "20708f4bfd08563d",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Elgethun Capital Management Adds Boston Omaha (BOC) Stock - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkNURUJLWGRuYVBZYlBkVGJudEN2MUdnbVNOMWZReVNJUkU1RHFkeE9DZkpGWUhjS0NwQWhMU2ZKZm9YYVRYYUwtMEhPZHlnYWljenZJNnBHNGtCcF9NYkhJMC1ENWhSSVZiT0hiNlpiYTEtcUw0MERfMUJGOTJFdmFCWms5NDNmbXVNaXhkSzdjX1BRdlVRNk5n?oc=5",
-      "source": "GuruFocus",
-      "published": "2026-12-22T21:03:40+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "b0df5aa842acddee",
