@@ -1,18 +1,18 @@
 {
  "title": "Substack Paper Trading Book (US$100k)",
- "last_updated_ist": "25 Dec 2026, 09:35 IST",
- "last_updated_iso": "2026-12-25T09:35+05:30",
- "state_last_updated_raw": "2026-12-25 09:35 PGT",
+ "last_updated_ist": "25 Dec 2026, 12:34 IST",
+ "last_updated_iso": "2026-12-25T12:34+05:30",
+ "state_last_updated_raw": "2026-12-25 12:34 PGT",
  "summary": {
   "starting_capital_usd": 100000.0,
   "inception_date": "2026-10-28",
   "total_equity_usd": 99248.13,
-  "cash_usd": 2375.88,
+  "cash_usd": 2666.73,
   "total_pnl_usd": -751.87,
   "total_pnl_pct": -0.75,
   "open_lots": 34,
-  "closed_lots": 34,
-  "resting_orders": 3,
+  "closed_lots": 35,
+  "resting_orders": 4,
   "spy_to_date_pct": -5.49,
   "book_vs_spy_to_date_pp": 3.54,
   "spy_as_of": "2026-12-18"
@@ -316,9 +316,9 @@
    "entry_date": "2026-11-20",
    "entry_price": 582.935,
    "live_price": 736.89,
-   "shares": 3.4359,
-   "value_usd": 2531.88,
-   "pnl_usd": 528.95,
+   "shares": 3.0412,
+   "value_usd": 2241.03,
+   "pnl_usd": 468.19,
    "pnl_pct": 26.41,
    "stop_price": 582.93,
    "stop_rule": "$582.93 (breakeven = paper entry; weekly 13 Dec raised from $499.80: open gain +17.91% at 11 Dec close $687.34)",
@@ -630,6 +630,17 @@
    "signal_date": "2026-12-23",
    "stop_rule": "$124.95 (-15% hard stop vs author $147.00)",
    "note": "SixSigmaResearch 2026-12-23: author added at 147; live $150.35 >2% above, so resting limit at author price"
+  },
+  {
+   "ticker": "ONON",
+   "name": "On Holding AG",
+   "pub": "SixSigmaResearch",
+   "action": "NEW POSITION",
+   "limit_price": 28.0,
+   "alloc_usd": 1000.0,
+   "signal_date": "2026-12-25",
+   "stop_rule": "$23.80 (-15% hard stop vs author $28.00)",
+   "note": "SixSigmaResearch 25 Dec 1:58 AM PGT (Portfolio Live): initiated a small new position (just over 1% main port) in $ONON at 28's, consumer/main street basket; live $28.65 >2% above author $28.00, so resting limit at author price. Desk-convention size $1,000 = 1% of US$100k for 'just over 1%' (author % mapped to starting capital, as NOW 1.5% = $1,500, ASML 2.5% = $2,500). Separate from Dick Capital DC-9 ONON."
   }
  ],
  "weekly_scorecard": {
@@ -808,6 +819,19 @@
   ]
  },
  "closed_trades": [
+  {
+   "id": "AUTO-META-20261120-PARTIAL-20261225",
+   "ticker": "META",
+   "pub": "SixSigmaResearch",
+   "entry_date": "2026-11-20",
+   "entry_price": 582.935,
+   "exit_date": "2026-12-25",
+   "exit_price": 736.89,
+   "shares": 0.3947,
+   "pnl_usd": 60.76,
+   "pnl_pct": 26.41,
+   "reason": "PARTIAL TRIM: Small Trim META at 740 as per plan, up from 560 adds last month (Portfolio Live updates (https://substack.com/chat/group/15e96f4f-f5a4-476c-9c63-3267db89b521), Fri 25 Dec 2026 1:58 AM PGT (edited), '3 Transactions')"
+  },
   {
    "id": "AUTO-HOOD-20261207-PARTIAL-20261223",
    "ticker": "HOOD",
