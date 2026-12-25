@@ -1,38 +1,71 @@
 {
-  "updated": "2026-12-24T18:55:11Z",
+  "updated": "2026-12-25T01:26:11Z",
   "items": [
     {
-      "id": "0336f467b949d40d",
+      "id": "3a3aad5eac6af548",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-      "link": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-24T18:35:40+00:00",
+      "published": "2026-12-24T22:08:42+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "af4882bd2f1b5c22",
+      "id": "aa6fc78d3427f4da",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-      "link": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+      "title": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+      "link": "https://www.fool.com/investing/2026/12/24/big-tech-is-dragging-the-market-lower-heres-why-that-matters-for-your-etf-portfolio/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-24T18:24:43+00:00",
+      "published": "2026-12-24T21:57:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "684c001cb3b391e0",
+      "id": "11d7f0185b477e39",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+      "link": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-24T21:45:20+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "5398321e5bd4721a",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
-      "link": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/?.tsrc=rss",
+      "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-exceeds-market-214505246.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-24T17:56:02+00:00",
+      "published": "2026-12-24T21:45:05+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d4c8907d0676d546",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-24T21:45:05+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d515d31d3e064530",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
+      "link": "https://www.tikr.com/blog/musk-200-miles-per-gallon-equivalent-might-be-possible-for-cybercab-so-where-does-that-leave-lucid?ref=yahoofinance&tlnk=yf-261224-gqv2h28m&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-24T21:34:34+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "a9ad67ce8cbf9791",
@@ -57,17 +90,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "63f17b80fe064454",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-      "link": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:38:44+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "d5026412b46a3000",
       "ticker": "TSLA",
       "symbol": "TSLA",
@@ -76,28 +98,6 @@
       "link": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html?.tsrc=rss",
       "source": "News",
       "published": "2026-12-24T17:38:34+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "62044777a8f46469",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:38:30+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "f9eecf4b9b0dc1e7",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-sells-first-cybercab-private-172755759.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:27:55+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -156,17 +156,6 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "dc879a5cad300472",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018665.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T15:30:18+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "909f077b962f9ffd",
       "ticker": "NU",
       "symbol": "NU",
@@ -211,6 +200,17 @@
       "logo": "logos/CCJ.svg"
     },
     {
+      "id": "43df712856177d96",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "CoreWeave Cratered 50% in 6 Months: This Citizens Analyst Predicts 220% Gains From Here",
+      "link": "https://247wallst.com/investing/2026/12/24/coreweave-cratered-50-in-6-months-this-citizens-analyst-predicts-220-gains-from-here/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-24T12:07:02+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
       "id": "7bf38cf11e452267",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -222,6 +222,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "54bf11cf2faf0c87",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Emmerson Plc Market Cap – LSE:EML - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NFVhdGJyWUZZS3hNOHlqc0IxUDBwUkFid2FFbmprb1QyZTNSZEtiUkN2U1pLWHdOM3BKRG5nSHJGWlFKeWtBanhJaTA0QWp5ekhPMXo4eEVpVVNBNHp4dVBlSTE2b2g5NldKbExPUVpOYnJW?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-24T06:32:37+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "6fcbcaf275817813",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -230,17 +241,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRy1welFmZ0FIUXVtNjY2UWE3b2gwd2FBNGdVYTFUd2lIaGNNUVBoNDRhZ09ObzVjV1I1VzNhTFBDcFpTZjBNbEMxbk9leE5kMEFKN3NGZ2RrVC1WRTRBTm1RdVlIMzFEeUNRb0hmSHdkSXl4?oc=5",
       "source": "TradingView",
       "published": "2026-12-24T05:16:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "f394c16b8b3b9956",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Electric Metals USA Limited Market Cap – TSXV:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wVU9BNTlpTl90bWhFZnk4LWhObUtEZWlZb3ZsU1dPZFV6aDU3Y1poY0hBT0RMdmlpWjBTQ09HLXo5QklzMUdvQTgzSzF4cUFUUTdiZHdMYTdMRl9velVYQTNHX0wyVzRTMEtXS3pOdk9xbldZalE?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-24T03:15:01+00:00",
       "logo": "logos/EML.svg"
     },
     {
