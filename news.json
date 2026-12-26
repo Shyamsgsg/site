@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-25T18:49:28Z",
+  "updated": "2026-12-26T01:18:35Z",
   "items": [
+    {
+      "id": "98517990bcf83e9d",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Spotify and YouTube have a Jan. 1 problem",
+      "link": "https://www.thestreet.com/entertainment/spotify-and-youtube-have-a-jan-1-problem?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T00:17:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "f1f184748f348e18",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
+      "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T22:42:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "e19a2392aff5170d",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla's new $29,990 car comes with an expensive catch",
+      "link": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T19:03:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "26d61b997208cd6c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Michael Burry is buying a chip supplier to Google",
+      "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-25T18:47:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
     {
       "id": "7801798ef5749a00",
       "ticker": "GOOG",
@@ -24,28 +68,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "2ef7e4952a6feb3c",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
-      "link": "https://www.tikr.com/blog/nebius-is-down-68-from-its-june-high-what-will-it-take-to-get-back-to-290?ref=yahoofinance&tlnk=yf-261225-x2244c8p&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T17:06:22+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "cc087ab3b233a2e4",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Prediction: This Stock Could Double by the End of 2027",
-      "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T17:04:15+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "903c0609dee50c6d",
       "ticker": "TSLA",
       "symbol": "TSLA",
@@ -55,28 +77,6 @@
       "source": "News",
       "published": "2026-12-25T16:42:46+00:00",
       "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "9f94296054adf2b5",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
-      "link": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T16:07:57+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "eda147734751dffe",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "NIQ Q3: Google Partnership and a New Buyback",
-      "link": "https://www.fool.com/earnings/takeaways/2026/12/25/niq-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T14:42:49+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "d54d1d0162b31bcb",
@@ -112,17 +112,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "1340704f91b2256e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T11:11:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "4ac2ae75a7b41cbd",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -142,6 +131,17 @@
       "link": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-24T17:53:29+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1174421b634d45e5",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside",
+      "link": "https://www.tikr.com/blog/jefferies-cut-its-terawulf-target-to-12-from-14-it-still-sees-upside?ref=yahoofinance&tlnk=yf-261224-jfcm39m9&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-24T17:17:31+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -233,6 +233,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "54bf11cf2faf0c87",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Emmerson Plc Market Cap – LSE:EML - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NFVhdGJyWUZZS3hNOHlqc0IxUDBwUkFid2FFbmprb1QyZTNSZEtiUkN2U1pLWHdOM3BKRG5nSHJGWlFKeWtBanhJaTA0QWp5ekhPMXo4eEVpVVNBNHp4dVBlSTE2b2g5NldKbExPUVpOYnJW?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-24T06:32:37+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "6d61c565ba1b4cec",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -266,17 +277,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "b8b2aae64e535629",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Corporation (BOC) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PS2VST3d1MDZacG5QbFhSaVdQS3FoV1ZFSDlPdHM0cDhtNFduRzBxWFkyb0lfUE9qZUgyRlAzb0FKSUh4dVdLRlExQWwxTm85Q21PV0VDVEVsc1lnbW54cUotLWRZdXc?oc=5",
-      "source": "Business Insider",
-      "published": "2026-12-24T03:02:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "9fe5e4b13b9696eb",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -285,6 +285,17 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
       "source": "Reuters",
       "published": "2026-12-23T21:19:21+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "28e22b51c4174054",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bank of Cyprus Holdings Public Limited Company (BOCHGR.AT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GcHhZNDFDeU1wcHMyaHAzaW42eW1RaDRGelNVXy1kQW5jYWppNmxkUmJpRkIwZG1LaEtYRktXZVNGR2RSU2VpTTlydzZrRFVFdGpvcHdYRHo?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-23T15:12:37+00:00",
       "logo": "logos/BOC.svg"
     },
     {
@@ -308,17 +319,6 @@
       "source": "News",
       "published": "2026-12-23T12:45:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "9c1370e2608405d5",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (A8Y1.DU) stock price, news, quote and history - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqN0NfOVpISjlTWTcwdGNFRFVRcF9Hckpob3l4MjRhaGU5R1BOemNWS0p1RTlJUk5Eci1CcURlRFREclk2VS00T3pRZXFNaExLZmFwdXFjZGwtU2JreXA1eW8xTE4?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "2026-12-23T07:13:02+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "b0df5aa842acddee",
