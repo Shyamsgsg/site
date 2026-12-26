@@ -1,92 +1,92 @@
 {
-  "updated": "2026-12-26T10:16:33Z",
+  "updated": "2026-12-26T17:44:06Z",
   "items": [
     {
-      "id": "4ba847a616b2e106",
+      "id": "bcca3dd714f0695b",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "A $9.4 Billion Fund Has 18% of Its Stock Portfolio in Berkshire Hathaway, Which Is Up 18% Since Sept. 30",
-      "link": "https://www.tikr.com/blog/a-9-4-billion-fund-has-18-of-its-stock-portfolio-in-berkshire-hathaway-which-is-up-16-since-sept-30?ref=yahoofinance&tlnk=yf-261226-gc5x793m&.tsrc=rss",
+      "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+      "link": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T08:11:04+00:00",
+      "published": "2026-12-26T17:20:02+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "4aa2f0f3c55f559c",
+      "id": "9f4978c3c03e9fc9",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
-      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-warns-netflix-big-dumb-deal-warner-bros-setback-bullish-broadcom/cNd8Ck4RaB4?.tsrc=rss",
+      "title": "Musk: Grok 4.8 Gets the 1.8T Looped Model That “Far Outperformed” the 1.7T. Anthropic Faces It Sooner Than Planned",
+      "link": "https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?ref=yahoofinance&tlnk=yf-261226-g4m6rhc6&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T07:19:53+00:00",
+      "published": "2026-12-26T17:06:28+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "227c1e35947c5a87",
+      "id": "d888b379f4614a01",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
-      "link": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?.tsrc=rss",
+      "title": "Musk Promises “at Least a Beta Version” of Grok 4.8 “Shortly After Christmas.” SpaceX’s Grok Deadline Just Slipped",
+      "link": "https://www.tikr.com/blog/musk-promises-at-least-a-beta-version-of-grok-4-8-shortly-after-christmas-spacexs-grok-deadline-just-slipped?ref=yahoofinance&tlnk=yf-261226-cqjrqg3p&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T05:44:02+00:00",
+      "published": "2026-12-26T17:06:24+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "44d24e6a6af8f694",
+      "id": "934f2a1c7c64713f",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+      "link": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T16:27:35+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a562e54552929e91",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss",
+      "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T03:08:25+00:00",
+      "published": "2026-12-26T12:43:18+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "a9e30275a87da1ec",
+      "id": "8c0f9d5f77eaf70e",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Lucid sends Elon Musk a 35,000-car message",
-      "link": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message?.tsrc=rss",
+      "title": "Sam Altman Would Rather Give Everyone '1 Trillion Tokens' of Al Capacity to Use or Sell Than Send Out Monthly Government Checks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/sam-altman-rather-everyone-1-123004021.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T03:03:00+00:00",
+      "published": "2026-12-26T12:30:04+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "074ba60b18fdccc5",
+      "id": "6b379ef3bf89075e",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+      "title": "Tesla gears up for UK household energy launch",
+      "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T02:30:07+00:00",
+      "published": "2026-12-26T12:00:00+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "59f34063882e6a0f",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T02:05:39+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "e19a2392aff5170d",
+      "id": "05e9a3516efe4743",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla's new $29,990 car comes with an expensive catch",
-      "link": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
+      "title": "Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation",
+      "link": "https://www.tikr.com/blog/teslas-fsd-is-still-level-2-after-twelve-years-per-jim-chanos-thats-a-problem-for-teslas-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261226-xcjpxfq9&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T19:03:00+00:00",
+      "published": "2026-12-26T06:46:46+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -233,6 +233,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "a8f90c1be54abceb",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Limited (ASX:EML) Share Price, Forecast & Analysis - Stocks Down Under",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yNFdsamVsRmd4MGhYV3hXYm9jekREODgxS2NjNTh3dHQyTW4wMEl2QlZwYUZWblFjZUhyQ00ybzJ3blByMmF5c1VFSjlDT19JYlFIRVJCN2djNzgwN0dHMURYRnNXUXh4?oc=5",
+      "source": "Stocks Down Under",
+      "published": "2026-12-24T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "54bf11cf2faf0c87",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -266,17 +277,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "f394c16b8b3b9956",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Electric Metals USA Limited Market Cap – TSXV:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wVU9BNTlpTl90bWhFZnk4LWhObUtEZWlZb3ZsU1dPZFV6aDU3Y1poY0hBT0RMdmlpWjBTQ09HLXo5QklzMUdvQTgzSzF4cUFUUTdiZHdMYTdMRl9velVYQTNHX0wyVzRTMEtXS3pOdk9xbldZalE?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-24T03:15:01+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "9fe5e4b13b9696eb",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -285,6 +285,17 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
       "source": "Reuters",
       "published": "2026-12-23T21:19:21+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "28e22b51c4174054",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Bank of Cyprus Holdings Public Limited Company (BOCHGR.AT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GcHhZNDFDeU1wcHMyaHAzaW42eW1RaDRGelNVXy1kQW5jYWppNmxkUmJpRkIwZG1LaEtYRktXZVNGR2RSU2VpTTlydzZrRFVFdGpvcHdYRHo?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-23T15:12:37+00:00",
       "logo": "logos/BOC.svg"
     },
     {
@@ -308,17 +319,6 @@
       "source": "News",
       "published": "2026-12-23T12:45:00+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "bcdc2cb6c8189d1f",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-23T08:00:00+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "b0df5aa842acddee",
