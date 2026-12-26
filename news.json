@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-26T17:44:06Z",
+  "updated": "2026-12-26T22:01:08Z",
   "items": [
+    {
+      "id": "0561505b0ef14f65",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Holdings (NU) Approved a New Buyback. What’s the Objection?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-approved-buyback-213016872.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T21:30:16+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "a562e54552929e91",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+      "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T21:04:05+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "480dcd59809912b5",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T19:03:41+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "4df09e549be9491b",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+      "link": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T18:06:48+00:00",
+      "logo": "logos/GOOG.svg"
+    },
     {
       "id": "bcca3dd714f0695b",
       "ticker": "GOOG",
@@ -22,39 +66,6 @@
       "source": "News",
       "published": "2026-12-26T17:06:28+00:00",
       "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "d888b379f4614a01",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk Promises “at Least a Beta Version” of Grok 4.8 “Shortly After Christmas.” SpaceX’s Grok Deadline Just Slipped",
-      "link": "https://www.tikr.com/blog/musk-promises-at-least-a-beta-version-of-grok-4-8-shortly-after-christmas-spacexs-grok-deadline-just-slipped?ref=yahoofinance&tlnk=yf-261226-cqjrqg3p&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T17:06:24+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "934f2a1c7c64713f",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-      "link": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T16:27:35+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "a562e54552929e91",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-      "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T12:43:18+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "8c0f9d5f77eaf70e",
@@ -233,6 +244,17 @@
       "logo": "logos/BOC.svg"
     },
     {
+      "id": "937ed97ba74a385d",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Emmerson PLC (EML.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mV2oyVUpLS2drZ0lLdkk0NXltY2JQOGpjVnllbVlRY0F4UnZJbFZpYmdpa3doR0dWQVRucGh5TjRObUhQc09zbVRQRi1yNldOVm5j?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-24T09:00:17+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "a8f90c1be54abceb",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -263,17 +285,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83U0RGdi1pMHMwUzlVbDI5VXJZUkhyRUFMYWVLOVJ5ZHRwMDRrWE9HNDEyanpia3dLMnJ5M2x5Y1Z2c043ZmNOalB2U3pnQVJYenkzVDJpc0Q1WmNUTXgtY2diYWQ?oc=5",
       "source": "Yahoo! Finance Canada",
       "published": "2026-12-24T05:27:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "6fcbcaf275817813",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd. Market Cap – ASX:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRy1welFmZ0FIUXVtNjY2UWE3b2gwd2FBNGdVYTFUd2lIaGNNUVBoNDRhZ09ObzVjV1I1VzNhTFBDcFpTZjBNbEMxbk9leE5kMEFKN3NGZ2RrVC1WRTRBTm1RdVlIMzFEeUNRb0hmSHdkSXl4?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-24T05:16:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -330,17 +341,6 @@
       "source": "News",
       "published": "2026-12-22T18:20:02+00:00",
       "logo": "logos/ONON.svg"
-    },
-    {
-      "id": "e094e4fc595f1c74",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings Just Gained 9% in a Month on a $2 Billion Buyback. Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/nu-holdings-stock-2-billion-buyback?ref=yahoofinance&tlnk=yf-261222-q66q894h&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-22T14:36:45+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "98f5f79ebe41687f",
