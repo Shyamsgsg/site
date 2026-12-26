@@ -1,26 +1,81 @@
 {
-  "updated": "2026-12-26T01:18:35Z",
+  "updated": "2026-12-26T10:16:33Z",
   "items": [
     {
-      "id": "98517990bcf83e9d",
+      "id": "4ba847a616b2e106",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Spotify and YouTube have a Jan. 1 problem",
-      "link": "https://www.thestreet.com/entertainment/spotify-and-youtube-have-a-jan-1-problem?.tsrc=rss",
+      "title": "A $9.4 Billion Fund Has 18% of Its Stock Portfolio in Berkshire Hathaway, Which Is Up 18% Since Sept. 30",
+      "link": "https://www.tikr.com/blog/a-9-4-billion-fund-has-18-of-its-stock-portfolio-in-berkshire-hathaway-which-is-up-16-since-sept-30?ref=yahoofinance&tlnk=yf-261226-gc5x793m&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T00:17:00+00:00",
+      "published": "2026-12-26T08:11:04+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "f1f184748f348e18",
+      "id": "4aa2f0f3c55f559c",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
-      "link": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
+      "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-warns-netflix-big-dumb-deal-warner-bros-setback-bullish-broadcom/cNd8Ck4RaB4?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-25T22:42:00+00:00",
+      "published": "2026-12-26T07:19:53+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "227c1e35947c5a87",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+      "link": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T05:44:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "44d24e6a6af8f694",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T03:08:25+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a9e30275a87da1ec",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Lucid sends Elon Musk a 35,000-car message",
+      "link": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T03:03:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "074ba60b18fdccc5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T02:30:07+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "59f34063882e6a0f",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-draws-2-5-020539455.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T02:05:39+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
@@ -32,61 +87,6 @@
       "link": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions?.tsrc=rss",
       "source": "News",
       "published": "2026-12-25T19:03:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "26d61b997208cd6c",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Michael Burry is buying a chip supplier to Google",
-      "link": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T18:47:00+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "7801798ef5749a00",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-      "link": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T18:35:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "42d931e7de1849ae",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-      "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T17:07:17+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "903c0609dee50c6d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-      "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T16:42:46+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "d54d1d0162b31bcb",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
-      "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T14:07:33+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -288,17 +288,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "28e22b51c4174054",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Bank of Cyprus Holdings Public Limited Company (BOCHGR.AT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GcHhZNDFDeU1wcHMyaHAzaW42eW1RaDRGelNVXy1kQW5jYWppNmxkUmJpRkIwZG1LaEtYRktXZVNGR2RSU2VpTTlydzZrRFVFdGpvcHdYRHo?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-23T15:12:37+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
       "id": "60adffac21b984a7",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -319,6 +308,17 @@
       "source": "News",
       "published": "2026-12-23T12:45:00+00:00",
       "logo": "logos/NU.svg"
+    },
+    {
+      "id": "bcdc2cb6c8189d1f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-23T08:00:00+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "b0df5aa842acddee",
