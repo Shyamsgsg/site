@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-27T05:58:26Z",
+  "updated": "2026-12-27T13:36:44Z",
   "items": [
+    {
+      "id": "88b645d571e1c57c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
+      "link": "https://www.fool.com/investing/2026/12/27/good-idea-buy-alphabet-stock-before-2027-yes-and-no/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T13:22:01+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6ea662a7fb1fab7c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla’s Cost Lead",
+      "link": "https://www.tikr.com/blog/waymo-pays-a-massive-100-tariff-on-its-chinese-built-cars-per-jason-calacanis-that-widens-teslas-cost-lead?ref=yahoofinance&tlnk=yf-261227-cfx6688w&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T12:45:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "6ffafacebcbff6fe",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
+      "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T11:07:45+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "71db3318053b5d9a",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T10:45:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "4beb6f62016b3d45",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cts-eventim-xtra-evd-stock-100505015.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T10:05:05+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "af9232f02567779b",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Why Nebius Stock Is Likely to Struggle in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/why-nebius-stock-is-likely-to-struggle-in-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T09:35:01+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "f24e4c47b4db1b37",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T09:17:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
     {
       "id": "59162dede808ac89",
       "ticker": "TSLA",
@@ -24,17 +101,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "d3f24ca5e09178a7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-      "link": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T22:35:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "0561505b0ef14f65",
       "ticker": "NU",
       "symbol": "NU",
@@ -55,61 +121,6 @@
       "source": "News",
       "published": "2026-12-26T21:30:05+00:00",
       "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "a562e54552929e91",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-      "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T21:04:05+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "480dcd59809912b5",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
-      "link": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T19:03:41+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "4df09e549be9491b",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
-      "link": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T18:06:48+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "bcca3dd714f0695b",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
-      "link": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T17:20:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "2ef7e4952a6feb3c",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
-      "link": "https://www.tikr.com/blog/nebius-is-down-68-from-its-june-high-what-will-it-take-to-get-back-to-290?ref=yahoofinance&tlnk=yf-261225-x2244c8p&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T17:06:22+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "cc2a5a86f7ea9823",
@@ -145,15 +156,15 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "3ffe1f93dd3a37f0",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-      "link": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:53:29+00:00",
-      "logo": "logos/IREN.svg"
+      "id": "aad6d7d8aa0f4b3c",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-24T22:49:23+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "335c59661bd9b591",
@@ -266,17 +277,6 @@
       "logo": "logos/EML.svg"
     },
     {
-      "id": "8efcc3ead6afa6d2",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-24T07:51:55+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "54bf11cf2faf0c87",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -288,6 +288,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "6fcbcaf275817813",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Payments Ltd. Market Cap – ASX:EML - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRy1welFmZ0FIUXVtNjY2UWE3b2gwd2FBNGdVYTFUd2lIaGNNUVBoNDRhZ09ObzVjV1I1VzNhTFBDcFpTZjBNbEMxbk9leE5kMEFKN3NGZ2RrVC1WRTRBTm1RdVlIMzFEeUNRb0hmSHdkSXl4?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-24T05:16:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "9fe5e4b13b9696eb",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -296,17 +307,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
       "source": "Reuters",
       "published": "2026-12-23T21:19:21+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "57a72f096b3dbf72",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "BOC (Eurp) SICAV BOCHK RMB HY Bd CD USD (0P00014DLJ) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KM1VnV1ZQdzh2bjBXWER1aDFtdU9LaXhxLTlER0RmM3NwRkZqQnE5cGFoOF9YMFpWWFBXTm5FZ3JsQXhiTzhyWjJnaVNOSkZ4aDJ4N3VDaUhwLXZRUDFrRnJLemV1a00?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-23T21:00:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
