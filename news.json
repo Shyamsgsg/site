@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-26T22:01:08Z",
+  "updated": "2026-12-27T05:58:26Z",
   "items": [
+    {
+      "id": "59162dede808ac89",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T05:09:54+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a0083a1ff35d8cf9",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "America Got Left Behind on EV Tech",
+      "link": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T00:41:02+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "d3f24ca5e09178a7",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+      "link": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T22:35:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
     {
       "id": "0561505b0ef14f65",
       "ticker": "NU",
@@ -11,6 +44,17 @@
       "source": "News",
       "published": "2026-12-26T21:30:16+00:00",
       "logo": "logos/NU.svg"
+    },
+    {
+      "id": "5785ecd0f07b1f63",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-26T21:30:05+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "a562e54552929e91",
@@ -57,48 +101,15 @@
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "9f4978c3c03e9fc9",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk: Grok 4.8 Gets the 1.8T Looped Model That “Far Outperformed” the 1.7T. Anthropic Faces It Sooner Than Planned",
-      "link": "https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned?ref=yahoofinance&tlnk=yf-261226-g4m6rhc6&.tsrc=rss",
+      "id": "2ef7e4952a6feb3c",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290?",
+      "link": "https://www.tikr.com/blog/nebius-is-down-68-from-its-june-high-what-will-it-take-to-get-back-to-290?ref=yahoofinance&tlnk=yf-261225-x2244c8p&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-26T17:06:28+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "8c0f9d5f77eaf70e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Sam Altman Would Rather Give Everyone '1 Trillion Tokens' of Al Capacity to Use or Sell Than Send Out Monthly Government Checks",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sam-altman-rather-everyone-1-123004021.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T12:30:04+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "6b379ef3bf89075e",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla gears up for UK household energy launch",
-      "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T12:00:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "05e9a3516efe4743",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation",
-      "link": "https://www.tikr.com/blog/teslas-fsd-is-still-level-2-after-twelve-years-per-jim-chanos-thats-a-problem-for-teslas-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261226-xcjpxfq9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T06:46:46+00:00",
-      "logo": "logos/TSLA.svg"
+      "published": "2026-12-25T17:06:22+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "cc2a5a86f7ea9823",
@@ -142,17 +153,6 @@
       "link": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-24T17:53:29+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1174421b634d45e5",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside",
-      "link": "https://www.tikr.com/blog/jefferies-cut-its-terawulf-target-to-12-from-14-it-still-sees-upside?ref=yahoofinance&tlnk=yf-261224-jfcm39m9&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:17:31+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -266,6 +266,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-24T07:51:55+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "54bf11cf2faf0c87",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -274,17 +285,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NFVhdGJyWUZZS3hNOHlqc0IxUDBwUkFid2FFbmprb1QyZTNSZEtiUkN2U1pLWHdOM3BKRG5nSHJGWlFKeWtBanhJaTA0QWp5ekhPMXo4eEVpVVNBNHp4dVBlSTE2b2g5NldKbExPUVpOYnJW?oc=5",
       "source": "TradingView",
       "published": "2026-12-24T06:32:37+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "6d61c565ba1b4cec",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (A8Y1.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83U0RGdi1pMHMwUzlVbDI5VXJZUkhyRUFMYWVLOVJ5ZHRwMDRrWE9HNDEyanpia3dLMnJ5M2x5Y1Z2c043ZmNOalB2U3pnQVJYenkzVDJpc0Q1WmNUTXgtY2diYWQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-24T05:27:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -299,14 +299,14 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "28e22b51c4174054",
+      "id": "57a72f096b3dbf72",
       "ticker": "BOC",
       "symbol": "BOC.AX",
       "company": "Bougainville Copper",
-      "title": "Bank of Cyprus Holdings Public Limited Company (BOCHGR.AT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GcHhZNDFDeU1wcHMyaHAzaW42eW1RaDRGelNVXy1kQW5jYWppNmxkUmJpRkIwZG1LaEtYRktXZVNGR2RSU2VpTTlydzZrRFVFdGpvcHdYRHo?oc=5",
+      "title": "BOC (Eurp) SICAV BOCHK RMB HY Bd CD USD (0P00014DLJ) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KM1VnV1ZQdzh2bjBXWER1aDFtdU9LaXhxLTlER0RmM3NwRkZqQnE5cGFoOF9YMFpWWFBXTm5FZ3JsQXhiTzhyWjJnaVNOSkZ4aDJ4N3VDaUhwLXZRUDFrRnJLemV1a00?oc=5",
       "source": "Yahoo! Finance Canada",
-      "published": "2026-12-23T15:12:37+00:00",
+      "published": "2026-12-23T21:00:00+00:00",
       "logo": "logos/BOC.svg"
     },
     {
