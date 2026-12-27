@@ -1,27 +1,115 @@
 {
-  "updated": "2026-12-27T13:36:44Z",
+  "updated": "2026-12-27T19:52:10Z",
   "items": [
     {
-      "id": "88b645d571e1c57c",
+      "id": "35d0ef667d584db1",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
-      "link": "https://www.fool.com/investing/2026/12/27/good-idea-buy-alphabet-stock-before-2027-yes-and-no/?.tsrc=rss",
+      "title": "Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant",
+      "link": "https://www.tikr.com/blog/lenders-fear-anthropic-negative-yoy-revenues-growth-x-user-says-terawulfs-19-29-billion-of-projected-rent-has-one-tenant?ref=yahoofinance&tlnk=yf-261227-26hjqq65&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-27T13:22:01+00:00",
+      "published": "2026-12-27T18:32:29+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "6ea662a7fb1fab7c",
+      "id": "78143ef58d4e1028",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "“At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN?",
+      "link": "https://www.tikr.com/blog/at-least-four-neocloud-acquisitions-are-coming-in-2027-per-semianalysis-so-where-does-that-leave-nebius-and-iren?ref=yahoofinance&tlnk=yf-261227-j66cf33r&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T18:06:27+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "cdad228a03c657a1",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla’s Cost Lead",
-      "link": "https://www.tikr.com/blog/waymo-pays-a-massive-100-tariff-on-its-chinese-built-cars-per-jason-calacanis-that-widens-teslas-cost-lead?ref=yahoofinance&tlnk=yf-261227-cfx6688w&.tsrc=rss",
+      "title": "2 Magnificent Stocks to Buy Hand Over Fist for 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/2-magnificent-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-27T12:45:00+00:00",
+      "published": "2026-12-27T17:35:02+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "d2ba1d1b6c9183ea",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+      "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T17:34:58+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "65924036da5d0a25",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "AI start-ups face collapse in funding crunch, British billionaire warns",
+      "link": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T17:32:15+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "497899a4c4b44ce5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
+      "link": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T17:20:31+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a0cc665eed4a7cae",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
+      "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T16:07:23+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "c7e62bcd6ddab912",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time",
+      "link": "https://www.tikr.com/blog/nvidia-will-retain-ownership-of-chips-wherever-there-are-questions-bad-news-for-iren-which-sells-it-gpu-time?ref=yahoofinance&tlnk=yf-261227-r8wppx63&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T15:51:22+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "1a7575b3e34f2e3a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+      "link": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T13:46:52+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "bb41d2b257ee864f",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Trump’s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That’s Good News for Tesla and GE Vernova",
+      "link": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T13:10:10+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "6ffafacebcbff6fe",
@@ -32,39 +120,6 @@
       "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
       "source": "News",
       "published": "2026-12-27T11:07:45+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "71db3318053b5d9a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T10:45:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "4beb6f62016b3d45",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "CTS Eventim (XTRA:EVD) Stock May Be 32% Undervalued After Live Events Awards",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cts-eventim-xtra-evd-stock-100505015.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T10:05:05+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "af9232f02567779b",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Why Nebius Stock Is Likely to Struggle in 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/why-nebius-stock-is-likely-to-struggle-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T09:35:01+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -79,28 +134,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "59162dede808ac89",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-2-china-exposed-050954823.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T05:09:54+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "a0083a1ff35d8cf9",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "America Got Left Behind on EV Tech",
-      "link": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T00:41:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
       "id": "0561505b0ef14f65",
       "ticker": "NU",
       "symbol": "NU",
@@ -110,39 +143,6 @@
       "source": "News",
       "published": "2026-12-26T21:30:16+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "5785ecd0f07b1f63",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T21:30:05+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "cc2a5a86f7ea9823",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze",
-      "link": "https://www.tikr.com/blog/coreweaves-capacity-is-3x-more-than-every-neocloud-combined-cantor-says-scale-should-help-it-win-the-financing-squeeze?ref=yahoofinance&tlnk=yf-261225-xw265xjm&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T12:17:55+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "eb3ab7fff1201a96",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-25T11:41:37+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "4ac2ae75a7b41cbd",
@@ -244,6 +244,17 @@
       "logo": "logos/CCJ.svg"
     },
     {
+      "id": "bcdc2cb6c8189d1f",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "HKG:2388 - Boc Hong Kong (holdings) Stock Price Forecast. Should You Buy 2388.HK? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jNnNhTzUwZ2U1dG9ndWh2ekFkMm15ZDM5X0hVcUNndFFhbFRqbWktXzYxTURiV2ZrU09jUEl2TUFPUHFUQk05WTlQWW4?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-24T10:18:13+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
       "id": "7bf38cf11e452267",
       "ticker": "BOC",
       "symbol": "BOC.AX",
@@ -277,6 +288,17 @@
       "logo": "logos/EML.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-24T07:51:55+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "54bf11cf2faf0c87",
       "ticker": "EML",
       "symbol": "EML.AX",
@@ -286,28 +308,6 @@
       "source": "TradingView",
       "published": "2026-12-24T06:32:37+00:00",
       "logo": "logos/EML.svg"
-    },
-    {
-      "id": "6fcbcaf275817813",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd. Market Cap – ASX:EML - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRy1welFmZ0FIUXVtNjY2UWE3b2gwd2FBNGdVYTFUd2lIaGNNUVBoNDRhZ09ObzVjV1I1VzNhTFBDcFpTZjBNbEMxbk9leE5kMEFKN3NGZ2RrVC1WRTRBTm1RdVlIMzFEeUNRb0hmSHdkSXl4?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-24T05:16:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "9fe5e4b13b9696eb",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "TSX hits two-week high as BoC minutes signal move to the sidelines - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-23T21:19:21+00:00",
-      "logo": "logos/BOC.svg"
     },
     {
       "id": "60adffac21b984a7",
