@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T18:03:16+00:00",
+  "updated": "2026-12-28T02:44:15+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6526,
-    "AUDUSD_change_pct": 0.3516,
-    "USDSGD": 1.2987,
-    "USDSGD_change_pct": -0.1852
+    "AUDUSD": 0.6498,
+    "AUDUSD_change_pct": -0.079,
+    "USDSGD": 1.2997,
+    "USDSGD_change_pct": -0.1084
   },
   "quotes": {
     "NU": {
@@ -26,7 +26,7 @@
       "exchange": "ASX",
       "long_name": "Bougainville Copper Limited",
       "market_time": "2026-12-23T22:59:15+00:00",
-      "stale": false
+      "stale": true
     },
     "EML.AX": {
       "price": 0.255,
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6526,
+      "price": 0.6498,
       "previous_close": 0.650313,
-      "change_pct": 0.3516,
+      "change_pct": -0.079,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-27T18:01:42+00:00",
+      "market_time": "2026-12-28T02:43:41+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.2987,
+      "price": 1.2997,
       "previous_close": 1.30111,
-      "change_pct": -0.1852,
+      "change_pct": -0.1084,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-27T18:00:00+00:00",
+      "market_time": "2026-12-28T02:44:14+00:00",
       "stale": false
     },
     "^GSPC": {
