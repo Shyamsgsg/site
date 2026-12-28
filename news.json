@@ -1,16 +1,104 @@
 {
-  "updated": "2026-12-27T19:52:10Z",
+  "updated": "2026-12-28T01:20:26Z",
   "items": [
     {
-      "id": "35d0ef667d584db1",
+      "id": "792adbcb626d26b5",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Cathie Wood trims top bet after $1.1 billion Musk surge",
+      "link": "https://www.thestreet.com/investing/stocks/cathie-wood-trims-top-bet-musk-surge-arkk?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-28T01:03:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "8f7ccc684564260e",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Lenders Fear Anthropic “Negative YoY Revenues Growth,” X User Says. TeraWulf’s $19.29 Billion of Projected Rent Has One Tenant",
-      "link": "https://www.tikr.com/blog/lenders-fear-anthropic-negative-yoy-revenues-growth-x-user-says-terawulfs-19-29-billion-of-projected-rent-has-one-tenant?ref=yahoofinance&tlnk=yf-261227-26hjqq65&.tsrc=rss",
+      "title": "Five Weeks After Its IPO, Anthropic Still Has No Investment-Grade Credit Rating. That’s a Problem as AI Debt Markets Cool",
+      "link": "https://www.tikr.com/blog/five-weeks-after-its-ipo-anthropic-still-has-no-investment-grade-credit-rating-thats-a-problem-as-ai-debt-markets-cool?ref=yahoofinance&tlnk=yf-261227-8h8j445v&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-27T18:32:29+00:00",
+      "published": "2026-12-28T00:20:16+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "7943cdff5b61faea",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "link": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T23:00:09+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8e797124db6bec51",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk's one big wish has SpaceX stock investors watching",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musks-one-big-wish-has-spacex-stock-investors-watching?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T22:47:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "f98ab017cef49615",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
+      "link": "https://www.tikr.com/blog/openai-cant-really-compete-with-meta-and-google-in-agents-or-ads-per-bradley-tusk-thats-great-news-for-meta?ref=yahoofinance&tlnk=yf-261227-4j88527x&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T22:20:41+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a30dc205af97ffb0",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January",
+      "link": "https://www.tikr.com/blog/musk-grok-3-6t-is-about-20-days-to-completion-spacexs-frontier-test-lands-in-mid-january?ref=yahoofinance&tlnk=yf-261227-8g6mf9hp&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T22:20:36+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5b66742324670b6b",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
+      "link": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T22:13:01+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "202ead379936d3e2",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Musk: Space Will Be “by Far the Cheapest Place to Put AI” Within 36 Months. That’s Bad News for CoreWeave",
+      "link": "https://www.tikr.com/blog/musk-space-will-be-by-far-the-cheapest-place-to-put-ai-within-36-months-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-6m4xhwj2&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T22:06:20+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "d36cfe2d86886dc1",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
+      "link": "https://www.tikr.com/blog/musk-model-y-is-the-best-selling-car-in-the-world-europe-now-agrees-and-q4-deliveries-should-show-it?ref=yahoofinance&tlnk=yf-261227-fhc8p723&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-27T21:20:33+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "78143ef58d4e1028",
@@ -22,50 +110,6 @@
       "source": "News",
       "published": "2026-12-27T18:06:27+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "cdad228a03c657a1",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "2 Magnificent Stocks to Buy Hand Over Fist for 2027",
-      "link": "https://www.fool.com/investing/2026/12/27/2-magnificent-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T17:35:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "d2ba1d1b6c9183ea",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
-      "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T17:34:58+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "65924036da5d0a25",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "AI start-ups face collapse in funding crunch, British billionaire warns",
-      "link": "https://uk.finance.yahoo.com/news/ai-start-ups-face-collapse-173215141.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T17:32:15+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "497899a4c4b44ce5",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
-      "link": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T17:20:31+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "a0cc665eed4a7cae",
@@ -88,50 +132,6 @@
       "source": "News",
       "published": "2026-12-27T15:51:22+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "1a7575b3e34f2e3a",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
-      "link": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T13:46:52+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "bb41d2b257ee864f",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Trump’s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That’s Good News for Tesla and GE Vernova",
-      "link": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T13:10:10+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "6ffafacebcbff6fe",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
-      "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T11:07:45+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "f24e4c47b4db1b37",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla, Uber And Lyft’s Robotaxis Could Leave You Stuck In More Traffic — Why ARK Invest Sees Elon Musk’s Tunnels Winning",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-27T09:17:08+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "0561505b0ef14f65",
