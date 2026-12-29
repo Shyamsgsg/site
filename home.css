@@ -400,3 +400,15 @@ video{display:block}
 
 .contact-page .page-title,.news-page .page-title{color:var(--ink)}
 .cred-strip li{letter-spacing:.1em}
+
+@media (min-width:901px){
+  .home-footer-grid--two{grid-template-columns:3fr 1fr}
+}
+@media (min-width:761px){
+  .contact-enquiry--single{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;padding:44px 40px}
+  .contact-enquiry--single .enquiry-list li:first-child{border-top:0;padding-top:0}
+  .contact-enquiry--single .enquiry-list li:first-child::before{top:9px}
+}
+@media (max-width:760px){
+  .contact-enquiry--single p{margin-bottom:20px}
+}
