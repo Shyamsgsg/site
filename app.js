@@ -14,11 +14,10 @@
   };
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const SYM = { USD: "US$", SGD: "S$", AUD: "A$" };
   const fmt = (n, ccy, dp) => {
     if (n == null || isNaN(n)) return "—";
     const a = Math.abs(n), d = dp ?? (a >= 1000 ? 0 : a >= 1 ? 2 : a >= 0.1 ? 3 : 4);
-    return (n < 0 ? "−" : "") + (SYM[ccy] ?? "") + a.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+    return (n < 0 ? "−" : "") + a.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   };
   const fmtPct = (p, dp = 2) => (p == null || isNaN(p) ? "—" : (p > 0 ? "+" : p < 0 ? "−" : "") + Math.abs(p).toFixed(dp));
   const cls = (p) => (p == null || Math.abs(p) < 0.005 ? "flat" : p > 0 ? "up" : "down");
@@ -108,7 +107,7 @@
     $("#nPos").innerHTML = nStocks + (hasCash ? ` <small>+ cash</small>` : "");
     $("#nHeld").textContent = `${nStocks} listed companies`;
     $("#fxLine").textContent = `USD/SGD ${usdsgd ? usdsgd.toFixed(4) : "—"} · AUD/USD ${audusd.toFixed(4)}`;
-    $("#thValue").innerHTML = `Value<br><span class="th-sub">(${C === "SGD" ? "S$" : "US$"})</span>`;
+    $("#thValue").innerHTML = `Value<br><span class="th-sub">(${C})</span>`;
 
     renderChart();
     renderTable();

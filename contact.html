@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&amp;family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="home.css?v=20261230-2" />
+  <link rel="stylesheet" href="home.css?v=20261230-3" />
 </head>
 <body class="news-page contact-page">
 
@@ -34,17 +34,64 @@
       <p class="sub-kicker">Contact</p>
       <h1 class="page-title">Trade enquiries</h1>
       <p class="lead">Surabhi Industries Pte Ltd · Copra sourcing and trading</p>
-      <div class="contact-enquiry contact-enquiry--single">
-        <div>
-          <h2 class="contact-h">For a copra enquiry</h2>
-          <p>When describing your requirements, please include the following details.</p>
+      <div class="contact-thanks" id="thanks" role="status" tabindex="-1">
+        <h2 class="contact-h">Thank you for your enquiry</h2>
+        <p>We have received your message and will be in touch.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-enquiry">
+          <div>
+            <h2 class="contact-h">For a copra enquiry</h2>
+            <p>When describing your requirements, please include the following details.</p>
+          </div>
+          <ul class="enquiry-list">
+            <li>Your company and the country of delivery</li>
+            <li>The quantity required and how often</li>
+            <li>Preferred shipment terms</li>
+            <li>Any quality requirements</li>
+          </ul>
         </div>
-        <ul class="enquiry-list">
-          <li>Your company and the country of delivery</li>
-          <li>The quantity required and how often</li>
-          <li>Preferred shipment terms</li>
-          <li>Any quality requirements</li>
-        </ul>
+        <div class="contact-form-panel">
+          <h2 class="contact-h" id="enquiry-form-title">Send an enquiry</h2>
+          <p class="contact-form-intro">Fields marked with an asterisk (*) are required.</p>
+          <form class="contact-form" id="enquiry-form" action="https://submit-form.com/aGIHRdpV1" method="POST" aria-labelledby="enquiry-form-title">
+            <div class="contact-fields">
+              <div class="contact-field">
+                <label for="cf-name">Name *</label>
+                <input id="cf-name" name="Name" type="text" autocomplete="name" required maxlength="150" />
+              </div>
+              <div class="contact-field">
+                <label for="cf-company">Company</label>
+                <input id="cf-company" name="Company" type="text" autocomplete="organization" maxlength="150" />
+              </div>
+              <div class="contact-field">
+                <label for="cf-email">Email *</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254" />
+              </div>
+              <div class="contact-field">
+                <label for="cf-phone">Phone <span class="contact-optional">(optional)</span></label>
+                <input id="cf-phone" name="Phone" type="tel" autocomplete="tel" maxlength="50" />
+              </div>
+              <div class="contact-field contact-field--full">
+                <label for="cf-country">Country of delivery</label>
+                <input id="cf-country" name="Country of delivery" type="text" autocomplete="off" maxlength="100" />
+              </div>
+              <div class="contact-field contact-field--full">
+                <label for="cf-message">Message *</label>
+                <textarea id="cf-message" name="Message" rows="6" required maxlength="5000"></textarea>
+              </div>
+            </div>
+            <div class="contact-honey" aria-hidden="true">
+              <label for="cf-honey">Leave this field empty</label>
+              <input id="cf-honey" type="text" name="website_url" tabindex="-1" autocomplete="off" />
+            </div>
+            <input type="hidden" name="_email.subject" value="Surabhi website enquiry" />
+            <input type="hidden" name="_email.from" value="Surabhi Website" />
+            <input type="hidden" name="_redirect" value="https://surabhi.com.sg/contact.html#thanks" />
+            <input type="hidden" name="_append" value="false" />
+            <button class="contact-submit" type="submit">Send enquiry</button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
