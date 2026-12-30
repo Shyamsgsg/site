@@ -1,104 +1,192 @@
 {
-  "updated": "2026-12-30T06:47:42Z",
+  "updated": "2026-12-30T17:07:37Z",
   "items": [
     {
-      "id": "41189c81b8a55a72",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
-      "link": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-30T04:40:59+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "16ea892495af2bcf",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-30T04:06:24+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "8cb522ca0b7ab1a8",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-      "link": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-30T03:08:48+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "8ffe280e6c45b4b8",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-30T02:26:27+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "494365374673ab27",
+      "id": "de27d26f006ec10b",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
-      "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh?.tsrc=rss",
+      "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
+      "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-30T00:20:53+00:00",
+      "published": "2026-12-30T16:57:28+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "a4fbfd605ac07e31",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-30T00:17:57+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "7853ba7187c98b9f",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-manually-driving-223005397.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T22:30:05+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "541a64225660d81c",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Cathie Wood Bet $5 Million on Herself at an Age When Most Americans Are Planning for Retirement",
-      "link": "https://247wallst.com/investing/2026/12/29/cathie-wood-bet-5-million-on-herself-at-an-age-when-most-americans-are-planning-for-retirement/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T22:07:16+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "44ae0181d5a21fe0",
+      "id": "b213a192f9bebd9a",
       "ticker": "IREN",
       "symbol": "IREN",
       "company": "IREN Ltd",
-      "title": "IREN Pushes Back on 150 MW Batch Zero Decision, SpaceX’s Lunarlink, Ranking 2026’s Top AI Models",
-      "link": "https://blockspace.media/podcast/iren-pushes-back-on-150-mw-batch-zero-decision-spacexs-lunarlink-ranking-2026s-top-ai-models/?.tsrc=rss",
+      "title": "Cipher Digital Is Down 79% From Its June High. What Will It Take to Get Back to $30?",
+      "link": "https://www.tikr.com/blog/cipher-digital-is-down-77-from-its-june-high-what-will-it-take-to-get-back-to-30?ref=yahoofinance&tlnk=yf-261230-3jhvc3qc&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-29T22:02:08+00:00",
+      "published": "2026-12-30T16:54:53+00:00",
       "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "5b7bb97bcbf261a0",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
+      "link": "https://247wallst.com/investing/2026/12/30/cipher-digital-coo-patrick-kelly-sold-about-750000-of-stock-last-week-today-cipher-is-falling-5-as-its-anthropic-rally-fades/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:52:15+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "e3104645143cc950",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
+      "link": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:40:29+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "1e7d6481ba5cbba0",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
+      "link": "https://www.trefis.com/stock/msft/articles/631650/microsoft-could-cut-111-500-jobs-by-2028-history-says-it-won-t/2026-12-30?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:35:15+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "58882c0bde21a97a",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips",
+      "link": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-spacex-covertly-163422215.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:34:22+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "2e51bf2fff76bd18",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Fervo Energy Is Down 62% From Its May High. What Will It Take to Get Back to $42?",
+      "link": "https://www.tikr.com/blog/fervo-energy-is-down-60-from-its-may-high-what-will-it-take-to-get-back-to-42?ref=yahoofinance&tlnk=yf-261230-9h7562gv&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:25:27+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "02936101c976e3b1",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
+      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-shares-fall-report-used-162321952.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:23:21+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e1362e6ca8acf078",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Okta Stock Is Having the Best Year in Its History, Up 180%",
+      "link": "https://247wallst.com/investing/2026/12/30/okta-stock-is-having-the-best-year-in-its-history-up-180/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:12:19+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "3b901714df455f18",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+      "link": "https://www.tikr.com/blog/voters-sided-against-data-centers-in-40-of-41-ballot-measures-thats-a-risk-to-nvidias-buyers?ref=yahoofinance&tlnk=yf-261230-6q5g2hfq&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T16:11:43+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "5a8ec9dc95b81d5b",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Is Cantor Fitzgerald Wrong to Give Up on Nebius? Wall Street Still Sees $218",
+      "link": "https://www.tikr.com/blog/nebius-stock-downgrade-cantor-fitzgerald?ref=yahoofinance&tlnk=yf-261230-rqvjqjm3&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T15:53:43+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "ba1c12170d39f741",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153016547.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T15:30:16+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "fe90e2ee6ba9d304",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-vs-chime-fintech-142200962.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T14:22:00+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "728dcc74cca5b9af",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "MercadoLibre Is Down 36% From Its January High. What Will It Take to Get Back to $2,300?",
+      "link": "https://www.tikr.com/blog/mercadolibre-is-down-36-from-its-january-high-what-will-it-take-to-get-back-to-2300?ref=yahoofinance&tlnk=yf-261230-6ff4mpxq&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T13:20:48+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "c7c9511ae6ac7adc",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Got $1,000 to Invest in 2027? This Top Financial Stock Could Nearly Double Your Money By 2031.",
+      "link": "https://www.fool.com/investing/2026/12/30/got-usd1-000-to-invest-in-2027-this-top-financial-stock-could-nearly-double-your-money-by-2031/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T12:25:02+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "01725d3a949125dd",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Deckers Outdoor is Down Nearly 30% in 2026: 2027 Could Bring 80% Returns According to This UBS Analyst",
+      "link": "https://247wallst.com/investing/2026/12/30/deckers-outdoor-is-down-nearly-30-in-2026-2027-could-bring-80-returns-according-to-this-ubs-analyst/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T12:23:48+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "5de72a2fc9ef62ee",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "Grab Is Down 50% From Its January High. What Will It Take to Get Back to $5?",
+      "link": "https://www.tikr.com/blog/grab-is-down-50-from-its-january-high-what-will-it-take-to-get-back-to-5?ref=yahoofinance&tlnk=yf-261230-c7jfvv5c&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T06:41:09+00:00",
+      "logo": "logos/NU.svg"
     },
     {
       "id": "41a4ecb94aaf4d01",
@@ -110,50 +198,6 @@
       "source": "News",
       "published": "2026-12-29T21:50:03+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "10624b47af64c785",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Why Is IREN (IREN) Building A 1.2 GW AI Campus In Texas?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/why-iren-iren-building-1-170751234.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T17:07:51+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "e6a296bb2c261b5f",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings Can Now Buy Back Up to $2 Billion of Its Own Stock. Should You Buy It Too?",
-      "link": "https://www.fool.com/investing/2026/12/29/nu-holdings-can-now-buy-back-up-to-2-billion-of-its-own-stock-should-you-buy-it-too/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T15:50:02+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "4d338f47eb2d7e03",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017818.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T15:30:17+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "4151d1cfa0affea8",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "Applied Digital Is Down 77% From Its May High. What Will It Take to Get Back to $50?",
-      "link": "https://www.tikr.com/blog/applied-digital-is-down-77-from-its-may-high-what-will-it-take-to-get-back-to-50?ref=yahoofinance&tlnk=yf-261229-x38gwmg6&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T15:21:57+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "27f1d75c32dd2f0a",
@@ -189,17 +233,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "bd46d89cfaba7c73",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "McDonald's vs. On Holding: Which Consumer Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/28/mcdonald-s-vs-on-holding-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-28T18:13:31+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "6aa6f891dbe0c88e",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -209,28 +242,6 @@
       "source": "News",
       "published": "2026-12-28T15:05:04+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "5fc412bcfaa82bd7",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "This Week In Digital Payment",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/week-digital-payment-geton-launches-123717326.html?.tsrc=rss",
-      "source": "GetOn Launches Revolutionary Global Money App",
-      "published": "2026-12-28T12:37:17+00:00",
-      "logo": "logos/NU.svg"
-    },
-    {
-      "id": "0561505b0ef14f65",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu Holdings (NU) Approved a New Buyback. What’s the Objection?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-nu-approved-buyback-213016872.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-26T21:30:16+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "4ac2ae75a7b41cbd",
@@ -264,17 +275,6 @@
       "source": "News",
       "published": "2026-12-24T17:08:42+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "a690a8c6b0c6efcb",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "How Investors May Respond To Nu Holdings (NU) Credit Book Expansion",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-nu-holdings-160733976.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T16:07:33+00:00",
-      "logo": "logos/NU.svg"
     },
     {
       "id": "0762e9e99cf6bf5d",
