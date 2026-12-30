@@ -1,16 +1,71 @@
 {
-  "updated": "2026-12-29T23:46:08Z",
+  "updated": "2026-12-30T06:47:42Z",
   "items": [
     {
-      "id": "43145e5a0e84455b",
+      "id": "41189c81b8a55a72",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+      "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
+      "link": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-29T22:53:25+00:00",
+      "published": "2026-12-30T04:40:59+00:00",
       "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "16ea892495af2bcf",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T04:06:24+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8cb522ca0b7ab1a8",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+      "link": "https://finance.yahoo.com/technology/ai/articles/meta-stock-oracle-alphabet-offer-030848764.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T03:08:48+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8ffe280e6c45b4b8",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T02:26:27+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "494365374673ab27",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
+      "link": "https://stocktwits.com/news-articles/markets/equity/toyota-could-challenge-gm-for-us-market-lead-by-2027-hyundai-eyes-ford-s-spot-says-former-ford-ceo/cNdy0UDRafh?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T00:20:53+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "a4fbfd605ac07e31",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-30T00:17:57+00:00",
+      "logo": "logos/TSLA.svg"
     },
     {
       "id": "7853ba7187c98b9f",
@@ -24,17 +79,6 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "d8a9bc09b588430c",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-      "link": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T22:14:31+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
       "id": "541a64225660d81c",
       "ticker": "TSLA",
       "symbol": "TSLA",
@@ -46,15 +90,15 @@
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "047c87b28521e3da",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Update: US Equities Fall for Second Day as Alphabet Slides After Google Cyberattack",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-second-day-215506467.html?.tsrc=rss",
+      "id": "44ae0181d5a21fe0",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN Pushes Back on 150 MW Batch Zero Decision, SpaceX’s Lunarlink, Ranking 2026’s Top AI Models",
+      "link": "https://blockspace.media/podcast/iren-pushes-back-on-150-mw-batch-zero-decision-spacexs-lunarlink-ranking-2026s-top-ai-models/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-29T21:55:06+00:00",
-      "logo": "logos/GOOG.svg"
+      "published": "2026-12-29T22:02:08+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "41a4ecb94aaf4d01",
@@ -66,39 +110,6 @@
       "source": "News",
       "published": "2026-12-29T21:50:03+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "a65182e22da6b6b8",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "3 of My Favorite AI Stocks for 2027",
-      "link": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T21:50:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "52bd9b8b69da0caf",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Gets Major Court Decision After 8 Years",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-gets-major-court-213201463.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T21:32:01+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "288ba42bf60f6d02",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-delivers-two-cybercabs-did-213009200.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T21:30:09+00:00",
-      "logo": "logos/TSLA.svg"
     },
     {
       "id": "10624b47af64c785",
@@ -142,17 +153,6 @@
       "link": "https://www.tikr.com/blog/applied-digital-is-down-77-from-its-may-high-what-will-it-take-to-get-back-to-50?ref=yahoofinance&tlnk=yf-261229-x38gwmg6&.tsrc=rss",
       "source": "News",
       "published": "2026-12-29T15:21:57+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "754a5d1d2b7d661b",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
-      "link": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-29T14:12:38+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -241,17 +241,6 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MHdMV0dZbXJtTDFiNWhJeTM0TmYyeWdCVlBtdXFYdnBWakpjQVhGQlFqOHh4NnRKLUFtbk5MaDlfS2FLTWp0SC0yNHpGZTU2cmtmWWJnY0xqV2NpX3pnTWJZSnZ2eWVQQWRhZWdjbGZfV1VscVE?oc=5",
       "source": "TradingView",
       "published": "2026-12-25T05:14:15+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "aad6d7d8aa0f4b3c",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Stock Price Forecast. Should You Buy BOC? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iYWZCRUgwTEZHcEwzc0Jkd013SGhlTUNzeHhRcHNsam1nNGdoc0pQN2Z0Z3M4Nnk3Yl82WWtPZ3VmdHF3eEJr?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-24T22:49:23+00:00",
       "logo": "logos/BOC.svg"
     },
     {
@@ -351,6 +340,17 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TM0l3M0g0M1JlZTNsTkN0OXZqR0JDRnF5S2dGX3FfNUNqeDlJZlVwVklmcWdCTF9LX2JENjRvdlhQeXpsclBtaEhvSGRNMG50cTJUVDNR?oc=5",
       "source": "Yahoo! Finance Canada",
       "published": "2026-12-24T04:08:48+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "9fe5e4b13b9696eb",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "TSX hits two-week high as BoC minutes signal move to the sidelines - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T21:19:21+00:00",
       "logo": "logos/BOC.svg"
     },
     {
