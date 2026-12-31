@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T01:14:29+00:00",
+  "updated": "2026-12-31T03:31:50+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
-    "AUDUSD": 0.6478,
-    "AUDUSD_change_pct": -0.2663,
-    "USDSGD": 1.3017,
-    "USDSGD_change_pct": 0.0607
+    "AUDUSD": 0.6495,
+    "AUDUSD_change_pct": -0.0046,
+    "USDSGD": 1.3009,
+    "USDSGD_change_pct": -0.0008
   },
   "quotes": {
     "NU": {
@@ -29,23 +29,23 @@
       "stale": false
     },
     "EML.AX": {
-      "price": 0.26,
+      "price": 0.255,
       "previous_close": 0.265,
-      "change_pct": -1.8868,
+      "change_pct": -3.7736,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "EML Payments Limited",
-      "market_time": "2026-12-31T00:00:47+00:00",
+      "market_time": "2026-12-31T03:10:13+00:00",
       "stale": false
     },
     "GTK.AX": {
-      "price": 4.6,
+      "price": 4.56,
       "previous_close": 4.6,
-      "change_pct": 0.0,
+      "change_pct": -0.8696,
       "currency": "AUD",
       "exchange": "ASX",
       "long_name": "Gentrack Group Limited",
-      "market_time": "2026-12-31T00:53:30+00:00",
+      "market_time": "2026-12-31T03:10:14+00:00",
       "stale": false
     },
     "ONON": {
@@ -99,23 +99,23 @@
       "stale": false
     },
     "AUDUSD=X": {
-      "price": 0.6478,
+      "price": 0.6495,
       "previous_close": 0.64953,
-      "change_pct": -0.2663,
+      "change_pct": -0.0046,
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2026-12-31T01:13:43+00:00",
+      "market_time": "2026-12-31T03:31:46+00:00",
       "stale": false
     },
     "SGD=X": {
-      "price": 1.3017,
+      "price": 1.3009,
       "previous_close": 1.30091,
-      "change_pct": 0.0607,
+      "change_pct": -0.0008,
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2026-12-31T01:14:27+00:00",
+      "market_time": "2026-12-31T03:31:48+00:00",
       "stale": false
     },
     "^GSPC": {
