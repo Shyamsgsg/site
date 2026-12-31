@@ -1,16 +1,137 @@
 {
-  "updated": "2026-12-31T17:19:43Z",
+  "updated": "2026-12-31T23:42:47Z",
   "items": [
     {
-      "id": "057b284d926df857",
+      "id": "1c8413e11249f7de",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Stock: The Eastern Fairly Valued at $31.43 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSU1PQW9NOG9VekU1N0Y5XzFIYWM2bUxONFM0ZFQxc3JYOGo5MXBNblV0b3I2SkhiUml4aS1JTndWR3JIWVlnWWsxTk1CZnRrMFRTWVRRaUZWejI4WnAyeVowaXlQOTFhRF95U01XeUhtQXBuZjZhTHpWb3NoZ1lYNTUxVjNfcjhqMmc?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-31T23:19:40+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "06a41eed58b6ad45",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
+      "link": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T22:59:46+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "9195b30cfd9a7c66",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+      "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T22:36:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a786168a760e2111",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T22:36:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "a3a6b899880ac905",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
-      "link": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/?.tsrc=rss",
+      "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
+      "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-31T16:57:58+00:00",
+      "published": "2026-12-31T22:22:09+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "738132a73ff0ee2c",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Anthropic's privacy problem just hit Wall Street",
+      "link": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T22:07:29+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "ba8e560cb4b91072",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Adam Peterson Files Amended 13D After BOC I Distributes 2.4M Shares - kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjVudE02UUYyUzBJWmtwWWtWWllyUVYzd0RUbnpHdlBlOVRLaTlGUjZpSVllQlVoY2VNRGswT2hsSk1Pajl2V0tISy0taG5KcEVPb1FpYUJrNjJEYmd1NHZpbnFzd0V0VzNOOHRFTU9GcVQ5Sl9iWmoxX085X1p5ZEx2Y3drSzRSaklFSWgxN0lKODJ1bmhpVGNGTXp2SkNqZmo1Z3Nmamc?oc=5",
+      "source": "kalkine.com",
+      "published": "2026-12-31T21:50:36+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "444dad8c91885e46",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
+      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T21:46:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "5933ba448e1bd824",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Rejected at $34.14 Resistance, $30.52 Support Next - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3ZaNW5mLTlDQnU0THo4UTEtbFBlWUtUMVdsYm1PZnRQSXNtdzRlNGIxcUNNdllhWHlLMnNNQ1hSSE1zdkJldlRrdmpvaUpyMk1yTDg0OVlNeVh3LU1zTTItYzhZS1U1dFZOZ3hGWGlmQmFscl9GMVVrNm9xcGlHLWpRbE1neWdwaDNpTU1pZ1lZSzl5ZDhwdW9nVkRMeXhUYm9NZHdjM1JLNFdrR3hvQzNCQlVpdmpwdnJOYmJxZk8tLV9yVGc?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-31T20:30:03+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "f43a54caa291d11e",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+      "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T20:26:08+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "624e53d2d87020a7",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla debuts Optimus V3 in action",
+      "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T19:05:18+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "4a90a466bc96661f",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
+      "link": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp&.tsrc=rss",
+      "source": "News",
+      "published": "2026-12-31T18:36:39+00:00",
+      "logo": "logos/IREN.svg"
     },
     {
       "id": "2db37cc8058a0b4f",
@@ -22,83 +143,6 @@
       "source": "News",
       "published": "2026-12-31T16:51:54+00:00",
       "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "17204751bd7126fa",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Musk: “Next Few Years Will Be Big for Giga Berlin.” Tesla’s European Rebound Has to Fill It",
-      "link": "https://www.tikr.com/blog/musk-next-few-years-will-be-big-for-giga-berlin-teslas-european-rebound-has-to-fill-it?ref=yahoofinance&tlnk=yf-261231-h7p5q2fc&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:42:07+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "c3c12129ef85b67d",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Snap Stock's Real Test Is Its February Ad Sales",
-      "link": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:40:09+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "ce3f0c7025ecbab5",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why.",
-      "link": "https://www.fool.com/investing/2026/12/31/rivian-is-betting-on-technology-tesla-has-long-dismissed-here-s-why/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:35:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "3098eff077463c6a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Alphabet (GOOGL) Position Trimmed to Fund Higher-Conviction Portfolio Ideas",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-position-trimmed-fund-163442353.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:34:42+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "c5455d2b417fcaf7",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Anthropic Plans to Boost Cybersecurity Investment Amid AI-Fueled Threats",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-plans-boost-cybersecurity-investment-163315407.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:33:15+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "9140532072ca1fbc",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
-      "link": "https://247wallst.com/investing/2026/12/31/tesla-could-be-closer-to-its-next-big-move-than-investors-realize/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:33:04+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "848d90957a4b5fd3",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits",
-      "link": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits?ref=yahoofinance&tlnk=yf-261231-78vvmjxc&.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:20:56+00:00",
-      "logo": "logos/GOOG.svg"
     },
     {
       "id": "22d7e6afdc1d2389",
@@ -132,17 +176,6 @@
       "source": "News",
       "published": "2026-12-31T15:09:04+00:00",
       "logo": "logos/NU.svg"
-    },
-    {
-      "id": "9bfbb08583391ac9",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month",
-      "link": "https://247wallst.com/investing/2026/12/31/i-have-considerable-skin-in-the-game-says-terawulf-ceo-paul-prager-after-selling-500000-shares-the-stock-is-down-18-in-a-month/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T14:51:09+00:00",
-      "logo": "logos/IREN.svg"
     },
     {
       "id": "c84b7a3131485777",
@@ -288,28 +321,6 @@
       "logo": "logos/BOC.svg"
     },
     {
-      "id": "4ac2ae75a7b41cbd",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Boston Omaha Corporation Market Cap – NYSE:BOC - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MHdMV0dZbXJtTDFiNWhJeTM0TmYyeWdCVlBtdXFYdnBWakpjQVhGQlFqOHh4NnRKLUFtbk5MaDlfS2FLTWp0SC0yNHpGZTU2cmtmWWJnY0xqV2NpX3pnTWJZSnZ2eWVQQWRhZWdjbGZfV1VscVE?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-25T05:14:15+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "9933a3d0265bbb63",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Eastern Company (the) Stock Price Forecast. Should You Buy EML? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TNVF5RUtERGJ2cXROdDRJSVNNNjNMdXhScUlUN2lfN3ZsYzVYNk84Tkx4VWp2bEFuX3M2NHdTaGt3emRZeTdN?oc=5",
-      "source": "StockInvest.us",
-      "published": "2026-12-24T22:27:20+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
       "id": "335c59661bd9b591",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -340,17 +351,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15NFVhdGJyWUZZS3hNOHlqc0IxUDBwUkFid2FFbmprb1QyZTNSZEtiUkN2U1pLWHdOM3BKRG5nSHJGWlFKeWtBanhJaTA0QWp5ekhPMXo4eEVpVVNBNHp4dVBlSTE2b2g5NldKbExPUVpOYnJW?oc=5",
       "source": "TradingView",
       "published": "2026-12-24T06:32:37+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "6d61c565ba1b4cec",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (A8Y1.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83U0RGdi1pMHMwUzlVbDI5VXJZUkhyRUFMYWVLOVJ5ZHRwMDRrWE9HNDEyanpia3dLMnJ5M2x5Y1Z2c043ZmNOalB2U3pnQVJYenkzVDJpc0Q1WmNUTXgtY2diYWQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-24T05:27:00+00:00",
       "logo": "logos/EML.svg"
     },
     {
