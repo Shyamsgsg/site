@@ -1,15 +1,15 @@
 {
  "title": "Substack Paper Trading Book (US$100k)",
- "last_updated_ist": "01 Jan 2027, 09:30 IST",
- "last_updated_iso": "2027-01-01T09:30+05:30",
- "state_last_updated_raw": "2027-01-01 09:30 PGT",
+ "last_updated_ist": "02 Jan 2027, 09:38 IST",
+ "last_updated_iso": "2027-01-02T09:38+05:30",
+ "state_last_updated_raw": "2027-01-02 09:38 PGT",
  "summary": {
   "starting_capital_usd": 100000.0,
   "inception_date": "2026-10-28",
-  "total_equity_usd": 95582.14,
+  "total_equity_usd": 95591.49,
   "cash_usd": 84.0,
-  "total_pnl_usd": -4417.86,
-  "total_pnl_pct": -4.42,
+  "total_pnl_usd": -4408.51,
+  "total_pnl_pct": -4.41,
   "open_lots": 35,
   "closed_lots": 37,
   "resting_orders": 3,
@@ -451,14 +451,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 15.2684,
-   "live_price": 15.1872,
+   "live_price": 15.2156,
    "shares": 163.7369,
-   "value_usd": 2486.71,
-   "pnl_usd": -13.29,
-   "pnl_pct": -0.53,
+   "value_usd": 2491.36,
+   "pnl_usd": -8.64,
+   "pnl_pct": -0.35,
    "stop_price": 12.8754,
    "stop_rule": "$12.8754 (-15% hard stop vs author £11.90 = $15.1475 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 18.0
+   "pct_above_stop": 18.2
   },
   {
    "id": "SS-29",
@@ -604,14 +604,14 @@
    "book": "Long Investment Portfolio",
    "entry_date": "2026-12-17",
    "entry_price": 0.905,
-   "live_price": 0.8965,
+   "live_price": 0.8982,
    "shares": 2762.4309,
-   "value_usd": 2476.52,
-   "pnl_usd": -23.48,
-   "pnl_pct": -0.94,
+   "value_usd": 2481.22,
+   "pnl_usd": -18.78,
+   "pnl_pct": -0.75,
    "stop_price": 0.7682,
    "stop_rule": "$0.7682 (-15% hard stop vs author 71p = $0.9038 at GBPUSD 1.2729, 17 Dec)",
-   "pct_above_stop": 16.7
+   "pct_above_stop": 16.9
   }
  ],
  "resting_orders": [
