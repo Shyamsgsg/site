@@ -1,26 +1,114 @@
 {
-  "updated": "2027-01-01T17:35:04Z",
+  "updated": "2027-01-01T23:50:16Z",
   "items": [
     {
-      "id": "bbcc5622b68ab008",
+      "id": "ed51e88fb25fca8e",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
-      "link": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit/?.tsrc=rss",
+      "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+      "link": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/?.tsrc=rss",
       "source": "News",
-      "published": "2027-01-01T17:07:13+00:00",
+      "published": "2027-01-01T22:33:29+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "e2f80d40502e5b36",
+      "id": "8bcf9a7409c4d620",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+      "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T20:32:13+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "8308b44ad44a75b8",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Gemini Predicts Where Solana Could Be by the End of January",
+      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T19:46:16+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "c61dc4b74b3dff4a",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+      "link": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T19:20:03+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "062408dbf1032213",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
-      "link": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499&.tsrc=rss",
+      "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+      "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "source": "News",
-      "published": "2027-01-01T16:42:49+00:00",
+      "published": "2027-01-01T19:08:51+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "ceaf6f352e3703b8",
+      "ticker": "CCJ",
+      "symbol": "CCJ",
+      "company": "Cameco",
+      "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+      "link": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T19:05:01+00:00",
+      "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "45294173c71c10af",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla faces a looming test that could redefine its future",
+      "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T19:03:00+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "b9cbf4d1c3c5071a",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "IREN (IREN) Challenges 150 MW Texas Grid Ruling With Formal Complaint",
+      "link": "https://finance.yahoo.com/energy/articles/iren-iren-challenges-150-mw-180642250.html?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T18:06:42+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "9ae7aa1b5fdff2b2",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Robots Will Have “10 Times the Memory” of Today’s Self-Driving Cars, Says Micron’s CEO. That’s Micron’s Next Wave",
+      "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7&.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T17:56:32+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "c7e0a13e1c81e618",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+      "link": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T17:50:02+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
@@ -35,70 +123,15 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "a83cd075870e4cfe",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
-      "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T16:35:02+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "543f6c40d5f8c83b",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T16:35:02+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "e2d0ded415bbdbbe",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
-      "link": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T16:20:03+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "be4c6247fdde86c3",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
-      "link": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47&.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T16:08:12+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "291ea4ecd2873faa",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
-      "link": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T15:36:44+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "369666f5fe0c27bd",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Why SentinelOne Stock Jumped This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T15:30:24+00:00",
-      "logo": "logos/GOOG.svg"
+      "id": "11cafb12ac764997",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC DEF 14A & SEC Filings - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UcG9zbXNfZEl1d0txbW5wUlNPWWctVnpBRzZkb1dBZ0JBMFYzZDJwTmtuOFJoSFNwTXNqVU9PQjFBajllckdNMVU5SVF4RXJiRzVZLW94NFJiazFxOWVTSlZqemdDZlV2Y3dNWWJkMFVsbjBLbVBxaW13Y0I?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2027-01-01T14:58:56+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "7fa845178be0a32d",
@@ -189,17 +222,6 @@
       "logo": "logos/IREN.svg"
     },
     {
-      "id": "2db37cc8058a0b4f",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "‘Big Short’ Investor Steve Eisman Warned CoreWeave Could Go Bankrupt. Today the Stock Is Sliding 4%, Deepening Its 28% Loss for 2026",
-      "link": "https://247wallst.com/investing/2026/12/31/big-short-investor-steve-eisman-warned-coreweave-could-go-bankrupt-today-the-stock-is-sliding-4-deepening-its-28-loss-for-2026/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T16:51:54+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
       "id": "68ed2bdf0a0b3a4a",
       "ticker": "NU",
       "symbol": "NU",
@@ -277,6 +299,17 @@
       "logo": "logos/ONON.svg"
     },
     {
+      "id": "8efcc3ead6afa6d2",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "Eml Payments Stock Price Forecast. Should You Buy EML.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1ZXNkWk9HdmI5dTVjQlJGTG9WNjlhUW1NbzJIejVHWEhhc0p5QkNKV1RrUnVMd25EVWNMcnVnOGhmNVo4a21nSHRMUQ?oc=5",
+      "source": "StockInvest.us",
+      "published": "2026-12-30T08:00:00+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
       "id": "41a4ecb94aaf4d01",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -319,39 +352,6 @@
       "source": "News",
       "published": "2026-12-28T15:05:04+00:00",
       "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "d4be8930bb8577cd",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Seven Bulgarian Athletes Share BOC's 2026 Best Athlete Award - БТА",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3RNUlJYSWpkNXJRNGhRMlFkRkNBendoalNsY3hfeVJVaVdHTlJtNnRhLXRFVzRmTS1xS1VjSkFCRTZnXzdHcHF3UUFhdkU0c2p2YUdtcDFTdmxkbGRkbUtEd1NKN1pKTV9tNVhEM2dZUmpER3paa091N1g3c2cxTElza1k3NG9HRzdSR2liRlJvVkRXdUpHS2NVVXpGdHVKMzlB?oc=5",
-      "source": "БТА",
-      "published": "2026-12-27T20:02:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "335c59661bd9b591",
-      "ticker": "CCJ",
-      "symbol": "CCJ",
-      "company": "Cameco",
-      "title": "Is Cameco (TSX:CCO) Reasonable After Its New Enrichment Licence?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/cameco-tsx-cco-reasonable-enrichment-170842671.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-24T17:08:42+00:00",
-      "logo": "logos/CCJ.svg"
-    },
-    {
-      "id": "937ed97ba74a385d",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "Emmerson PLC (EML.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mV2oyVUpLS2drZ0lLdkk0NXltY2JQOGpjVnllbVlRY0F4UnZJbFZpYmdpa3doR0dWQVRucGh5TjRObUhQc09zbVRQRi1yNldOVm5j?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "2026-12-24T09:00:17+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "100f84de1493c850",
