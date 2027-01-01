@@ -1,93 +1,170 @@
 {
-  "updated": "2027-01-01T07:14:03Z",
+  "updated": "2027-01-01T17:35:04Z",
   "items": [
     {
-      "id": "7daddb07865c3b3d",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
-      "link": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T05:08:59+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "762944100d4a43ea",
-      "ticker": "TSLA",
-      "symbol": "TSLA",
-      "company": "Tesla",
-      "title": "China just handed Tesla a battery problem",
-      "link": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T04:07:00+00:00",
-      "logo": "logos/TSLA.svg"
-    },
-    {
-      "id": "495f96dce1043754",
+      "id": "bbcc5622b68ab008",
       "ticker": "GOOG",
       "symbol": "GOOG",
       "company": "Alphabet (Class C)",
-      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+      "title": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit",
+      "link": "https://247wallst.com/investing/2027/01/01/billionaire-bill-ackman-warns-of-a-massive-cybersecurity-threat-and-these-2-stocks-could-benefit/?.tsrc=rss",
       "source": "News",
-      "published": "2027-01-01T02:30:05+00:00",
+      "published": "2027-01-01T17:07:13+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
-      "id": "5594fd0b4bb22c05",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
-      "link": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T00:30:03+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "53b38e719f799c69",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-      "link": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T00:20:24+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "9447d2308b6c74ec",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T00:05:01+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "a3a6b899880ac905",
+      "id": "e2f80d40502e5b36",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Gary Marcus calls Tesla's robot soccer 'great demo' but is skeptical about AGI",
-      "link": "https://finance.yahoo.com/video/gary-marcus-calls-teslas-robot-soccer-great-demo-but-is-skeptical-about-agi-222209755.html?.tsrc=rss",
+      "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+      "link": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499&.tsrc=rss",
       "source": "News",
-      "published": "2026-12-31T22:22:09+00:00",
+      "published": "2027-01-01T16:42:49+00:00",
       "logo": "logos/TSLA.svg"
     },
     {
-      "id": "444dad8c91885e46",
+      "id": "e65227123361d6ac",
+      "ticker": "IREN",
+      "symbol": "IREN",
+      "company": "IREN Ltd",
+      "title": "Applied Digital Is Down 23% in a Month. What Will It Take to Get APLD Stock Back to $13?",
+      "link": "https://www.tikr.com/blog/applied-digital-is-down-23-in-a-month-what-will-it-take-to-get-apld-stock-back-to-13?ref=yahoofinance&tlnk=yf-270101-9vrrc73j&.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T16:37:29+00:00",
+      "logo": "logos/IREN.svg"
+    },
+    {
+      "id": "a83cd075870e4cfe",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+      "link": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T16:35:02+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "543f6c40d5f8c83b",
       "ticker": "TSLA",
       "symbol": "TSLA",
       "company": "Tesla",
-      "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html?.tsrc=rss",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
       "source": "News",
-      "published": "2026-12-31T21:46:08+00:00",
+      "published": "2027-01-01T16:35:02+00:00",
       "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "e2d0ded415bbdbbe",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+      "link": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T16:20:03+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "be4c6247fdde86c3",
+      "ticker": "TSLA",
+      "symbol": "TSLA",
+      "company": "Tesla",
+      "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+      "link": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47&.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T16:08:12+00:00",
+      "logo": "logos/TSLA.svg"
+    },
+    {
+      "id": "291ea4ecd2873faa",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+      "link": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T15:36:44+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "369666f5fe0c27bd",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Why SentinelOne Stock Jumped This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T15:30:24+00:00",
+      "logo": "logos/GOOG.svg"
+    },
+    {
+      "id": "7fa845178be0a32d",
+      "ticker": "ONON",
+      "symbol": "ONON",
+      "company": "On Holding",
+      "title": "Is On Holding (ONON) a Buy as Wall Street Analysts Look Optimistic?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-buy-wall-street-133004493.html?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T13:30:04+00:00",
+      "logo": "logos/ONON.svg"
+    },
+    {
+      "id": "45a8a98584979d93",
+      "ticker": "NU",
+      "symbol": "NU",
+      "company": "Nu Holdings",
+      "title": "4 Financial Stocks to Buy That Cost Less Than $100 Combined",
+      "link": "https://www.fool.com/investing/2027/01/01/4-financial-stocks-to-buy-that-cost-less-than-100-combined/?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T10:46:01+00:00",
+      "logo": "logos/NU.svg"
+    },
+    {
+      "id": "ae178f9512d42022",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "The Eastern (EML) Falls 4.3%, GF Value Says Overvalued - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzBucHZXQVFPOFJtRXRlSUxtcUZ4bjFNWHRvdHVMUDdpdTlWWnU1aFhobUhJSFY1eVN1QldYWXZNckNfU29ydGNTUmNZcENyNjNUTGY1dmpJRl9xeG4xTWs4VVo4VXZNOEJrVUJVc2h3ajJ3VFdoNlF1OWxYWTJiMnlFNUJDN0ZWX3U1eXViekZXUQ?oc=5",
+      "source": "GuruFocus",
+      "published": "2027-01-01T00:01:11+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "1c8413e11249f7de",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Stock: The Eastern Fairly Valued at $31.43 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSU1PQW9NOG9VekU1N0Y5XzFIYWM2bUxONFM0ZFQxc3JYOGo5MXBNblV0b3I2SkhiUml4aS1JTndWR3JIWVlnWWsxTk1CZnRrMFRTWVRRaUZWejI4WnAyeVowaXlQOTFhRF95U01XeUhtQXBuZjZhTHpWb3NoZ1lYNTUxVjNfcjhqMmc?oc=5",
+      "source": "GuruFocus",
+      "published": "2026-12-31T23:19:40+00:00",
+      "logo": "logos/EML.svg"
+    },
+    {
+      "id": "ba8e560cb4b91072",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Adam Peterson Files Amended 13D After BOC I Distributes 2.4M Shares - kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjVudE02UUYyUzBJWmtwWWtWWllyUVYzd0RUbnpHdlBlOVRLaTlGUjZpSVllQlVoY2VNRGswT2hsSk1Pajl2V0tISy0taG5KcEVPb1FpYUJrNjJEYmd1NHZpbnFzd0V0VzNOOHRFTU9GcVQ5Sl9iWmoxX085X1p5ZEx2Y3drSzRSaklFSWgxN0lKODJ1bmhpVGNGTXp2SkNqZmo1Z3Nmamc?oc=5",
+      "source": "kalkine.com",
+      "published": "2026-12-31T21:50:36+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "5933ba448e1bd824",
+      "ticker": "EML",
+      "symbol": "EML.AX",
+      "company": "EML Payments",
+      "title": "EML Rejected at $34.14 Resistance, $30.52 Support Next - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3ZaNW5mLTlDQnU0THo4UTEtbFBlWUtUMVdsYm1PZnRQSXNtdzRlNGIxcUNNdllhWHlLMnNNQ1hSSE1zdkJldlRrdmpvaUpyMk1yTDg0OVlNeVh3LU1zTTItYzhZS1U1dFZOZ3hGWGlmQmFscl9GMVVrNm9xcGlHLWpRbE1neWdwaDNpTU1pZ1lZSzl5ZDhwdW9nVkRMeXhUYm9NZHdjM1JLNFdrR3hvQzNCQlVpdmpwdnJOYmJxZk8tLV9yVGc?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-31T20:30:03+00:00",
+      "logo": "logos/EML.svg"
     },
     {
       "id": "87f7c21c5854473f",
@@ -120,17 +197,6 @@
       "link": "https://247wallst.com/investing/2026/12/31/big-short-investor-steve-eisman-warned-coreweave-could-go-bankrupt-today-the-stock-is-sliding-4-deepening-its-28-loss-for-2026/?.tsrc=rss",
       "source": "News",
       "published": "2026-12-31T16:51:54+00:00",
-      "logo": "logos/IREN.svg"
-    },
-    {
-      "id": "22d7e6afdc1d2389",
-      "ticker": "IREN",
-      "symbol": "IREN",
-      "company": "IREN Ltd",
-      "title": "IREN Challenges Texas Decision Over 150 MW Power Expansion",
-      "link": "https://finance.yahoo.com/energy/articles/iren-challenges-texas-decision-over-154519695.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T15:45:19+00:00",
       "logo": "logos/IREN.svg"
     },
     {
@@ -167,15 +233,26 @@
       "logo": "logos/NU.svg"
     },
     {
-      "id": "ac31209f63acbafe",
-      "ticker": "NU",
-      "symbol": "NU",
-      "company": "Nu Holdings",
-      "title": "Nu vs. PayPal: Which Fintech Stock Has More Upside in 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/nu-vs-paypal-which-fintech-stock-has-more-upside-in-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-31T11:05:02+00:00",
-      "logo": "logos/NU.svg"
+      "id": "6a2e76c9f926de57",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "BOC Rejected at $13.84 Resistance, $12.76 Support Next - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcjlFZnBCSVFqbkVKWWU1Y1JuSGZMeG1XRVhXci1Fbk1IS2JzWXBPbGZHbDZWeXZfV282VGswUVQyb0xVajBWWm1UNl9xMEFTQkotV0EzS1VIaHBrWkJZQjhJc1N5NTllSlAzd2V3YkphNmFKWHkteFdrS2k1RFhTbVc5bnFodl9TQWxjOXZJbWI3X056OU5penh2VmhBZG1tSlpjMGV2c3Q0RW14RWZfNGZ3STRLSUJ6endGTlR5M2VOeUN3?oc=5",
+      "source": "Stock Traders Daily",
+      "published": "2026-12-31T03:18:02+00:00",
+      "logo": "logos/BOC.svg"
+    },
+    {
+      "id": "83af67b603760c57",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Term Deposit | BOC raises 12-month HKD term deposit interest rate to as high as 3.5%, HSBC offers 2.95% for 3 months - etnet 經濟通",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFRyYjdNTE9Sc0tVbGNCTnNZTXBJNzE0MG9VTXdMM2dYQ09uRk1IRjhISDhfaUxuNE40NjBrS2o2QW5PdVNXNTJnOE1RUzBpaU02M0UzNDVYQ0k2MXFvZWlNOUNTSWQxcGxacU5XZDJJa0tOY1NHSG5yMFB2WDhjMi1xZHA0WlgyM1M1bnNlV05jZ001V3ZHcnp5aEViR2lDbmpR?oc=5",
+      "source": "etnet 經濟通",
+      "published": "2026-12-30T18:24:55+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "a88da705906ca4eb",
@@ -233,17 +310,6 @@
       "logo": "logos/ONON.svg"
     },
     {
-      "id": "c1795963837323c9",
-      "ticker": "ONON",
-      "symbol": "ONON",
-      "company": "On Holding",
-      "title": "Kimberly-Clark vs. On Holding: Which Consumer Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/28/kimberly-clark-vs-on-holding-which-consumer-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-28T21:22:01+00:00",
-      "logo": "logos/ONON.svg"
-    },
-    {
       "id": "6aa6f891dbe0c88e",
       "ticker": "CCJ",
       "symbol": "CCJ",
@@ -253,6 +319,17 @@
       "source": "News",
       "published": "2026-12-28T15:05:04+00:00",
       "logo": "logos/CCJ.svg"
+    },
+    {
+      "id": "d4be8930bb8577cd",
+      "ticker": "BOC",
+      "symbol": "BOC.AX",
+      "company": "Bougainville Copper",
+      "title": "Seven Bulgarian Athletes Share BOC's 2026 Best Athlete Award - БТА",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3RNUlJYSWpkNXJRNGhRMlFkRkNBendoalNsY3hfeVJVaVdHTlJtNnRhLXRFVzRmTS1xS1VjSkFCRTZnXzdHcHF3UUFhdkU0c2p2YUdtcDFTdmxkbGRkbUtEd1NKN1pKTV9tNVhEM2dZUmpER3paa091N1g3c2cxTElza1k3NG9HRzdSR2liRlJvVkRXdUpHS2NVVXpGdHVKMzlB?oc=5",
+      "source": "БТА",
+      "published": "2026-12-27T20:02:00+00:00",
+      "logo": "logos/BOC.svg"
     },
     {
       "id": "335c59661bd9b591",
@@ -266,36 +343,14 @@
       "logo": "logos/CCJ.svg"
     },
     {
-      "id": "7146059991267387",
+      "id": "937ed97ba74a385d",
       "ticker": "EML",
       "symbol": "EML.AX",
       "company": "EML Payments",
-      "title": "Miconex Launch ‘Shop Local’ Campaign in the USA to Boost Local Businesses",
-      "link": "https://finance.yahoo.com/small-business/articles/miconex-launch-shop-local-campaign-172600043.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-12-18T17:26:00+00:00",
-      "logo": "logos/EML.svg"
-    },
-    {
-      "id": "b03e7ac0e397760c",
-      "ticker": "BOC",
-      "symbol": "BOC.AX",
-      "company": "Bougainville Copper",
-      "title": "Rio Tinto, BCL and ABG to establish fund to support Panguna mine legacy impact response",
-      "link": "https://finance.yahoo.com/energy/articles/rio-tinto-bcl-abg-establish-072900268.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-11-16T07:29:00+00:00",
-      "logo": "logos/BOC.svg"
-    },
-    {
-      "id": "82faac77c93d21ca",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (EMCHF) (FY 2026) Earnings Call Highlights: Restructuring Gains Traction, but ...",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/eml-payments-ltd-emchf-fy-070207032.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-08-18T07:02:07+00:00",
+      "title": "Emmerson PLC (EML.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mV2oyVUpLS2drZ0lLdkk0NXltY2JQOGpjVnllbVlRY0F4UnZJbFZpYmdpa3doR0dWQVRucGh5TjRObUhQc09zbVRQRi1yNldOVm5j?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published": "2026-12-24T09:00:17+00:00",
       "logo": "logos/EML.svg"
     },
     {
@@ -330,17 +385,6 @@
       "source": "News",
       "published": "2026-05-15T09:38:04+00:00",
       "logo": "logos/GTK.svg"
-    },
-    {
-      "id": "51478188ad7b2413",
-      "ticker": "EML",
-      "symbol": "EML.AX",
-      "company": "EML Payments",
-      "title": "EML Payments Ltd (EMCHF) (H1 2026) Earnings Call Highlights: Navigating Challenges with ...",
-      "link": "https://finance.yahoo.com/news/eml-payments-ltd-emchf-h1-050155642.html?.tsrc=rss",
-      "source": "News",
-      "published": "2026-02-25T05:01:55+00:00",
-      "logo": "logos/EML.svg"
     },
     {
       "id": "857288e414271aa8",
