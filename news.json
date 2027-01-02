@@ -1,6 +1,17 @@
 {
-  "updated": "2027-01-01T23:50:16Z",
+  "updated": "2027-01-02T06:44:02Z",
   "items": [
+    {
+      "id": "a1e1001d7380c716",
+      "ticker": "GOOG",
+      "symbol": "GOOG",
+      "company": "Alphabet (Class C)",
+      "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+      "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+      "source": "News",
+      "published": "2027-01-01T22:37:00+00:00",
+      "logo": "logos/GOOG.svg"
+    },
     {
       "id": "ed51e88fb25fca8e",
       "ticker": "GOOG",
@@ -32,17 +43,6 @@
       "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
       "source": "News",
       "published": "2027-01-01T19:46:16+00:00",
-      "logo": "logos/GOOG.svg"
-    },
-    {
-      "id": "c61dc4b74b3dff4a",
-      "ticker": "GOOG",
-      "symbol": "GOOG",
-      "company": "Alphabet (Class C)",
-      "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
-      "link": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/?.tsrc=rss",
-      "source": "News",
-      "published": "2027-01-01T19:20:03+00:00",
       "logo": "logos/GOOG.svg"
     },
     {
