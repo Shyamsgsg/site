@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:41:32+00:00",
+  "updated": "2027-01-02T01:50:01+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart)",
   "fx": {
     "AUDUSD": 0.6478,
@@ -26,7 +26,7 @@
       "exchange": "ASX",
       "long_name": "Bougainville Copper Limited",
       "market_time": "2026-12-28T23:55:52+00:00",
-      "stale": false
+      "stale": true
     },
     "EML.AX": {
       "price": 0.255,
@@ -105,7 +105,7 @@
       "currency": "USD",
       "exchange": "CCY",
       "long_name": "AUD/USD",
-      "market_time": "2027-01-01T20:29:46+00:00",
+      "market_time": "2027-01-02T00:29:45+00:00",
       "stale": false
     },
     "SGD=X": {
@@ -115,7 +115,7 @@
       "currency": "SGD",
       "exchange": "CCY",
       "long_name": "USD/SGD",
-      "market_time": "2027-01-01T20:00:01+00:00",
+      "market_time": "2027-01-02T00:00:00+00:00",
       "stale": false
     },
     "^GSPC": {
